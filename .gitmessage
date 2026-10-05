@@ -1,0 +1,10 @@
+# tipo(ámbito): qué cambia, en presente y en español (máx. 72 caracteres)
+#
+# Por qué cambia (no qué hace la línea: eso lo dice el diff). Si se midió algo,
+# el número y en cuántos períodos. Si se probó y falló, decirlo.
+#
+# Tipos: feat · fix · refactor · test · docs · chore · revert
+# Ámbitos: cuotas · mercado · cartelera · peleadores · perfil · rankings ·
+#          inicio · vivo · carga · fotos · modelo · datos · scraping · ui · scripts
+#
+# Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>   (solo si aplica)

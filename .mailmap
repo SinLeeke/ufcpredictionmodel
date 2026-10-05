@@ -1,0 +1,3 @@
+# Une las dos capitalizaciones de la misma firma: GitHub y `git shortlog` las
+# contaban como dos personas. No reescribe ningún commit.
+SinLeekeUcn <juan.gomez@alumnos.ucn.cl> SinLeekeUCN <juan.gomez@alumnos.ucn.cl>
