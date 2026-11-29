@@ -26,6 +26,12 @@ Leer antes: `.orquestar/cerebro.md` (decisiones y cuidado) y este archivo.
 | J2 · Lona vista desde arriba | Cámara cenital sobre la lona con las siluetas de los dos peleadores en sus esquinas; la luz de cada esquina crece con su probabilidad. | Mantiene la cámara de A, pero siempre hay alguien dentro. |
 | J3 · Sin jaula, solo luces | Quitar el octágono. Quedan los focos rojo y azul de A y las siluetas, con el semitono de B como textura. | Lo más liviano en móvil. Se pierde la escena 3D. |
 
+## Elección del usuario (2026-11-29, después del plan)
+- **De A se queda:** las luces interactivas que siguen al cursor. En peleas por **campeonato las luces son doradas**; en las demás, las normales (rojo y azul por esquina).
+- **De B se queda:** las letras que reaccionan al pasar el cursor por encima.
+- **De C:** casi nada ("no mucho"). No tomar sus ideas salvo que el usuario lo pida.
+- Sigue pendiente: qué hacer con la jaula (J1–J3) y qué entra en la barra lateral.
+
 ## Ideas que se rescatan de B y C
 - De B (Póster cinético): titulares gigantes que entran por letras; la cartelera se compone con el scroll como en una imprenta; el semitono WebGL donde el cursor corre la tinta, como textura de fondo y de los retratos; los números protagonistas que cuentan hasta su valor; y los retratos que se descuadran según cuánto discrepan el modelo y el mercado.
 - De C (Telemetría): partículas que se ordenan hasta formar la barra de probabilidad; un fondo que se tiñe hacia el lado favorito; el ELO en el tiempo como una línea que se traza; y números tabulares de transmisión deportiva.
