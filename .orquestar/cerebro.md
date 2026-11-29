@@ -13,6 +13,7 @@ Máximo ~60 líneas. Solo lo que NO se deduce leyendo el código.
 - 2026-11-29 — Diseño libre: tres direcciones nuevas, sin partir de DESIGN.md ni PRODUCT.md — el usuario quiere una web nueva, no un lavado de cara.
 - 2026-11-29 — Feedback de los prototipos: (1) colores ligados a UFC (negro, rojo, blanco, dorado para títulos; rojo/azul esquinas), sin logo; (2) conservar las secciones de la app vieja: Inicio con noticias y próximas peleas, Carteleras próximas y pasadas, Peleadores (catálogo); (3) nada de 3D vacío: el octágono o escena debe mostrar peleadores o datos. Va en todo encargo de diseño.
 - 2026-11-29 — Prototipo final: luces interactivas de A (doradas en peleas por título, rojo/azul en las demás) + letras reactivas al cursor de B; de C casi nada. Jaula y barra lateral por decidir.
+- 2026-11-29 — Barra lateral con muchas funciones ligadas al propósito, TODO desde la base: nada de localStorage ni cookies; preferencias en la URL — pedido del usuario.
 - 2026-11-29 — Betano fuera de la web pública (solo BFO y The Odds API) — riesgo legal en Chile.
 - 2026-11-29 — Base de datos de cero, sin plan-fase3.md — decisión del usuario.
 - 2026-11-29 — Docs: APP-FLOW, TESTING-GUIDE e IMPLEMENTATION-PLAN (sin TRD), después de P2.

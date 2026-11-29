@@ -37,31 +37,29 @@ Leer antes: `.orquestar/cerebro.md` (decisiones y cuidado) y este archivo.
 - De C (Telemetría): partículas que se ordenan hasta formar la barra de probabilidad; un fondo que se tiñe hacia el lado favorito; el ELO en el tiempo como una línea que se traza; y números tabulares de transmisión deportiva.
 - De A (base): la cámara que baja con el scroll, las luces roja y azul que siguen al cursor y se encienden según la pelea en pantalla, y el medidor central con barras enfrentadas.
 
-## Barra lateral: lluvia de ideas (el usuario elige)
-**Navegación (fija)**
-- Secciones con ícono y nombre: Inicio, Carteleras, Peleadores, Rankings, Cara a cara.
-- Se colapsa a solo íconos en escritorio; en móvil pasa a una barra inferior o a un panel que sube desde abajo.
+## Barra lateral (regla del usuario: NADA de datos locales; todo sale de la base)
+Sin localStorage ni cookies: nada de "seguidos" ni "búsquedas recientes" guardados en el navegador. Las preferencias de vista viajan en la URL (`?prob=mezcla&division=ligero`), no se guardan. Cada bloque sale de una tabla de `db/migraciones/0001_inicial.sql`; el usuario quiere **muchas funciones ligadas al propósito** (predecir peleas con honestidad). Candidatas:
 
-**Contexto vivo**
-- Próximo evento con cuenta regresiva y su pelea estelar.
-- Estado de los datos: última actualización por fuente, con aviso si alguna falló.
-- Precisión del modelo, dicha con honestidad: acierto 64 % frente a 69,5 % del mercado (línea base de 6 cortes).
+| Bloque | Qué muestra | Tablas |
+|---|---|---|
+| Navegación | Inicio, Carteleras, Peleadores, Rankings, Cara a cara (colapsable a íconos; barra inferior en móvil) | — |
+| Próximo evento | Nombre, cuenta regresiva y pelea estelar; dorado si hay título en juego | eventos, peleas |
+| Peleas por título | Las próximas peleas de campeonato, con luz dorada | peleas |
+| Campeones actuales | Campeón de cada división | peleadores, peleas |
+| Peleas más parejas | Las 3 del próximo evento con probabilidad más cercana a 50 % | predicciones |
+| Desacuerdo modelo–mercado | Donde el modelo y el mercado sin margen más discrepan, con aviso de que no es una recomendación | predicciones, cuotas |
+| Valor según evidencia | Selecciones clasificadas Probado / Sin ventaja clara / Ruido / Sin validar, nunca por cuánto pagan | predicciones, cuotas |
+| Movimiento de cuotas | Mayores cambios desde la apertura | cuotas (momento de captura) |
+| Cómo le fue al modelo | Acierto del último evento y acumulado, junto al del mercado (hoy 64 % frente a 69,5 %) | predicciones, peleas |
+| Resultados recientes | Último evento: qué acertó y qué falló | peleas, predicciones |
+| En racha | Peleadores con más victorias seguidas y mayor subida de ELO | calificaciones, peleas |
+| Reemplazos de corto aviso | Peleas del próximo evento con reemplazo | peleas |
+| Comparador rápido | Elegir dos peleadores (desde el buscador) y abrir el cara a cara | peleadores |
+| Filtro por división | Se aplica a carteleras, peleadores y rankings (en la URL) | divisiones |
+| Estado de los datos | Última actualización por fuente y aviso si alguna falló | actualizaciones, fuentes |
+| Confianza | "Cómo funciona el modelo", versión del modelo y aviso de juego responsable | versiones_modelo |
 
-**Herramientas del usuario**
-- Peleadores seguidos (guardados en el navegador, sin cuenta).
-- Búsquedas recientes y accesos al buscador Ctrl+K.
-- Comparador rápido: elegir o arrastrar dos peleadores y abrir el cara a cara.
-- Filtro global por división, que se aplica a carteleras, peleadores y rankings.
-
-**Preferencias de lectura**
-- Qué probabilidad mostrar: modelo, mercado sin margen o la mezcla.
-- Cuotas: mostrar u ocultar, y formato americano o decimal.
-- Calidad del 3D: alta, liviana o apagada (además de respetar "reducir movimiento").
-- Tema oscuro o claro (C demostró que el claro también funciona).
-
-**Confianza y legal**
-- "Cómo funciona el modelo" y "qué significa cada número".
-- Aviso de estimaciones y juego responsable, siempre visible al pie de la barra.
+Al retomar: mostrar esta tabla y que el usuario marque cuáles entran (puede ser todas). Lo que no tenga tabla en el esquema se agrega en la migración 0002.
 
 ## Pasos siguientes (en orden)
 1. Mostrar al usuario J1–J3 y la lista de la barra lateral; anotar lo que elija en `cerebro.md`.
