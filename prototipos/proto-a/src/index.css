@@ -74,7 +74,8 @@ button { font: inherit; color: inherit; }
 }
 
 /* Lienzo fijo detrás de todo: la arena es el único fondo de la página */
-.lienzo { position: fixed; inset: 0; z-index: 0; }
+.lienzo { position: fixed; inset: 0; z-index: 0; animation: encender 1200ms var(--salida) both; }
+@keyframes encender { from { opacity: 0; } }
 .lienzo canvas { display: block; }
 .velo {
   position: fixed; inset: 0; z-index: 1; pointer-events: none;
@@ -357,7 +358,8 @@ main { position: relative; z-index: 3; }
   .cara-columna .a { top: 0; bottom: 0; right: 0; left: auto; width: 100%; height: auto; transform-origin: right; transform: scaleX(calc(1 - var(--p))); }
   .cara-columna .corte { transform: translateX(calc(var(--p) * 100%)); }
   .cara-columna .corte::before { top: -4px; bottom: -4px; left: -1.5px; right: auto; width: 3px; height: auto; }
-  .cara-columna { overflow: visible; }
+  /* la franja se mueve con transform: sin el clip horizontal, su caja corrida ensanchaba la página a 535 px */
+  .cara-columna { overflow-x: clip; overflow-y: visible; }
   .fila-sola { grid-template-columns: 1fr 1fr 52px; }
   .cara .esquina-nombre { font-size: clamp(1.75rem, 9vw, 2.75rem); }
   .fila-frente { grid-template-columns: 1fr 96px 1fr; gap: 8px; }

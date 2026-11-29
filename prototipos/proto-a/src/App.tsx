@@ -1,9 +1,11 @@
-import { useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Lenis from 'lenis'
-import { Arena } from './Arena'
+
+// three + drei van en su propio chunk: el texto y la cartelera pintan antes que la arena.
+const Arena = lazy(() => import('./Arena').then((m) => ({ default: m.Arena })))
 import { escena, movimientoReducido } from './escena'
 import { cargarBase, type Evento, type Peleador } from './datos'
 import { Boton } from './ui'
@@ -115,7 +117,7 @@ export default function App() {
   const detalle = ruta.vista !== 'inicio'
   return (
     <>
-      <Arena quieta={detalle} />
+      <Suspense fallback={null}><Arena quieta={detalle} /></Suspense>
       <div className="velo" data-on={detalle} />
       <div className="grano" aria-hidden="true" />
       <header className="barra" data-solida={detalle || solida}>
