@@ -3,6 +3,11 @@ CEREBRO: .orquestar/cerebro.md (lee todo, es corto)
 
 CONTEXTO: predictor de peleas de UFC que se va a publicar como web. Hoy es una herramienta local en webui/; NO la tomes como base visual y NO leas DESIGN.md ni PRODUCT.md para la estética: el dueño quiere una web nueva, alucinante, al nivel de los sitios premiados (Awwwards, FWA), con WebGL, scroll animado, transiciones continuas, botones que responden y esqueletos de carga que se ven bien. Estás haciendo UNO de tres prototipos; los otros dos siguen direcciones distintas, así que empuja la tuya al extremo en vez de ir a lo seguro.
 
+FEEDBACK DEL USUARIO (manda sobre todo lo demás):
+- Colores ligados a UFC: negro, rojo y blanco, con dorado para los títulos y rojo contra azul para las esquinas. Sin logo ni marca oficial.
+- Secciones obligatorias, como en la app que ya usa: Inicio (noticias y próximas peleas con cuenta regresiva), Carteleras (próximas y pasadas), Peleadores (catálogo con filtro por división), Perfil, Cara a cara y buscador Ctrl+K.
+- Nada de 3D vacío: el octágono o la escena muestra peleadores (siluetas), datos de la pelea o algo que pasa dentro. Una jaula vacía se ve como relleno.
+
 DATOS REALES: los exporta otro agente a C:/Users/Juan/Downloads/ufc_predictor/prototipos/datos/ (evento.json, peleadores.json, buscador.json, LEEME.md). Si todavía no están, avanza con la dirección y el andamiaje y cópialos a tu prototipo cuando aparezcan (revisa cada tanto, sin dormir en bucle). No inventes cifras: si un campo viene null, el diseño lo muestra como "sin dato".
 
 ENTREGA (todo dentro de prototipos/<tu-id>/ en tu worktree, y haz commit al terminar):

@@ -9,6 +9,7 @@ Máximo ~60 líneas. Solo lo que NO se deduce leyendo el código.
 ## Decisiones
 - 2026-11-29 — Olas en paralelo; rol diseno siempre Claude Opus — lo pidió el usuario.
 - 2026-11-29 — Diseño libre: tres direcciones nuevas, sin partir de DESIGN.md ni PRODUCT.md — el usuario quiere una web nueva, no un lavado de cara.
+- 2026-11-29 — Feedback de los prototipos: (1) colores ligados a UFC (negro, rojo, blanco, dorado para títulos; rojo/azul esquinas), sin logo; (2) conservar las secciones de la app vieja: Inicio con noticias y próximas peleas, Carteleras próximas y pasadas, Peleadores (catálogo); (3) nada de 3D vacío: el octágono o escena debe mostrar peleadores o datos. Va en todo encargo de diseño.
 - 2026-11-29 — Betano fuera de la web pública (solo BFO y The Odds API) — riesgo legal en Chile.
 - 2026-11-29 — Base de datos de cero, sin plan-fase3.md — decisión del usuario.
 - 2026-11-29 — Docs: APP-FLOW, TESTING-GUIDE e IMPLEMENTATION-PLAN (sin TRD), después de P2.
@@ -21,6 +22,9 @@ Máximo ~60 líneas. Solo lo que NO se deduce leyendo el código.
 - La suite se corre con `python -m pytest tests` (sin `tests`, recoge backups/ y falla).
 
 ## Cuidado
+- Antigravity tiene cuota APARTE para modelos de terceros (Claude dentro de agy): se agotó en ~10 min con 2 Opus. Gemini sigue con la suya.
+- "compartir" de ola.py enlaza TODAS las carpetas listadas en CADA worktree: desmontar cada junction (PowerShell LinkType=Junction → cmd /c rmdir) antes de quitar el worktree.
+- 3 Opus en paralelo se comieron ~45 % de la ventana de 5 h de Claude en 25 min: diseño de a uno, o repartir entre proveedores.
 - NUNCA `git worktree remove --force` con junctions dentro: borró data/models/outputs reales el 2026-11-29. Respaldar data/ completa antes de cada ola.
 - backtest_valor.py y backtest_metodo.py ESCRIBEN pkl en models/: no correrlos en experimentos.
 - Con UFC_DB global se rompe test_storage (parchea C.ROOT).
