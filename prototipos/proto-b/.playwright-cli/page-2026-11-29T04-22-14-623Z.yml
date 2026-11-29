@@ -1,0 +1,54 @@
+- generic [ref=e2]:
+  - link "Saltar al contenido" [ref=e3] [cursor=pointer]:
+    - /url: "#contenido"
+  - banner [ref=e4]:
+    - link "Tinta, volver a la cartelera" [ref=e5] [cursor=pointer]:
+      - /url: "#/"
+      - text: TINTA
+      - generic [ref=e7]: pronósticos de peleas
+    - button "Buscar Ctrl K" [ref=e8] [cursor=pointer]:
+      - generic [ref=e10]:
+        - text: Buscar
+        - generic [ref=e14]: Ctrl K
+  - main [ref=e16]:
+    - region "Cargando cartelera" [ref=e17]:
+      - generic [ref=e18]:
+        - heading "Cargando cartelera" [level=1] [ref=e24]
+        - generic [ref=e25]:
+          - generic [ref=e26]: Cartelera
+          - generic [ref=e30]: Peleas con estimación
+          - paragraph [ref=e33]:
+            - text: Estimaciones de un modelo estadístico hechas antes de cada pelea. Acierta cerca de 2 de cada 3 y
+            - strong [ref=e34]: no le gana al mercado
+            - text: . Úsalas para leer la pelea, no para apostar.
+          - generic [aria-hidden] [ref=e35]:
+            - text: "Baja: la cartelera se compone"
+            - generic [ref=e36]: ↓
+    - region [ref=e37]:
+      - generic [ref=e38]:
+        - heading "Cartelera" [level=2] [ref=e40]:
+          - generic [aria-hidden] [ref=e41]:
+            - generic [ref=e42]: C
+            - generic [ref=e43]: a
+            - generic [ref=e44]: r
+            - generic [ref=e45]: t
+            - generic [ref=e46]: e
+            - generic [ref=e47]: l
+            - generic [ref=e48]: e
+            - generic [ref=e49]: r
+            - generic [ref=e50]: a
+        - paragraph [ref=e51]: El porcentaje es la probabilidad de ganar según la mezcla del modelo con el mercado sin margen.
+      - list [ref=e52]:
+        - listitem [aria-hidden] [ref=e53]:
+          - generic [ref=e54]: vs
+        - listitem [aria-hidden] [ref=e74]:
+          - generic [ref=e75]: vs
+        - listitem [aria-hidden] [ref=e95]:
+          - generic [ref=e96]: vs
+        - listitem [aria-hidden] [ref=e116]:
+          - generic [ref=e117]: vs
+        - listitem [aria-hidden] [ref=e137]:
+          - generic [ref=e138]: vs
+        - listitem [aria-hidden] [ref=e158]:
+          - generic [ref=e159]: vs
+    - paragraph [ref=e180]: "Datos: UFCStats, BestFightOdds y cuotas históricas. Modelo propio validado fuera de muestra (acierto 0,67 · AUC 0,73). Sin fotos ni marcas oficiales: los retratos se generan a partir de iniciales."
