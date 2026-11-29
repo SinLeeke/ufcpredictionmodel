@@ -1,0 +1,490 @@
+{
+  "nombre": "UFC Fight Night: Adesanya vs. Pyfer",
+  "fecha": "2026-03-28",
+  "lugar": "Seattle, Washington, USA",
+  "peleas": [
+    {
+      "id_a": "alexia-thainara",
+      "id_b": "bruna-brasil",
+      "division": "Women's Strawweight",
+      "es_titulo": false,
+      "probabilidades": {
+        "modelo": {
+          "a": 0.9145582,
+          "b": 0.08544180000000001
+        },
+        "mercado_sin_margen": {
+          "a": 0.7806354009077155,
+          "b": 0.21936459909228445
+        },
+        "mezcla": {
+          "a": 0.8512559295588807,
+          "b": 0.14874407044111926
+        }
+      },
+      "probabilidades_metodo": {
+        "a": {
+          "ko_tko": 0.112449735,
+          "sumision": 0.3634957,
+          "decision": 0.32845762
+        },
+        "b": {
+          "ko_tko": 0.07861321,
+          "sumision": 0.028163169,
+          "decision": 0.08882053
+        }
+      },
+      "margen_incertidumbre": null,
+      "cuotas_americanas_bfo": null,
+      "resultado": {
+        "ganador": "alexia-thainara",
+        "metodo": "Decision",
+        "asalto": 3
+      }
+    },
+    {
+      "id_a": "navajo-stirling",
+      "id_b": "bruno-lopes",
+      "division": "Light Heavyweight",
+      "es_titulo": false,
+      "probabilidades": {
+        "modelo": {
+          "a": 0.7008617,
+          "b": 0.29913829999999997
+        },
+        "mercado_sin_margen": {
+          "a": 0.7696245733788397,
+          "b": 0.23037542662116028
+        },
+        "mezcla": {
+          "a": 0.8080813747991219,
+          "b": 0.1919186252008781
+        }
+      },
+      "probabilidades_metodo": {
+        "a": {
+          "ko_tko": 0.2963383,
+          "sumision": 0.060199376,
+          "decision": 0.33663103
+        },
+        "b": {
+          "ko_tko": 0.067980886,
+          "sumision": 0.025657224,
+          "decision": 0.21319321
+        }
+      },
+      "margen_incertidumbre": null,
+      "cuotas_americanas_bfo": {
+        "a": -440.0,
+        "b": 600.0
+      },
+      "resultado": {
+        "ganador": "navajo-stirling",
+        "metodo": "KO/TKO",
+        "asalto": 2
+      }
+    },
+    {
+      "id_a": "casey-oneill",
+      "id_b": "gabriella-fernandes",
+      "division": "Women's Flyweight",
+      "es_titulo": false,
+      "probabilidades": {
+        "modelo": {
+          "a": 0.69337,
+          "b": 0.30662999999999996
+        },
+        "mercado_sin_margen": {
+          "a": 0.5,
+          "b": 0.5
+        },
+        "mezcla": {
+          "a": 0.5319922761364467,
+          "b": 0.46800772386355327
+        }
+      },
+      "probabilidades_metodo": {
+        "a": {
+          "ko_tko": 0.18051106,
+          "sumision": 0.12081388,
+          "decision": 0.33327168
+        },
+        "b": {
+          "ko_tko": 0.118333496,
+          "sumision": 0.033762116,
+          "decision": 0.21330777
+        }
+      },
+      "margen_incertidumbre": null,
+      "cuotas_americanas_bfo": null,
+      "resultado": {
+        "ganador": "casey-oneill",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      }
+    },
+    {
+      "id_a": "marcin-tybura",
+      "id_b": "tyrell-fortune",
+      "division": "Heavyweight",
+      "es_titulo": false,
+      "probabilidades": {
+        "modelo": {
+          "a": 0.5239738,
+          "b": 0.47602619999999995
+        },
+        "mercado_sin_margen": {
+          "a": 0.48124062031015497,
+          "b": 0.5187593796898451
+        },
+        "mezcla": {
+          "a": 0.4834859840589069,
+          "b": 0.516514015941093
+        }
+      },
+      "probabilidades_metodo": {
+        "a": {
+          "ko_tko": 0.105086245,
+          "sumision": 0.071865246,
+          "decision": 0.31627947
+        },
+        "b": {
+          "ko_tko": 0.15202855,
+          "sumision": 0.058115065,
+          "decision": 0.2966255
+        }
+      },
+      "margen_incertidumbre": null,
+      "cuotas_americanas_bfo": {
+        "a": 116.0,
+        "b": -122.0
+      },
+      "resultado": {
+        "ganador": "tyrell-fortune",
+        "metodo": "Decision",
+        "asalto": 3
+      }
+    },
+    {
+      "id_a": "chase-hooper",
+      "id_b": "lance-gibson-jr",
+      "division": "Lightweight",
+      "es_titulo": false,
+      "probabilidades": {
+        "modelo": {
+          "a": 0.7385745,
+          "b": 0.2614255
+        },
+        "mercado_sin_margen": {
+          "a": 0.6955128205128205,
+          "b": 0.3044871794871795
+        },
+        "mezcla": {
+          "a": 0.741930579992708,
+          "b": 0.25806942000729205
+        }
+      },
+      "probabilidades_metodo": {
+        "a": {
+          "ko_tko": 0.1508267,
+          "sumision": 0.30789363,
+          "decision": 0.24615353
+        },
+        "b": {
+          "ko_tko": 0.09632443,
+          "sumision": 0.030134674,
+          "decision": 0.16866708
+        }
+      },
+      "margen_incertidumbre": null,
+      "cuotas_americanas_bfo": {
+        "a": -280.0,
+        "b": 320.0
+      },
+      "resultado": {
+        "ganador": "lance-gibson-jr",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      }
+    },
+    {
+      "id_a": "ignacio-bahamondes",
+      "id_b": "tofiq-musayev",
+      "division": "Lightweight",
+      "es_titulo": false,
+      "probabilidades": {
+        "modelo": {
+          "a": 0.7117284,
+          "b": 0.28827159999999996
+        },
+        "mercado_sin_margen": {
+          "a": 0.7050037341299478,
+          "b": 0.29499626587005223
+        },
+        "mezcla": {
+          "a": 0.7472013520475163,
+          "b": 0.25279864795248375
+        }
+      },
+      "probabilidades_metodo": {
+        "a": {
+          "ko_tko": 0.1867788,
+          "sumision": 0.23260128,
+          "decision": 0.27871317
+        },
+        "b": {
+          "ko_tko": 0.063146904,
+          "sumision": 0.031236324,
+          "decision": 0.20752355
+        }
+      },
+      "margen_incertidumbre": null,
+      "cuotas_americanas_bfo": {
+        "a": -295.0,
+        "b": 280.0
+      },
+      "resultado": {
+        "ganador": "tofiq-musayev",
+        "metodo": "Decision",
+        "asalto": 3
+      }
+    },
+    {
+      "id_a": "terrance-mckinney",
+      "id_b": "kyle-nelson",
+      "division": "Lightweight",
+      "es_titulo": false,
+      "probabilidades": {
+        "modelo": {
+          "a": 0.65856004,
+          "b": 0.34143996
+        },
+        "mercado_sin_margen": {
+          "a": 0.5667244367417678,
+          "b": 0.43327556325823224
+        },
+        "mezcla": {
+          "a": 0.5971032763452715,
+          "b": 0.4028967236547285
+        }
+      },
+      "probabilidades_metodo": {
+        "a": {
+          "ko_tko": 0.23634651,
+          "sumision": 0.2631566,
+          "decision": 0.22453818
+        },
+        "b": {
+          "ko_tko": 0.0988999,
+          "sumision": 0.05412347,
+          "decision": 0.12293534
+        }
+      },
+      "margen_incertidumbre": null,
+      "cuotas_americanas_bfo": {
+        "a": -150.0,
+        "b": 165.0
+      },
+      "resultado": {
+        "ganador": "terrance-mckinney",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      }
+    },
+    {
+      "id_a": "mansur-abdulmalik",
+      "id_b": "yousri-belgaroui",
+      "division": "Middleweight",
+      "es_titulo": false,
+      "probabilidades": {
+        "modelo": {
+          "a": 0.5281646,
+          "b": 0.4718354
+        },
+        "mercado_sin_margen": {
+          "a": 0.5783762583344229,
+          "b": 0.42162374166557715
+        },
+        "mezcla": {
+          "a": 0.5889008516546334,
+          "b": 0.41109914834536665
+        }
+      },
+      "probabilidades_metodo": {
+        "a": {
+          "ko_tko": 0.23229364,
+          "sumision": 0.17048639,
+          "decision": 0.21467814
+        },
+        "b": {
+          "ko_tko": 0.14994872,
+          "sumision": 0.038761184,
+          "decision": 0.19383197
+        }
+      },
+      "margen_incertidumbre": null,
+      "cuotas_americanas_bfo": null,
+      "resultado": {
+        "ganador": "yousri-belgaroui",
+        "metodo": "KO/TKO",
+        "asalto": 3
+      }
+    },
+    {
+      "id_a": "julian-erosa",
+      "id_b": "lerryan-douglas",
+      "division": "Featherweight",
+      "es_titulo": false,
+      "probabilidades": {
+        "modelo": {
+          "a": 0.4899836,
+          "b": 0.5100164
+        },
+        "mercado_sin_margen": {
+          "a": 0.28150134048257375,
+          "b": 0.7184986595174263
+        },
+        "mezcla": {
+          "a": 0.26518252173673995,
+          "b": 0.73481747826326
+        }
+      },
+      "probabilidades_metodo": {
+        "a": {
+          "ko_tko": 0.10072449,
+          "sumision": 0.10871105,
+          "decision": 0.13443758
+        },
+        "b": {
+          "ko_tko": 0.41136467,
+          "sumision": 0.04912702,
+          "decision": 0.19563518
+        }
+      },
+      "margen_incertidumbre": null,
+      "cuotas_americanas_bfo": null,
+      "resultado": {
+        "ganador": "lerryan-douglas",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      }
+    },
+    {
+      "id_a": "michael-chiesa",
+      "id_b": "niko-price",
+      "division": "Welterweight",
+      "es_titulo": false,
+      "probabilidades": {
+        "modelo": {
+          "a": 0.68918604,
+          "b": 0.31081395999999994
+        },
+        "mercado_sin_margen": {
+          "a": 0.8540284360189573,
+          "b": 0.14597156398104272
+        },
+        "mezcla": {
+          "a": 0.8843904021106808,
+          "b": 0.11560959788931924
+        }
+      },
+      "probabilidades_metodo": {
+        "a": {
+          "ko_tko": 0.10483952,
+          "sumision": 0.19286601,
+          "decision": 0.37814057
+        },
+        "b": {
+          "ko_tko": 0.16054285,
+          "sumision": 0.029515047,
+          "decision": 0.13409601
+        }
+      },
+      "margen_incertidumbre": null,
+      "cuotas_americanas_bfo": null,
+      "resultado": {
+        "ganador": "michael-chiesa",
+        "metodo": "Submission",
+        "asalto": 1
+      }
+    },
+    {
+      "id_a": "alexa-grasso",
+      "id_b": "maycee-barber",
+      "division": "Women's Flyweight",
+      "es_titulo": false,
+      "probabilidades": {
+        "modelo": {
+          "a": 0.2980842,
+          "b": 0.7019158
+        },
+        "mercado_sin_margen": {
+          "a": 0.42162374166557726,
+          "b": 0.5783762583344227
+        },
+        "mezcla": {
+          "a": 0.3831454747135235,
+          "b": 0.6168545252864766
+        }
+      },
+      "probabilidades_metodo": {
+        "a": {
+          "ko_tko": 0.07740228,
+          "sumision": 0.041443266,
+          "decision": 0.1754356
+        },
+        "b": {
+          "ko_tko": 0.16176209,
+          "sumision": 0.05237282,
+          "decision": 0.49158397
+        }
+      },
+      "margen_incertidumbre": null,
+      "cuotas_americanas_bfo": null,
+      "resultado": {
+        "ganador": "alexa-grasso",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      }
+    },
+    {
+      "id_a": "israel-adesanya",
+      "id_b": "joe-pyfer",
+      "division": "Middleweight",
+      "es_titulo": false,
+      "probabilidades": {
+        "modelo": {
+          "a": 0.3659956,
+          "b": 0.6340044
+        },
+        "mercado_sin_margen": {
+          "a": 0.5330897279740154,
+          "b": 0.46691027202598456
+        },
+        "mezcla": {
+          "a": 0.5142451705171391,
+          "b": 0.48575482948286086
+        }
+      },
+      "probabilidades_metodo": {
+        "a": {
+          "ko_tko": 0.09087156,
+          "sumision": 0.031520613,
+          "decision": 0.22867629
+        },
+        "b": {
+          "ko_tko": 0.23602474,
+          "sumision": 0.11015049,
+          "decision": 0.3027563
+        }
+      },
+      "margen_incertidumbre": null,
+      "cuotas_americanas_bfo": null,
+      "resultado": {
+        "ganador": "joe-pyfer",
+        "metodo": "KO/TKO",
+        "asalto": 2
+      }
+    }
+  ]
+}
