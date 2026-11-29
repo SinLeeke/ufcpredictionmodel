@@ -3,7 +3,7 @@
 Máximo ~60 líneas. Solo lo que NO se deduce leyendo el código.
 
 ## Estado
-- 2026-11-29 — Encargo "web premiada + lista para publicar" en 6 olas. Ola 1 cerrada (P1 respondida). Ola 2: 3 prototipos + arquitecto, hacia P2.
+- 2026-11-29 — Encargo "web premiada + lista para publicar" en 6 olas. Ola 1 cerrada (P1 respondida). Ola 2: 3 prototipos + arquitecto, hacia P2. Ola 2a integrada (datos de prototipos, test Polymarket, decisiones/esquema/contrato); suite 443 en verde. Faltan los 3 prototipos (worktrees en .claude/worktrees/agent-*, ramificados de main 9e49e74).
 - Diagnóstico: docs/diagnostico/resumen-ola1.md. Línea base: docs/diagnostico/linea-base-modelo.md (python -m modelado.linea_base).
 
 ## Decisiones
