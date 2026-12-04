@@ -132,7 +132,7 @@ Fecha: 2026-12-04 · Fuentes: `.orquestar/brief.md` (reparto del jefe), `docs/TR
 en B y C; suites node verdes; `ui_contraste.test.cjs` verde.
 
 ### Ola 3 — Inicio, estados de Cartelera, transición y pruebas
-- [ ] **P09** — Inicio reordenado, esqueleto/error de Cartelera y transición
+- [x] **P09** — Inicio reordenado, esqueleto/error de Cartelera y transición
   - Features/pantallas: F2, F9, F10 · S1, S2, S6
   - Archivos: `webui/static/index.html`, `webui/static/app.js`, `webui/static/style.css`
   - Cambio: en `#tab-inicio` (index.html 142-177) orden portada → `#resultados` → `#vivo` →
@@ -145,7 +145,7 @@ en B y C; suites node verdes; `ui_contraste.test.cjs` verde.
   - VERIFICAR: `node --test tests/*.test.cjs && NODE_PATH=$(npm root -g) node .orquestar/p09.js`
     (orden de Inicio, clic en "Ver pronósticos", sin transición tras 3 polls)
   - Skills: choreograph, impeccable, animate · Turnos: 60
-- [ ] **P10** — Pruebas de los helpers nuevos
+- [x] **P10** — Pruebas de los helpers nuevos
   - Features/pantallas: F1, F4, F5, F6, F7, F8, F9
   - Archivos: `tests/ui_vida.test.cjs`
   - Cambio: con `vm` cargar de app.js `const NBSP_FINO =`…`const cls =`, `const claseConf =`…
@@ -161,7 +161,7 @@ los 2 fallos previos; `node --test tests/*.test.cjs`, `node tests/test_analisis.
 `node --check webui/static/*.js`; `git diff` vacío en `src/`, `modelado/`, `config.py`, `webui/*.py`.
 
 ### Ola 4 — Documentación, verificación y cierre
-- [ ] **P11** — DESIGN.md con reglas de movimiento
+- [x] **P11** — DESIGN.md con reglas de movimiento
   - Features/pantallas: F12
   - Archivos: `DESIGN.md`
   - Cambio: ampliar "### Movimiento" (DESIGN.md:589-647) con una fila por F3-F10 (propiedad,
