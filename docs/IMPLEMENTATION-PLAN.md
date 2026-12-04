@@ -61,7 +61,7 @@ Fecha: 2026-12-04 · Fuentes: `.orquestar/brief.md` (reparto del jefe), `docs/TR
   - Acepta: T-F9-01, T-F9-02 (T-F9-03 en checklist) · R6, R7
   - VERIFICAR: `node --test tests/ui_explorar.test.cjs && NODE_PATH=$(npm root -g) node .orquestar/verificar.js peleadores b 390 .orquestar/logs/p03.png`
   - Skills: impeccable, ui-ux-pro-max · Turnos: 40
-- [ ] **P04** — Índice sticky con scroll-spy y anterior/siguiente
+- [x] **P04** — Índice sticky con scroll-spy y anterior/siguiente
   - Features/pantallas: F4, F5 · S2
   - Archivos: `webui/static/indice.js`, `webui/static/indice.css`
   - Cambio: helper puro `vecinas(ids, id)` → `{ anterior, siguiente }` (null en extremos). Índice
@@ -92,7 +92,7 @@ Fecha: 2026-12-04 · Fuentes: `.orquestar/brief.md` (reparto del jefe), `docs/TR
 `node --check webui/static/*.js` verdes; capturas B/C 1440/390 revisadas por el jefe.
 
 ### Ola 2 — Cartelera: fila, cara a cara, entrada
-- [ ] **P06** — Jerarquía del pronóstico en la fila plegada
+- [x] **P06** — Jerarquía del pronóstico en la fila plegada
   - Features/pantallas: F1 · S2 (y la estelar de S1 en P09)
   - Archivos: `webui/static/app.js`, `webui/static/style.css`
   - Cambio: helper puro `veredictoFila(p)` justo antes de `function repartoPlegado(` (app.js:1967,
@@ -105,7 +105,7 @@ Fecha: 2026-12-04 · Fuentes: `.orquestar/brief.md` (reparto del jefe), `docs/TR
   - Acepta: T-F1-01, T-F1-02, T-F1-03, T-F1-04 · R7, R12, R13, R14, R15
   - VERIFICAR: `node --test tests/ui_cards.test.cjs tests/ui_contraste.test.cjs && NODE_PATH=$(npm root -g) node .orquestar/verificar.js cartelera juez 390 .orquestar/logs/p06.png`
   - Skills: impeccable, design-taste-frontend · Turnos: 55
-- [ ] **P07** — Comparador cara a cara
+- [x] **P07** — Comparador cara a cara
   - Features/pantallas: F7 · S2
   - Archivos: `webui/static/cara.js`, `webui/static/cara.css`
   - Cambio: helper puro `filasCara(p)` → filas probabilidad, récord W-L, % victorias, `slpm`,
@@ -116,7 +116,7 @@ Fecha: 2026-12-04 · Fuentes: `.orquestar/brief.md` (reparto del jefe), `docs/TR
   - Acepta: T-F7-01, T-F7-02, T-F7-03 · R1, R5, R7, R13, R14, R15
   - VERIFICAR: `node --check webui/static/cara.js && NODE_PATH=$(npm root -g) node .orquestar/verificar.js cartelera juez 390 .orquestar/logs/p07.png --abrir`
   - Skills: impeccable, animate, ui-ux-pro-max · Turnos: 55
-- [ ] **P08** — Barras y cifras de la fila al entrar en pantalla
+- [x] **P08** — Barras y cifras de la fila al entrar en pantalla
   - Features/pantallas: F8 · S2
   - Archivos: `webui/static/entrada.js`, `webui/static/entrada.css`
   - Cambio: helper puro `retrasoEntrada(i)` = `min(i, 12) × 28` ms. IntersectionObserver sobre las
