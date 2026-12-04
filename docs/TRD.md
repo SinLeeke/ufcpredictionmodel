@@ -185,6 +185,9 @@ funciona (entrar a la jaula, conteos, despliegue de combates, pestañas, repetic
 - 2026-12-04 — (P6 resuelta) Sin cartelera cargada, la portada es un estado vacío que explica y lleva
   a Cargar; después siguen los resultados.
 
+- 2026-12-04 — (plan) Los verbos de F1 llevan siempre la cifra; el valor de `mercado.veredicto` se
+  resume en palabra corta como en Combinada; F6 también va en la fila plegada, solo con mouse.
+
 ## 7 Preguntas abiertas
 
 - Ninguna abierta al cerrar el TRD: las seis del arquitecto se resolvieron arriba (P1-P6). Si el
