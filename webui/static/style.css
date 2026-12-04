@@ -204,7 +204,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
 .botonera{display:flex;gap:8px;flex-wrap:wrap}
 
 /* --------------------------- barra superior --------------------------- */
-.barra-superior{position:sticky;top:0;z-index:30;transition:transform .28s var(--ease-out)}
+.barra-superior{position:sticky;top:0;z-index:30;transition:transform var(--dur-viaje) var(--ease-out)}
 .barra-superior.oculta{transform:translateY(-100%)}
 .cab{
   display:flex;align-items:center;gap:22px;min-height:60px;padding:0 28px;
@@ -331,9 +331,9 @@ button:disabled{opacity:.45;cursor:not-allowed}
   background:var(--txt);color:var(--bg);
   /* Escondido: arriba y transparente. Sale más rápido (160 ms) de lo que entra (220 ms). */
   opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,-10px);
-  transition:opacity 160ms var(--ease-out),transform 160ms var(--ease-out),visibility 0s linear 160ms,translate .28s var(--ease-out)}
+  transition:opacity 160ms var(--ease-out),transform 160ms var(--ease-out),visibility 0s linear 160ms,translate var(--dur-viaje) var(--ease-out)}
 .barra.visible{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0);
-  transition:opacity 220ms var(--ease-out),transform 220ms var(--ease-out),visibility 0s,translate .28s var(--ease-out)}
+  transition:opacity 220ms var(--ease-out),transform 220ms var(--ease-out),visibility 0s,translate var(--dur-viaje) var(--ease-out)}
 .cab-oculta .barra{translate:0 calc(var(--alto-cab,84px) * -1)}
 .barra.error{background:var(--error);color:var(--sobre-solido)}
 .barra.visible{cursor:pointer}               /* un clic lo cierra (app.js) */
@@ -532,6 +532,18 @@ main{padding:30px 28px 70px;max-width:1300px;margin:0 auto;width:100%;flex:1 0 a
 .combate-desplegable:not(.combate-titulo) .ac-prob .ac-v[data-lado],
 .combate-desplegable:not(.combate-titulo) .estelar-datos-nombres [data-lado]{color:var(--color-esquina)}
 .combate-desplegable:not(.combate-titulo) .duelo-barra i[data-lado]{background:var(--color-esquina)}
+/* Jerarquía de la fila plegada: quién gana → cuánto → factores. El favorito
+   lleva la tinta plena; el otro baja a --txt2 (AA sobre la superficie). */
+.combate-rotulo{min-width:0;display:flex;flex-direction:column;gap:3px}
+.combate-nombres[data-fav="a"] b[data-lado="b"],.combate-nombres[data-fav="b"] b[data-lado="a"]{color:var(--txt2);font-weight:600}
+.combate-titulo .combate-nombres[data-fav="a"] b[data-lado="b"],.combate-titulo .combate-nombres[data-fav="b"] b[data-lado="a"]{color:var(--txt2)}
+.fila-veredicto{display:flex;align-items:baseline;gap:8px;min-width:0;font:700 16px/1.2 var(--display);color:var(--txt)}
+.fila-gana{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fila-cifra{flex:none;font-weight:800;font-variant-numeric:tabular-nums}
+.fila-factores{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;font:600 13px/1.2 var(--display);color:var(--txt2)}
+.fila-factores .pill{font-size:11px;padding:3px 7px}
+.fila-valor{color:var(--txt)}
+.combate-cab .pill.res{margin-left:0}
 /* El reparto en chico de la fila plegada (repartoPlegado). Al abrir se funde:
    la barra grande de adentro ya lo dice. */
 .combate-reparto{display:grid;grid-template-columns:auto 112px auto;align-items:center;gap:8px;margin-left:auto;flex:none;
@@ -544,7 +556,6 @@ main{padding:30px 28px 70px;max-width:1300px;margin:0 auto;width:100%;flex:1 0 a
    quedan en la misma columna aunque una diga JUSTA y otra NO FIABLE. */
 .combate-reparto>span{min-width:2.6em}
 .combate-reparto>span[data-lado="a"]{text-align:right}
-.combate-reparto+.pill{min-width:76px;text-align:center}
 /* En una repetición la fila suma los sellos del resultado: "FALLÓ" es más angosto
    que "ACERTÓ" o "MÉTODO" y corría las barras 9 px. También van a ancho fijo. */
 .combate-cab .pill.res{min-width:77px;text-align:center}
@@ -555,6 +566,7 @@ main{padding:30px 28px 70px;max-width:1300px;margin:0 auto;width:100%;flex:1 0 a
      sellos, la barra y la flecha, y los nombres quedaban de a una letra por
      línea. Si no cabe todo, la barra y los sellos pasan a una segunda línea. */
   .combate-rotulo{flex:1 1 180px}
+  .fila-factores{font-size:12px}
   .combate-flecha{margin-left:auto}    /* a la derecha también cuando pasa a la segunda línea */
   /* En el celular no caben las cifras: queda la barra, cuyo color dice la esquina. */
   .combate-reparto{grid-template-columns:56px;gap:0}
@@ -858,13 +870,46 @@ td .pelea-debut{display:block;width:fit-content;margin-top:5px}
 .inicio-fuente{margin:14px 0 0;font-size:12.5px;line-height:1.5;color:var(--tenue);max-width:70ch}
 .inicio-fuente b{color:var(--txt2)}
 
-/* La cartelera que ya está cargada, como el rótulo de "a continuación". */
-.inicio-actual{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:18px;padding:12px 16px;
-  background:var(--txt);color:var(--bg)}
+/* La portada de Inicio: la cartelera cargada, como el cartel del canal. */
+.inicio-actual{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) auto;align-items:center;gap:8px 28px;
+  margin-bottom:22px;padding:18px 22px;background:var(--txt);color:var(--bg)}
 .inicio-actual small{font:700 12.5px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;opacity:.75}
-.inicio-actual b{font:800 20px/1.1 var(--display);text-transform:uppercase}
-.inicio-actual .secundario{margin-left:auto;border-color:var(--bg);color:var(--bg)}
-.inicio-actual .secundario:hover:not(:disabled){background:var(--bg);color:var(--txt)}
+.portada-nombre{margin:6px 0 0;font:800 clamp(24px,3vw,34px)/1.05 var(--display);text-transform:uppercase}
+.portada-meta{margin:8px 0 0;font-size:14px;opacity:.85}
+.portada-estelar b{display:block;margin-top:6px;font:800 20px/1.15 var(--display);text-transform:uppercase}
+.portada-estelar b span{font-weight:600;opacity:.6;text-transform:lowercase}
+.portada-veredicto{margin:6px 0 8px;font-size:14px}
+.portada-veredicto span{font:700 14px var(--display);margin-left:6px}
+.inicio-actual .duelo-barra{height:7px}
+.inicio-actual .duelo-barra i[data-lado]{background:color-mix(in srgb,var(--bg) 35%,transparent)}
+.inicio-actual .duelo-barra i.fav{background:var(--bg)}
+.inicio-actual .primario{background:var(--bg);border-color:var(--bg);color:var(--txt)}
+.inicio-actual .primario:hover:not(:disabled){background:transparent;color:var(--bg)}
+.inicio-actual[data-vacia]{display:block;background:var(--sup);color:var(--txt);border-top:3px solid var(--txt)}
+.portada-vacia b{font:800 20px/1.1 var(--display);text-transform:uppercase}
+.portada-vacia p{margin:8px 0 14px;max-width:60ch;color:var(--txt2)}
+.inicio-actual[data-vacia] .primario{background:var(--txt);border-color:var(--txt);color:var(--sup)}
+[data-estilo="juez"] .inicio-actual:not([data-vacia]){background:var(--sup);color:var(--txt);border:1.5px solid var(--forma);
+  box-shadow:inset 0 0 0 4px var(--sup),inset 0 0 0 5px var(--forma)}
+[data-estilo="juez"] .portada-nombre,[data-estilo="juez"] .portada-estelar b,[data-estilo="juez"] .portada-veredicto span{font-family:var(--maquina);letter-spacing:-.04em}
+[data-estilo="juez"] .portada-veredicto span{color:var(--lapiz)}
+[data-estilo="juez"] .inicio-actual .duelo-barra i[data-lado]{background:var(--linea)}
+[data-estilo="juez"] .inicio-actual .duelo-barra i.fav{background:var(--lapiz)}
+[data-estilo="juez"] .inicio-actual:not([data-vacia]) .primario{background:var(--txt);border-color:var(--txt);color:var(--sup)}
+.col-vacio{border-top:3px solid var(--txt)}
+@media (max-width:900px){.inicio-actual{grid-template-columns:minmax(0,1fr)}}
+
+/* Cartelera: la forma de lo que viene, o el error con salida. */
+.cart-esq{padding:4px 0 18px}
+.cart-esq i{display:block;background:var(--sup2)}
+.cart-esq-cab i:first-child{width:min(420px,60%);height:34px}
+.cart-esq-cab i:last-child{width:min(260px,40%);height:14px;margin-top:10px}
+.cart-esq-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}
+.cart-esq-kpis i{height:76px}
+.cart-esq-lista{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.cart-esq-fila{display:grid;grid-template-columns:1fr 120px 1fr;gap:16px;padding:14px;background:var(--sup)}
+.cart-esq-fila i{height:16px}
+.cart-error{margin:0 0 18px}
 
 /* La nota de portada: la foto entera con el titular encima, como el cartel de
    apertura del noticiero. El velo oscuro solo cubre la parte del texto. */
@@ -1081,7 +1126,8 @@ summary.res-cab:focus-visible{outline:2px solid var(--marca);outline-offset:-2px
   .np-texto{padding:16px}
   .notas-destacadas{grid-template-columns:minmax(0,1fr)}
   .titular{grid-template-columns:42px minmax(0,1fr) auto;padding:12px}
-  .inicio-actual .secundario{margin-left:0}
+  .inicio-actual{grid-template-columns:minmax(0,1fr);padding:16px}
+  .cart-esq-kpis{grid-template-columns:repeat(2,1fr)}
 }
 @media (prefers-reduced-motion:reduce){
   .nota-portada img,.nd-imagen img{transition:none}
@@ -1659,7 +1705,7 @@ pre#log:empty::before{content:"Acá aparece lo que va haciendo cada tarea, líne
 /* Es la pantalla de LEER: una columna de lectura (~70 caracteres) y, al lado, un
    índice fijo que marca dónde vas. */
 .guia-marco{display:grid;grid-template-columns:220px minmax(0,780px);gap:56px;justify-content:center;align-items:start}
-.guia-indice{position:sticky;top:calc(var(--alto-cab,84px) + 22px);display:grid;gap:2px;transition:translate .28s var(--ease-out)}
+.guia-indice{position:sticky;top:calc(var(--alto-cab,84px) + 22px);display:grid;gap:2px;transition:translate var(--dur-viaje) var(--ease-out)}
 /* Si la cabecera se esconde, el índice sube con ella (translate, no top). */
 .cab-oculta .guia-indice{translate:0 calc(var(--alto-cab,84px) * -1)}
 .guia-indice-tit{font:700 13px/1 var(--display);letter-spacing:.09em;text-transform:uppercase;color:var(--tenue);margin:0 0 8px}
@@ -2267,7 +2313,24 @@ pre#log:empty::before{content:"Acá aparece lo que va haciendo cada tarea, líne
    las pestañas y, con una repetición cargada, "Guía" quedaba fuera de la vista. */
 @media (min-width:1361px){
   .tabs{flex:none}
-  .cartelera-caja{flex:1 1 0}
+  /* El nombre conserva un mínimo legible (120 px + regla + ×): el que cede antes
+     es el reloj, que se corta con puntos suspensivos. */
+  .cartelera-caja{flex:1 1 0;min-width:166px}
+  .cartelera-activa{flex:1 1 auto;min-width:120px}
+  .cabecera-acciones{flex:0 1 auto;min-width:0}
+  .reloj-caja{min-width:0;flex:0 1 auto}
+  #reloj{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
+/* Con el reloj apretado solo queda su punto de estado (el texto sigue en el title):
+   un "a." cortado a medias se leía como un error. */
+@media (min-width:1361px) and (max-width:1520px){
+  #reloj{display:none}
+}
+/* Con EN VIVO o una repetición a la vista, el nombre ya no cabe junto a las 8
+   pestañas: se oculta entero (sin resto de borde) en vez de aplastarse. */
+@media (min-width:1361px) and (max-width:1620px){
+  .cab:has(#vivo-caja:not(.oculto)) .cartelera-caja,
+  .cab:has(#repe-caja:not(.oculto)) .cartelera-caja{display:none}
 }
 
 /* ------------------------- consenso del mercado ------------------------ */

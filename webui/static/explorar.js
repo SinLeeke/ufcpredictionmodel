@@ -1,6 +1,20 @@
 /* Rankings importados y catálogo local. La navegación no consume los scrapers. */
 const EXP = { rankings: null, division: 0, q: '', tramo: '', offset: 0, request: 0, cuotas: null, pedidoHistorial: 0,
   perfil: null, origenPerfil: null };
+// Qué decir cuando no hay filas: distingue "esta instalación no trae la base"
+// (demo) de "tu filtro no encontró nada". Puro: sin DOM ni esc (solo texto fijo).
+function vacioExplorar({tipo, total = 0, q = '', tramo = ''} = {}) {
+  const filtrado = tipo === 'peleadores' && !!(q || tramo);
+  if (total > 0 && tipo === 'peleadores') return null;
+  if (filtrado) return {causa: 'sin-resultados', titulo: 'Sin resultados',
+    texto: 'No encontré peleadores con estos filtros. Prueba otro apellido o elige Todos.'};
+  return {causa: 'sin-base', titulo: tipo === 'rankings' ? 'Rankings sin base local' : 'Sin base local de peleadores',
+    texto: 'La demo no trae la base de peleadores. Construye la base (README › Construir la base) para ver rankings y fichas.'};
+}
+const htmlVacio = v => `<div class="rk-vacio explora-vacio" data-causa="${v.causa}"><h2>${v.titulo}</h2><p>${v.texto}</p></div>`;
+const htmlErrorExplorar = (texto, id) => `<div class="rk-error"><p role="alert">${texto}</p><button type="button" class="secundario" id="${id}">Reintentar</button></div>`;
+const esqueletoCatalogo = () => `<ul class="catalogo-lista catalogo-cargando" aria-hidden="true">${
+  Array.from({length: 6}, () => '<li class="catalogo-fila catalogo-esq"><div class="catalogo-foto"></div><div class="catalogo-identidad"><i></i><i></i></div><span class="catalogo-esq-reg"></span></li>').join('')}</ul>`;
 const pesosEs = {"Men's Pound-for-Pound":'Libra por libra · hombres', "Women's Pound-for-Pound":'Libra por libra · mujeres',
   'Flyweight':'Mosca','Bantamweight':'Gallo','Featherweight':'Pluma','Lightweight':'Ligero',
   'Welterweight':'Wélter','Middleweight':'Medio','Light Heavyweight':'Semipesado','Heavyweight':'Pesado',
@@ -105,13 +119,19 @@ async function cargarRankings() {
   if (EXP.rankings) return pintarRanking(false);
   $('#ranking-lista').innerHTML = esqueletoRanking();
   try {
-    EXP.rankings = await api('/api/rankings');
+    const datos = await api('/api/rankings');
+    if (!datos.divisiones?.length) {
+      $('#rankings-fecha').innerHTML = '';
+      $('#ranking-lista').innerHTML = htmlVacio(vacioExplorar({tipo: 'rankings'}));
+      return;
+    }
+    EXP.rankings = datos;
     $('#rankings-fecha').innerHTML = `<span class="rk-sello">Captura · ${esc(fechaExplorar(EXP.rankings.fecha))}</span>
       <span>Las posiciones son las de esa fecha. <a href="https://www.ufc.com/rankings" target="_blank" rel="noopener">Fuente oficial UFC</a></span>`;
     pintarMenuRanking();
     pintarRanking(true);
   } catch (e) {
-    $('#ranking-lista').innerHTML = '<div class="rk-error"><p>No pude abrir los rankings guardados.</p><button type="button" class="secundario" id="rk-reintentar">Reintentar</button></div>';
+    $('#ranking-lista').innerHTML = htmlErrorExplorar('No pude abrir los rankings guardados. Revisa la conexión con el servidor.', 'rk-reintentar');
     $('#rk-reintentar').onclick = cargarRankings;
   }
 }
@@ -179,7 +199,7 @@ function pintarRanking(animar) {
   const r = EXP.rankings, d = r.divisiones[EXP.division];
   marcarDivision(animar);
   const caja = $('#ranking-lista');
-  if (!d) { caja.innerHTML = '<div class="rk-vacio"><h2>Rankings todavía no importados</h2><p>Se mostrarán aquí al cargar una captura oficial.</p></div>'; return; }
+  if (!d) { caja.innerHTML = htmlVacio(vacioExplorar({tipo: 'rankings'})); return; }
   const grupo = gruposRanking(r).find(g => g.divisiones.includes(EXP.division));
   caja.innerHTML = `<div class="rk-cab"><h2>${esc(pesoTitulo(d))}</h2>${grupo ? `<span class="rk-genero">${esc(grupo.titulo)}</span>` : ''}</div>${
     d.peleadores.length ? `<ol class="ranking-aspirantes">${d.peleadores.map(p => filaRanking(p, d)).join('')}</ol>`
@@ -326,6 +346,9 @@ async function buscarPeleadores(mas=false) {
   $('#catalogo-total').textContent = 'Buscando en la base local…';
   $('#catalogo-lista').setAttribute('aria-busy', 'true');
   $('#catalogo-mas').disabled = true;
+  const caja0 = $('#catalogo-lista');
+  caja0.querySelector('.catalogo-error')?.remove();
+  if (!mas && !caja0.querySelector('.catalogo-fila')) caja0.innerHTML = esqueletoCatalogo();
   try {
     const d = await api(`/api/peleadores?q=${encodeURIComponent(EXP.q)}&offset=${EXP.offset}&limite=40&tramo=${encodeURIComponent(EXP.tramo)}`);
     if (seq !== EXP.request) return;
@@ -341,10 +364,11 @@ async function buscarPeleadores(mas=false) {
     const fantasmas = flip ? Array.from(lista.querySelectorAll('.catalogo-fila[data-id]'), li =>
       [li.dataset.id, li.cloneNode(true), li.getBoundingClientRect()]) : [];
     if (mas) $('#catalogo-lista ul').insertAdjacentHTML('beforeend',rows);
-    else $('#catalogo-lista').innerHTML = rows ? `<ul class="catalogo-lista">${rows}</ul>` : '<p>No encontré peleadores con estos filtros. Prueba otro apellido o elige Todos.</p>';
+    else $('#catalogo-lista').innerHTML = rows ? `<ul class="catalogo-lista">${rows}</ul>` : (d.total ? '' : htmlVacio(vacioExplorar({tipo: 'peleadores', total: 0, q: EXP.q, tramo: EXP.tramo})));
     EXP.offset += d.peleadores.length;
     EXP.catalogoCargado = true;
-    $('#catalogo-total').textContent = EXP.tramo
+    const vacio = !d.total && vacioExplorar({tipo: 'peleadores', total: d.total, q: EXP.q, tramo: EXP.tramo});
+    $('#catalogo-total').textContent = vacio ? (vacio.causa === 'sin-base' ? 'Sin base local' : 'Sin resultados') : EXP.tramo
       ? `${miles(d.total)} ${d.total === 1 ? 'peleador' : 'peleadores'} con apellido de la ${EXP.tramo[0]} a la ${EXP.tramo[2]}`
       : `${miles(d.total)} ${d.total === 1 ? 'peleador encontrado' : 'peleadores encontrados'}`;
     $('#catalogo-mas').classList.toggle('oculto', EXP.offset >= d.total);
@@ -353,7 +377,16 @@ async function buscarPeleadores(mas=false) {
     if (flip) reacomodarCatalogo(antes, fantasmas);
     else entrarExploracion(nuevas);
     if (mas && porTeclado) nuevas[0]?.querySelector('a')?.focus();
-  } catch(e) { if (seq === EXP.request) $('#catalogo-total').textContent = 'No pude abrir la base. Pulsa Buscar para reintentar.'; }
+  } catch(e) {
+    if (seq === EXP.request) {
+      $('#catalogo-total').textContent = 'No pude abrir la base.';
+      const caja = $('#catalogo-lista');
+      const err = htmlErrorExplorar('No pude cargar los peleadores. Revisa la conexión con el servidor.', 'cat-reintentar');
+      if (mas) caja.insertAdjacentHTML('beforeend', err.replace('class="rk-error"', 'class="rk-error catalogo-error"'));
+      else caja.innerHTML = err.replace('class="rk-error"', 'class="rk-error catalogo-error"');
+      const b = $('#cat-reintentar'); if (b) b.onclick = () => buscarPeleadores(mas);
+    }
+  }
   finally { if (seq === EXP.request) { $('#catalogo-mas').disabled = false; $('#catalogo-lista').setAttribute('aria-busy', 'false'); } }
 }
 $('#form-buscar-peleador').onsubmit = e => { e.preventDefault(); buscarPeleadores(); };

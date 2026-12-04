@@ -20,7 +20,7 @@
 
 <br><br>
 
-**[La interfaz](#-la-interfaz-en-capturas)** · **[Los números](#-los-números-primero)** · **[Empezar](#-empezar)** · **[Los datos](#-qué-scrapea-y-cómo)** · **[Cómo predice](#-cómo-predice)** · **[Qué se descartó](#-qué-se-descartó-y-por-qué)** · **[UI web](#-interfaz-web)** · **[Los límites](#-qué-tan-bien-funciona-y-qué-no)** · **[Estructura](#-estructura)** · **[Créditos](#-créditos)**
+**[La interfaz](#-la-interfaz-en-capturas)** · **[Portafolio](docs/portfolio.md)** · **[Los números](#-los-números-primero)** · **[Empezar](#-empezar)** · **[Los datos](#-qué-scrapea-y-cómo)** · **[Cómo predice](#-cómo-predice)** · **[Qué se descartó](#-qué-se-descartó-y-por-qué)** · **[UI web](#-interfaz-web)** · **[Los límites](#-qué-tan-bien-funciona-y-qué-no)** · **[Estructura](#-estructura)** · **[Créditos](#-créditos)**
 
 </div>
 
@@ -39,6 +39,10 @@
 Todo corre en tu PC, en `http://127.0.0.1:8000`, sin cuentas ni servidores externos.
 Las capturas son de la aplicación real, con la base local y con la cartelera de demo
 que trae el repositorio.
+
+<p align="center"><img src="docs/media/entrada-cartelera.gif" alt="Bajar por la Cartelera: las barras de cada pelea se llenan y el índice marca la pelea visible" width="860"></p>
+
+Así se ve la Cartelera al bajar por las peleas: las barras se llenan y el índice marca la pelea visible. Más capturas y el contexto del proyecto en el [portafolio](docs/portfolio.md).
 
 **Inicio: cómo le fue al modelo en las últimas 3 carteleras.** Cada una se abre como un
 combate y muestra, pelea por pelea, el pronóstico de ese día contra el resultado, con un

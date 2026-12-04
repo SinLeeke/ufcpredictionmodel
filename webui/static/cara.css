@@ -1,0 +1,53 @@
+/* cara.css — comparador cara a cara (P07). Cifras en los extremos, barras que crecen hacia afuera
+   desde el centro. Color de lado = las esquinas; el lado mayor se marca con peso (y "mayor" para
+   lector de pantalla), no solo con color. */
+.cara-a-cara{margin:0;padding:14px 18px 8px;border-top:1px solid var(--linea);
+  --c-a:var(--esquina-roja);--c-b:var(--esquina-azul)}
+.cara-a-cara [data-lado="a"]{--c-lado:var(--c-a)}
+.cara-a-cara [data-lado="b"]{--c-lado:var(--c-b)}
+.cara-titulo{margin:0 0 8px;font:800 13px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--tenue)}
+.cara-nombres{display:flex;justify-content:space-between;gap:12px;margin-bottom:6px;
+  font-family:var(--display);font-size:15px;line-height:1.15;letter-spacing:.02em;text-transform:uppercase}
+.cara-nombres b{min-width:0;overflow-wrap:anywhere;color:var(--c-lado)}
+.cara-nombres b[data-lado="b"]{text-align:right}
+
+.cara-fila{display:grid;grid-template-columns:4.4rem minmax(0,1fr) minmax(0,1fr) 4.4rem;
+  column-gap:6px;align-items:center;padding:7px 0 6px;border-bottom:1px solid var(--linea)}
+.cara-fila:last-child{border-bottom:0}
+.cara-rotulo{grid-column:1 / -1;text-align:center;margin-bottom:3px;
+  color:var(--txt2);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.cara-cifra{font-size:15px;line-height:1.2;font-weight:400;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cara-cifra[data-lado="a"]{text-align:left}
+.cara-cifra[data-lado="b"]{text-align:right}
+.cara-cifra[data-mayor]{font-weight:800}
+.cara-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Pista: el hueco de cada barra. A crece hacia la izquierda, B hacia la derecha. */
+.cara-pista{display:flex;height:10px;background:var(--sup2)}
+.cara-pista[data-lado="a"]{justify-content:flex-end}
+.cara-pista>i{display:block;height:100%;background:var(--c-lado);opacity:.55}
+.cara-pista[data-lado="a"]>i{transform-origin:right center}
+.cara-pista[data-lado="b"]>i{transform-origin:left center}
+.cara-pista>i[data-mayor]{opacity:1}
+
+/* Tarjeta del juez: casillas de acta. Filete de tinta impreso, relleno con la tinta; el menor va
+   rayado en vez de más claro, así no depende del color. */
+[data-estilo="juez"] .cara-a-cara{border-top:1.5px solid var(--forma);--c-a:var(--forma);--c-b:var(--forma)}
+[data-estilo="juez"] .cara-titulo{font:700 11px/1 var(--maquina);letter-spacing:.14em;color:var(--forma);
+  padding-bottom:5px;border-bottom:1px solid var(--forma)}
+[data-estilo="juez"] .cara-nombres,[data-estilo="juez"] .cara-cifra{font-family:var(--maquina)}
+[data-estilo="juez"] .cara-nombres{font-size:13px;letter-spacing:0}
+[data-estilo="juez"] .cara-nombres b,[data-estilo="juez"] .cara-rotulo{color:var(--forma)}
+[data-estilo="juez"] .cara-fila{border-bottom:1px solid var(--linea)}
+[data-estilo="juez"] .cara-pista{background:transparent;border:1px solid var(--forma);box-sizing:border-box}
+[data-estilo="juez"] .cara-pista>i{opacity:1;background:var(--forma)}
+[data-estilo="juez"] .cara-pista>i:not([data-mayor]){
+  background:repeating-linear-gradient(135deg,var(--forma) 0 1.5px,transparent 1.5px 4px)}
+
+@media (max-width:480px){
+  .cara-a-cara{padding:12px 14px 6px}
+  .cara-fila{grid-template-columns:3.9rem minmax(0,1fr) minmax(0,1fr) 3.9rem;column-gap:5px}
+  .cara-cifra{font-size:14px}
+}
+/* Sin dato (o fila sin barra, como el récord): ni barra ni pista, para que no parezca un 0. */
+.cara-pista:empty,[data-estilo="juez"] .cara-pista:empty{background:none;border-color:transparent}

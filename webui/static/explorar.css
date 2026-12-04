@@ -473,3 +473,16 @@
   .hist-aviso{padding:16px}
   .hist-oct .jaula-escena{padding:12px 8px 16px}
 }
+
+/* Esqueleto del catálogo: misma forma que una fila; pulso suave, estático con menos movimiento. */
+.catalogo-esq{pointer-events:none}
+.catalogo-esq .catalogo-foto{background:var(--sup2);min-height:72px}
+.catalogo-esq .catalogo-identidad i{display:block;height:16px;width:60%;background:var(--sup2);margin:6px 0}
+.catalogo-esq .catalogo-identidad i+i{height:12px;width:35%}
+.catalogo-esq-reg{display:block;width:64px;height:14px;background:var(--sup2)}
+.catalogo-cargando{animation:esq-pulso 1.4s var(--ease-in-out) infinite alternate}
+@keyframes esq-pulso{from{opacity:1}to{opacity:.55}}
+.explora-vacio h2{margin:0}
+.explora-vacio p{max-width:60ch;line-height:1.5}
+.catalogo-error{margin-top:12px}
+@media(prefers-reduced-motion:reduce){.catalogo-cargando{animation:none}}

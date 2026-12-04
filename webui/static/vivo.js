@@ -199,7 +199,7 @@
   let estado = crearEstado(), enPeticion = false, temporizador = null, peticion = null;
   let grafico = null, inspeccion = null, firmaGrafico = '', colores = new Map();
   let estadoAnunciado = '', entrada = null, marcas = new Set(), firmaOpciones = '';
-  let elegida = null, pendiente = false;
+  let elegida = null, pendiente = false, eraFranja = false, apertura = null;
   try { elegida = localStorage.getItem('ufc-mercado-elegida') || null; } catch { elegida = null; }
   // EN VIVO vive en app.js (S): se lee en cada pintada, sin copiarlo.
   const vivoCab = () => ({encendido:typeof S !== 'undefined' && !!S.vivo && !S.corte,
@@ -209,7 +209,7 @@
   const tituloEstado = pelea => pelea?.motivo_clave === 'manual' ? 'Terminada · marcada por ti' :
     nombresEstado[pelea?.estado] || 'Estado desconocido';
 
-  contenedor.innerHTML = `<div class="vivo-cab"><h2 id="vivo-titulo">Mercado en vivo</h2>
+  contenedor.innerHTML = `<div class="vivo-cab"><h2 id="vivo-titulo">Mercado en vivo</h2><span class="vivo-causa" id="vivo-causa" hidden></span>
     <span class="vivo-sello" id="vivo-sello">En vivo</span><span class="vivo-evento" id="vivo-evento"></span>
     <button type="button" class="vivo-refrescar" id="vivo-refrescar">Actualizar</button></div>
     <div id="vivo-contenido"><div id="vivo-elegir-caja" class="vivo-elegir" hidden>
@@ -287,6 +287,21 @@
     const aparecio = contenedor.classList.contains('oculto');
     contenedor.classList.remove('oculto');
     const paquete = estado.paquete, actual = paquete.actual, manual = estado.manual, cab = vivoCab();
+    // Sin peleas con cuotas no hay nada que dibujar: queda una franja con la causa.
+    const franja = manual && !actual && !(paquete.opciones || []).length;
+    const abre = eraFranja && !franja && !aparecio;
+    // Se mide antes de cambiar nada (también a mitad de una apertura) para partir de lo que se ve.
+    const desde = abre ? contenedor.offsetHeight : 0;
+    if (franja !== eraFranja) { apertura?.cancel(); apertura = null; }
+    eraFranja = franja;
+    contenedor.classList.toggle('franja', franja);
+    const causa = buscar('vivo-causa');
+    causa.hidden = !franja;
+    const aviso0 = franja ? avisoMercado(estado) : '', texto = franja ? aviso0 || ayudaManual(estado, cab) : '';
+    // En pantallas angostas una versión corta cabe en la línea; la larga queda en el título.
+    poner('vivo-causa', texto ? `<span class="vivo-causa-larga">${escapar(texto)}</span>${aviso0 ? ''
+      : '<span class="vivo-causa-corta" aria-hidden="true">Sin peleas con cuotas guardadas.</span>'}` : '');
+    causa.title = texto;
     poner('vivo-titulo', manual ? 'Movimiento de cuotas' : 'Mercado en vivo');
     poner('vivo-evento', escapar(manual
       ? (actual ? [actual.evento, actual.fecha && fechaCorta(actual.fecha)].filter(Boolean).join(' · ') : 'Sin evento en curso')
@@ -330,8 +345,10 @@
     buscar('vivo-aviso').hidden = !aviso;
     buscar('vivo-aviso').classList.toggle('error', !!estado.error || !!paquete.mercado?.todas_caidas);
     poner('vivo-grafico-titulo', `Línea de ${escapar(actual?.a?.nombre || 'la esquina A')}`);
-    const nuevaFirma = JSON.stringify([...estado.series.values()]);
-    if (nuevaFirma !== firmaGrafico) { firmaGrafico = nuevaFirma; pintarGrafico(); }
+    // En franja el gráfico no existe: al abrirse se dibuja desde cero con su ancho real.
+    if (franja) { firmaGrafico = ''; grafico = null; poner('vivo-trazo', '<p class="vivo-vacio">Sin pelea elegida</p>'); }
+    const nuevaFirma = franja ? '' : JSON.stringify([...estado.series.values()]);
+    if (!franja && nuevaFirma !== firmaGrafico) { firmaGrafico = nuevaFirma; pintarGrafico(); }
     poner('vivo-total', `· ${numero(paquete.peleas?.length || 0)}${marcas.size ? ` · ${numero(marcas.size)} marcada${marcas.size === 1 ? '' : 's'} por ti` : ''}`);
     poner('vivo-peleas', (paquete.peleas || []).map(pelea => `<li${pelea.pelea_id === actual?.pelea_id ? ' class="actual"' : ''}>
       <b>${escapar(pelea.a?.nombre)} <span>vs</span> ${escapar(pelea.b?.nombre)}</b>
@@ -342,6 +359,17 @@
     poner('vivo-refresco', `Última lectura local: ${hora(estado.ultimo_ok)} · se consulta la caché cada ${intervalo() / 1000} s.`);
     if (typeof cargarFotos === 'function') cargarFotos(contenedor);
     anunciar();
+    if (abre && typeof contenedor.animate === 'function' && !(typeof reducir === 'function' && reducir())) {
+      const hasta = contenedor.offsetHeight;
+      if (hasta > desde) {
+        const fin = () => { if (apertura === animacion) apertura = null; };
+        const animacion = apertura = contenedor.animate(
+          [{height:desde + 'px', overflow:'hidden'}, {height:hasta + 'px', overflow:'hidden'}],
+          {duration:typeof MOV !== 'undefined' ? MOV.entrada : 240,
+           easing:typeof EASE_OUT !== 'undefined' ? EASE_OUT : 'cubic-bezier(0.23, 1, 0.32, 1)'});
+        animacion.onfinish = fin; animacion.oncancel = fin;
+      }
+    }
     if (aparecio && typeof contenedor.animate === 'function' && !(typeof porTeclado !== 'undefined' && porTeclado)) {
       const menos = typeof reducir === 'function' && reducir();
       entrada = contenedor.animate([{opacity:0}, {opacity:1}],

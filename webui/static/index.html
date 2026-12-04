@@ -16,6 +16,10 @@
 <link rel="stylesheet" href="/analisis.css">
 <link rel="stylesheet" href="/explorar.css">
 <link rel="stylesheet" href="/vivo.css">
+<link rel="stylesheet" href="/indice.css">
+<link rel="stylesheet" href="/detalle.css">
+<link rel="stylesheet" href="/cara.css">
+<link rel="stylesheet" href="/entrada.css">
 </head>
 <body>
 
@@ -140,11 +144,9 @@
      que vienen y los eventos al costado. Todo de UFC (ufc_oficial.py), desde una
      caché: abre igual sin internet, con lo último que se bajó. -->
 <section id="tab-inicio" class="panel activa">
-  <!-- El mercado se consulta aparte: la portada abre desde su caché. Sin
-       evento en curso la sección queda en modo manual (vivo.js): eliges una
-       pelea con cuotas guardadas y su línea se va llenando con EN VIVO. -->
-  <section id="vivo" class="vivo oculto" aria-labelledby="vivo-titulo"></section>
-  <div id="inicio-actual" class="inicio-actual oculto"></div>
+  <!-- Orden: la cartelera cargada, cómo le fue al modelo, el movimiento de
+       cuotas y, al final, las noticias. -->
+  <section id="inicio-actual" class="inicio-actual oculto" aria-label="Cartelera cargada"></section>
   <!-- Cómo le fue al modelo: las últimas carteleras de la base, predichas con lo
        que se sabía ese día y comparadas con cómo terminaron. Cada una se abre
        como un combate: arrancan plegadas y se recuerda cuál dejaste abierta. -->
@@ -153,6 +155,10 @@
       <span id="resultados-estado" class="col-dato"></span></div>
     <div id="resultados-lista" class="res-lista" aria-busy="true"></div>
   </section>
+  <!-- El mercado se consulta aparte: la portada abre desde su caché. Sin
+       evento en curso la sección queda en modo manual (vivo.js): eliges una
+       pelea con cuotas guardadas y su línea se va llenando con EN VIVO. -->
+  <section id="vivo" class="vivo oculto" aria-labelledby="vivo-titulo"></section>
   <div class="inicio">
     <section class="inicio-noticias" aria-labelledby="tit-noticias">
       <div class="col-cab"><h2 id="tit-noticias">Noticias</h2><span id="noticias-estado" class="col-dato"></span></div>
@@ -824,6 +830,10 @@ Mackenzie Dern,Gillian Robertson,Co-estelar,1.80,2.05</pre>
 <script src="/iconos.js"></script>
 <script src="/analisis.js"></script>
 <script src="/app.js"></script>
+<script src="/indice.js"></script>
+<script src="/detalle.js"></script>
+<script src="/cara.js"></script>
+<script src="/entrada.js"></script>
 <script src="/explorar.js"></script>
 <script src="/vivo.js"></script>
 </body>

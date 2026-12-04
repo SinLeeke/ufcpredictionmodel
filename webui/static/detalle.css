@@ -1,0 +1,23 @@
+/* detalle.css — detalle de la barra de probabilidad (P05). Un solo nodo en la capa superior. */
+.detalle-barra{position:fixed;inset:auto;margin:0;padding:8px 12px 10px;max-width:calc(100vw - 24px);overflow:hidden;
+  background:var(--sup);color:var(--txt);border:1.5px solid var(--txt);border-top-width:3px;
+  font-size:13px;line-height:1.35;text-align:left;pointer-events:none}
+.detalle-barra[hidden]{display:none}
+.detalle-barra table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.detalle-barra th,.detalle-barra td{padding:4px 0;border-bottom:1px solid var(--linea);font-weight:400}
+.detalle-barra tbody tr:last-child>*{border-bottom:0}
+.detalle-barra thead th{padding-top:0;font:800 13px/1.1 var(--display);letter-spacing:.04em;text-transform:uppercase;text-align:right;
+  overflow-wrap:anywhere;padding-left:10px;color:var(--c-lado)}
+.detalle-barra thead th:first-child{padding-left:0}
+.detalle-barra td{text-align:right;padding-left:10px;white-space:nowrap}
+.detalle-barra [data-lado="a"]{--c-lado:var(--esquina-roja)}
+.detalle-barra [data-lado="b"]{--c-lado:var(--esquina-azul)}
+.detalle-et{text-align:left;color:var(--txt2);font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.detalle-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.detalle-barra .detalle-aviso{margin:6px 0 0;color:var(--txt2)}
+[data-estilo="juez"] .detalle-barra [data-lado]{--c-lado:var(--forma)}
+[data-estilo="juez"] .detalle-barra thead th,[data-estilo="juez"] .detalle-barra td{font-family:var(--maquina)}
+[data-estilo="juez"] .detalle-barra{border-color:var(--forma)}
+/* La barra de la pelea abierta se enfoca con teclado: el anillo no la recorta. */
+.duelo-barra[tabindex]{cursor:default}
+.duelo-barra[tabindex]:focus-visible{outline:2px solid var(--txt);outline-offset:3px}

@@ -592,13 +592,17 @@ async function tick() {
       // ¿Es otra cartelera o la misma con cifras nuevas (EN VIVO)? Solo en la
       // misma tiene sentido comparar cifras; en otra, las barras se llenan.
       const clave = `${e.titulo}|${e.csv}|${e.datos.titulo}`;
+      S.claveAnterior = S.claveCartelera;
       S.otraCartelera = clave !== S.claveCartelera;
       S.claveCartelera = clave;
       S.previo = S.otraCartelera ? null : previo;
       const vivos = new Set(S.patas.map(p => p.id));
       S.elegidas = S.elegidas.filter(id => vivos.has(id));
       S.mov = e.movimiento || {};
+      S.errorTick = false; $('#cartelera-estado')?.remove();
+      transicionCartelera();
       pintarCartelera(e.datos, S.mov);
+      portadaInicio();
       pintarTiers(e.datos.tiers);
       pintarPatas();
       evaluarParlay();
@@ -606,13 +610,45 @@ async function tick() {
       // comparan cifras contra lo que se ve.
       S.otraCartelera = false;
     } else if (!e.datos && !e.cargando && S.datos === null) {
+      S.errorTick = false; $('#cartelera-estado')?.remove();
       mostrarVacio();
-    }
+    } else if (S.datos) { S.errorTick = false; $('#cartelera-estado')?.remove(); }
   } catch (err) {
     S.cargaConectada = false;
     pintarTiempoCarga();
     barra('No pude hablar con el servidor: ' + err.message, 'error');
+    if (S.datos === null) errorCartelera(err.message);
   }
+}
+
+// Mientras no llega el primer /api/estado con datos, la pestaña muestra la forma
+// de lo que viene; si el servidor no responde, lo dice y deja reintentar.
+function esqueletoCartelera() {
+  if (S.datos !== null || $('#cartelera-estado')) return;
+  const fila = '<li class="cart-esq-fila"><i></i><i></i><i></i></li>';
+  $('#tab-cartelera').insertAdjacentHTML('afterbegin', `<div id="cartelera-estado" class="cart-esq" aria-busy="true" aria-label="Cargando la cartelera">
+    <div class="cart-esq-cab"><i></i><i></i></div>
+    <div class="cart-esq-kpis">${'<i></i>'.repeat(4)}</div>
+    <ul class="cart-esq-lista" aria-hidden="true">${fila.repeat(6)}</ul></div>`);
+}
+function errorCartelera(msg) {
+  S.errorTick = true;
+  $('#cartelera-estado')?.remove();
+  $('#tab-cartelera').insertAdjacentHTML('afterbegin', `<div id="cartelera-estado" class="rk-error cart-error">
+    <p role="alert">No pude traer la cartelera: ${esc(msg)}</p>
+    <button type="button" class="secundario" id="cart-reintentar">Reintentar</button></div>`);
+  $('#cart-reintentar').onclick = () => { $('#cartelera-estado')?.remove(); esqueletoCartelera(); tick(); };
+}
+
+// Otra cartelera (no la primera carga, no el poll ni EN VIVO): el contenido
+// entra con fundido y 8 px de subida antes de las entradas de cada bloque.
+function transicionCartelera() {
+  const raiz = $('#cartelera-contenido');
+  if (!S.otraCartelera || S.datos === null || S.claveAnterior == null) return;
+  raiz.getAnimations?.().forEach(a => a.cancel());
+  raiz.animate(reducir() ? [{ opacity: 0 }, { opacity: 1 }]
+    : [{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }],
+    { duration: MOV.entrada, easing: EASE_OUT });
 }
 
 // Sin cartelera (al abrir, o después de soltarla con la ×) vuelve la
@@ -697,6 +733,7 @@ function estadoMercadoCab() {
   return { hay: !!e.hay_cuotas, aviso, detalle };
 }
 
+esqueletoCartelera();
 setInterval(tick, 2000);
 setInterval(reloj, 1000);
 setInterval(() => { if (S.job) seguirJob(); }, 1200);
@@ -1961,6 +1998,41 @@ const ranuraCuerpo = (p, titulo = false) => MERCADO.mostrar
   ? `<section class="consenso${titulo ? ' consenso-aside' : ''}" data-consenso-cuerpo="${esc(p.id)}" aria-label="Consenso del mercado">${
       titulo ? '<h3>Consenso del mercado</h3>' : ''}<div class="cons-contenido"></div></section>` : '';
 
+// La jerarquía de la fila plegada: quién gana, con cuánta probabilidad y, en
+// una línea chica, los factores (sello, valor, método). Es puro: no depende de
+// nada que se declare después (el método se resume aquí mismo).
+function veredictoFila(p) {
+  if (!Number.isFinite(p.p_a) || !Number.isFinite(p.p_b)) return null;
+  const lado = p.p_a >= p.p_b ? 'a' : 'b';
+  const nombre = String(lado === 'a' ? p.a : p.b);
+  // El nombre completo si es corto; si no, el apellido (la última palabra).
+  const x = nombre.length <= 12 ? nombre : (nombre.trim().split(/\s+/).pop() || nombre);
+  const conf = String(p.confianza || '').toLowerCase();
+  const texto = conf === 'moneda' ? `Parejo · ${x}`
+    : conf === 'no fiable' ? `Sin datos fiables · ${x}` : `Gana ${x}`;
+  const cifra = pct(Math.max(p.p_a, p.p_b), 0);
+  const factores = [{tipo:'sello', texto:String(p.confianza || '')}];
+  const m = p.mercado;
+  if (m && typeof m === 'object' && Number.isFinite(m.ev)) {
+    const ev = (m.ev > 0 ? '+' : '') + pct(m.ev, 1);
+    const valor = String(m.veredicto || '').toUpperCase() === 'VALOR' && m.ev > 0;
+    factores.push({tipo:'valor', texto:valor ? `Con valor ${ev}` : 'Sin valor',
+      title:`${m.veredicto || 'Sin veredicto'} (valor esperado ${ev})`});
+  } else {
+    factores.push({tipo:'valor', texto:'Sin cuotas', title:'Sin cuotas publicadas todavía'});
+  }
+  const mt = p.metodo;
+  if (mt && typeof mt === 'object') {
+    const ks = Object.keys(mt).filter(k => Number.isFinite(mt[k]));
+    const nom = {'KO/TKO':'KO/TKO', Submission:'sumisión', Decision:'decisión'};
+    if (ks.length) {
+      const k = ks.reduce((a, b) => mt[a] > mt[b] ? a : b);
+      if (nom[k]) factores.push({tipo:'metodo', texto:`Por ${nom[k]} ${fmt(mt[k] * 100, 0)}${NBSP_FINO}%`,
+        title:'Método de victoria más probable'});
+    }
+  }
+  return {lado, texto, cifra, factores};
+}
 // En la fila plegada, el reparto en chico: quién es favorito y por cuánto se
 // lee sin abrir cada pelea. Es el mismo dato y la misma barra de adentro; al
 // abrir el combate se apaga, porque la grande ya lo dice.
@@ -1969,7 +2041,7 @@ function repartoPlegado(p) {
   const favA = p.p_a >= p.p_b;
   // Las cifras redondeadas son solo para el ojo: un lector de pantalla ya oye
   // los dos nombres con su porcentaje en la descripción de la barra.
-  return `<span class="combate-reparto"><span data-lado="a" class="${favA ? '' : 'menos'}" aria-hidden="true">${pct(p.p_a, 0)}</span>${barraDuelo(p)}<span data-lado="b" class="${favA ? 'menos' : ''}" aria-hidden="true">${pct(p.p_b, 0)}</span></span>`;
+  return `<span class="combate-reparto"><span data-lado="a" data-num="${esc(p.id)}:fila:A" class="${favA ? '' : 'menos'}" aria-hidden="true">${pct(p.p_a, 0)}</span>${barraDuelo(p)}<span data-lado="b" data-num="${esc(p.id)}:fila:B" class="${favA ? 'menos' : ''}" aria-hidden="true">${pct(p.p_b, 0)}</span></span>`;
 }
 // La línea chica bajo los nombres: el segmento y, en una cartelera futura, el
 // consenso del mercado al lado, separado por un filete.
@@ -1982,10 +2054,16 @@ function etiquetasCab(p, etiqueta) {
 function combatePlegable(p, contenido, tipo = '', abierto = false) {
   const titulo = p.es_titulo === true;
   const etiqueta = tipo === 'estelar' ? 'Pelea estelar' : tipo === 'coestelar' ? 'Co-estelar' : p.segmento;
+  const v = veredictoFila(p);
+  const sello = `<span class="pill ${claseConf(p.confianza)}">${esc(p.confianza)}</span>`;
+  const lineaVeredicto = v ? `<span class="fila-veredicto"><span class="fila-gana">${esc(v.texto)}</span><span class="fila-cifra">${v.cifra}</span></span>
+      <span class="fila-factores">${v.factores.map(f => f.tipo === 'sello' ? sello
+        : `<span class="fila-factor fila-${f.tipo}"${f.title ? ` title="${esc(f.title)}"` : ''}>${esc(f.texto)}</span>`).join('')}</span>` : sello;
   return `<details class="combate-desplegable ${titulo ? 'combate-titulo' : ''}" data-combate="${esc(p.id)}"${abierto ? ' open' : ''}>
-    <summary class="combate-cab"><span class="combate-rotulo"><span class="combate-nombres"><b data-lado="a">${esc(p.a)}${insigniasIdentidad(p.identidad_a)}</b><small>vs</small><b data-lado="b">${esc(p.b)}${insigniasIdentidad(p.identidad_b)}</b></span>
+    <summary class="combate-cab"><span class="combate-rotulo"><span class="combate-nombres"${v ? ` data-fav="${v.lado}"` : ''}><b data-lado="a">${esc(p.a)}${insigniasIdentidad(p.identidad_a)}</b><small>vs</small><b data-lado="b">${esc(p.b)}${insigniasIdentidad(p.identidad_b)}</b></span>
+      ${lineaVeredicto}
       ${etiquetasCab(p, etiqueta)}</span>
-      ${repartoPlegado(p)}<span class="pill ${claseConf(p.confianza)}">${esc(p.confianza)}</span>${pillResultado(p)}<svg class="combate-flecha" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg>
+      ${repartoPlegado(p)}${pillResultado(p)}<svg class="combate-flecha" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg>
     </summary><div class="combate-contenido">${contenido}</div></details>`;
 }
 
@@ -2560,17 +2638,52 @@ async function cargarInicio({ forzar = false } = {}) {
   return INI.pedido;
 }
 
-function pintarInicio(d, primera) {
-  // La cartelera que ya está cargada, arriba, para volver a ella.
-  const actual = $('#inicio-actual');
-  actual.classList.toggle('oculto', !d.actual);
-  if (d.actual) {
-    const ev = S.evento || evento({ titulo: d.actual.titulo });
-    actual.innerHTML = `<small>${d.actual.corte ? 'Repetición cargada' : 'Cartelera cargada'}</small>
-      <b>${esc(ev.nombre)}</b><small>${d.actual.peleas} peleas</small>
-      <button class="secundario" data-ir="cartelera">Ver pronósticos${ico('ir')}</button>`;
-    actual.querySelector('[data-ir]').onclick = () => irA('cartelera');
+// La portada: la cartelera cargada con su estelar y su veredicto. Se repinta
+// cuando llega /api/inicio y cuando llega la primera cartelera de /api/estado.
+function portadaInicio() {
+  const el = $('#inicio-actual');
+  const act = INI.datos?.actual, d = S.datos;
+  if (!d && !INI.datos) return;
+  el.classList.remove('oculto');
+  if (!d && !act) {
+    el.dataset.vacia = '';
+    el.innerHTML = `<div class="portada-vacia"><b>Todavía no hay una cartelera cargada</b>
+      <p>Carga una desde Datos y aquí verás su pelea estelar y qué pronostica el modelo.</p>
+      <button type="button" class="primario" data-ir="datos">Cargar una cartelera${ico('ir')}</button></div>`;
+    el.querySelector('[data-ir]').onclick = () => irA('datos');
+    return;
   }
+  delete el.dataset.vacia;
+  const ev = S.evento || evento({ titulo: act?.titulo });
+  const corte = d?.repeticion || act?.corte;
+  const n = d ? d.peleas.length : act.peleas;
+  let apuestas = '', estelar = '';
+  if (d) {
+    const k = recolectarApuestas(d).filter(a => !a.pocos.length).length;
+    apuestas = k ? `${k} ${k === 1 ? 'apuesta sugerida' : 'apuestas sugeridas'}` : 'Hoy no hay apuestas que valgan la pena';
+    const textos = S.textosEvento || [d.titulo];
+    const betano = S.origen === 'betano' || textos.some(t => /^betano_/i.test(String(t || '')));
+    const { peleas, idEstelar } = ordenarCartelera(d.peleas, textos, betano);
+    const p = peleas.find(x => x.id === idEstelar);
+    const v = p && veredictoFila(p);
+    if (p) estelar = `<div class="portada-estelar"><small>Pelea estelar</small>
+      <b>${esc(p.a)} <span>vs</span> ${esc(p.b)}</b>
+      ${v ? `<p class="portada-veredicto">${esc(v.texto)} <span>${v.cifra}</span></p>${barraDuelo(p)}` : ''}</div>`;
+  }
+  el.innerHTML = `<div class="portada-cab"><small>${corte ? 'Repetición cargada' : 'Cartelera cargada'}</small>
+      <h2 class="portada-nombre">${esc(ev.nombre)}</h2>
+      <p class="portada-meta">${[ev.fecha, `${n} peleas`, apuestas].filter(Boolean).map(esc).join(' · ')}</p></div>
+    ${estelar}
+    <button type="button" class="primario" data-ir="cartelera">Ver pronósticos${ico('ir')}</button>`;
+  el.querySelector('[data-ir]').onclick = () => irA('cartelera');
+}
+
+function vacioColumna(causa, texto) {
+  return `<p class="ev-vacio col-vacio" data-causa="${causa}">${texto}</p>`;
+}
+
+function pintarInicio(d, primera) {
+  portadaInicio();
   pintarNoticias(d);
   pintarProximas(d);
   pintarEventos(d);
@@ -2583,9 +2696,9 @@ function pintarNoticias(d) {
   $('#noticias-estado').textContent = d.sin_conexion ? 'sin conexión'
     : d.actualizando ? 'actualizando…' : d.consultado ? `al día · ${horaLocal(d.consultado)}` : '';
   if (!notas.length) {
-    $('#noticias').innerHTML = `<p class="ev-vacio">${d.sin_conexion
-      ? 'No se pudo consultar UFC y todavía no hay noticias guardadas. Se completan solas cuando haya internet; el resto de la aplicación funciona igual.'
-      : 'Todavía no hay noticias.'}</p>`;
+    $('#noticias').innerHTML = d.sin_conexion
+      ? vacioColumna('sin-red', 'Sin internet y sin noticias guardadas: se completan solas cuando haya red.')
+      : vacioColumna('sin-datos', 'Todavía no hay noticias guardadas.');
     return;
   }
   const [portada, ...resto] = notas;
@@ -2649,7 +2762,8 @@ function pintarProximas(d) {
   // Las próximas cuatro carteleras: más allá, la columna sería un listado eterno.
   const eventos = (d.proximos || []).slice(0, 4);
   if (!eventos.length) {
-    $('#proximas').innerHTML = `<p class="ev-vacio">${d.sin_conexion ? 'Sin conexión con UFC y sin carteleras guardadas.' : 'UFC no tiene carteleras anunciadas.'}</p>`;
+    $('#proximas').innerHTML = d.sin_conexion ? vacioColumna('sin-red', 'Sin conexión con UFC y sin carteleras guardadas.')
+      : vacioColumna('sin-datos', 'UFC no tiene carteleras anunciadas.');
     return;
   }
   const todas = INI.modo === 'todas';
@@ -2712,7 +2826,8 @@ function pintarEventos(d) {
     + grupo('Próximos', siguientes.map(filaProxima).join(''))
     + grupo('Terminados', (d.recientes || []).slice(0, 4).map(filaReciente).join(''))
     + grupo('En tu base', base.map(filaBase).join(''))
-    || `<p class="ev-vacio">Sin eventos para mostrar.</p>`;
+    || vacioColumna(d.sin_conexion ? 'sin-red' : 'sin-datos',
+      d.sin_conexion ? 'Sin internet ni base con eventos: no hay nada que listar.' : 'Sin eventos para mostrar.');
   $$('#eventos button.ev[data-ufc]').forEach(b => b.onclick = () => accionEvento(b,
     () => post('/api/cartelera/ufc', { id: b.dataset.ufc })));
   $$('#eventos button.ev[data-evento]').forEach(b => b.onclick = () => accionEvento(b, async () => {
