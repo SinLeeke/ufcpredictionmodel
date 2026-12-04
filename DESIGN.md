@@ -711,7 +711,7 @@ combates animan su altura al abrir y cerrar.
   entrada sigue siendo una vez por visita, igual en B y en C; no se agrega ninguna
   animación nueva. (P09, por confirmar)
 - **Transición al cambiar de cartelera** (F10, P09): al cargar o soltar una cartelera el
-  contenido viejo se funde y el nuevo entra subiendo 8 px (`MOV.desplazamiento`), en
+  contenido viejo se funde y el nuevo entra subiendo 8 px (`MOV.desplaza`), en
   ≤ 240 ms en total (`--dur-entrada`, `--ease-out`); después corren las entradas de
   "Cartelera nueva". El poll de 2 s y el refresco de EN VIVO no la disparan. (P09, por
   confirmar)
