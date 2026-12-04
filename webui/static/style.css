@@ -2267,7 +2267,19 @@ pre#log:empty::before{content:"Acá aparece lo que va haciendo cada tarea, líne
    las pestañas y, con una repetición cargada, "Guía" quedaba fuera de la vista. */
 @media (min-width:1361px){
   .tabs{flex:none}
-  .cartelera-caja{flex:1 1 0}
+  /* El nombre conserva un mínimo legible (120 px + regla + ×): el que cede antes
+     es el reloj, que se corta con puntos suspensivos. */
+  .cartelera-caja{flex:1 1 0;min-width:166px}
+  .cartelera-activa{flex:1 1 auto;min-width:120px}
+  .cabecera-acciones{flex:0 1 auto;min-width:0}
+  .reloj-caja{min-width:0;flex:0 1 auto}
+  #reloj{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
+/* Con EN VIVO o una repetición a la vista, el nombre ya no cabe junto a las 8
+   pestañas: se oculta entero (sin resto de borde) en vez de aplastarse. */
+@media (min-width:1361px) and (max-width:1620px){
+  .cab:has(#vivo-caja:not(.oculto)) .cartelera-caja,
+  .cab:has(#repe-caja:not(.oculto)) .cartelera-caja{display:none}
 }
 
 /* ------------------------- consenso del mercado ------------------------ */
