@@ -897,6 +897,7 @@ td .pelea-debut{display:block;width:fit-content;margin-top:5px}
 [data-estilo="juez"] .inicio-actual .duelo-barra i.fav{background:var(--lapiz)}
 [data-estilo="juez"] .inicio-actual:not([data-vacia]) .primario{background:var(--txt);border-color:var(--txt);color:var(--sup)}
 .col-vacio{border-top:3px solid var(--txt)}
+@media (max-width:900px){.inicio-actual{grid-template-columns:minmax(0,1fr)}}
 
 /* Cartelera: la forma de lo que viene, o el error con salida. */
 .cart-esq{padding:4px 0 18px}
@@ -1125,7 +1126,8 @@ summary.res-cab:focus-visible{outline:2px solid var(--marca);outline-offset:-2px
   .np-texto{padding:16px}
   .notas-destacadas{grid-template-columns:minmax(0,1fr)}
   .titular{grid-template-columns:42px minmax(0,1fr) auto;padding:12px}
-  .inicio-actual .secundario{margin-left:0}
+  .inicio-actual{grid-template-columns:minmax(0,1fr);padding:16px}
+  .cart-esq-kpis{grid-template-columns:repeat(2,1fr)}
 }
 @media (prefers-reduced-motion:reduce){
   .nota-portada img,.nd-imagen img{transition:none}
