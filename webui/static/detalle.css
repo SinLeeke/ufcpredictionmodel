@@ -1,1 +1,15 @@
-/* detalle.css — ver docs/IMPLEMENTATION-PLAN.md */
+/* detalle.css — detalle de la barra de probabilidad (P05). Un solo nodo en la capa superior. */
+.detalle-barra{position:fixed;inset:auto;margin:0;padding:8px 12px 10px;max-width:calc(100vw - 24px);overflow:hidden;
+  background:var(--sup);color:var(--txt);border:1.5px solid var(--txt);border-top-width:3px;
+  font-size:13px;line-height:1.35;text-align:left;pointer-events:none}
+.detalle-barra[hidden]{display:none}
+.detalle-barra p{display:flex;flex-direction:column;gap:1px;margin:0;padding:5px 0;border-bottom:1px solid var(--linea)}
+.detalle-barra p:last-child{border-bottom:0;padding-bottom:0}
+.detalle-barra p:first-child{padding-top:0}
+.detalle-et{color:var(--txt2);font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.detalle-barra p>span:not(.detalle-et){overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.detalle-barra .detalle-aviso{color:var(--txt2)}
+[data-estilo="juez"] .detalle-barra{border-color:var(--forma)}
+/* La barra de la pelea abierta se enfoca con teclado: el anillo no la recorta. */
+.duelo-barra[tabindex]{cursor:default}
+.duelo-barra[tabindex]:focus-visible{outline:2px solid var(--txt);outline-offset:3px}
