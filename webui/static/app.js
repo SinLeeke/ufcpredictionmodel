@@ -592,6 +592,7 @@ async function tick() {
       // ¿Es otra cartelera o la misma con cifras nuevas (EN VIVO)? Solo en la
       // misma tiene sentido comparar cifras; en otra, las barras se llenan.
       const clave = `${e.titulo}|${e.csv}|${e.datos.titulo}`;
+      S.claveAnterior = S.claveCartelera;
       S.otraCartelera = clave !== S.claveCartelera;
       S.claveCartelera = clave;
       S.previo = S.otraCartelera ? null : previo;
@@ -732,6 +733,7 @@ function estadoMercadoCab() {
   return { hay: !!e.hay_cuotas, aviso, detalle };
 }
 
+esqueletoCartelera();
 setInterval(tick, 2000);
 setInterval(reloj, 1000);
 setInterval(() => { if (S.job) seguirJob(); }, 1200);

@@ -870,13 +870,45 @@ td .pelea-debut{display:block;width:fit-content;margin-top:5px}
 .inicio-fuente{margin:14px 0 0;font-size:12.5px;line-height:1.5;color:var(--tenue);max-width:70ch}
 .inicio-fuente b{color:var(--txt2)}
 
-/* La cartelera que ya está cargada, como el rótulo de "a continuación". */
-.inicio-actual{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:18px;padding:12px 16px;
-  background:var(--txt);color:var(--bg)}
+/* La portada de Inicio: la cartelera cargada, como el cartel del canal. */
+.inicio-actual{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) auto;align-items:center;gap:8px 28px;
+  margin-bottom:22px;padding:18px 22px;background:var(--txt);color:var(--bg)}
 .inicio-actual small{font:700 12.5px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;opacity:.75}
-.inicio-actual b{font:800 20px/1.1 var(--display);text-transform:uppercase}
-.inicio-actual .secundario{margin-left:auto;border-color:var(--bg);color:var(--bg)}
-.inicio-actual .secundario:hover:not(:disabled){background:var(--bg);color:var(--txt)}
+.portada-nombre{margin:6px 0 0;font:800 clamp(24px,3vw,34px)/1.05 var(--display);text-transform:uppercase}
+.portada-meta{margin:8px 0 0;font-size:14px;opacity:.85}
+.portada-estelar b{display:block;margin-top:6px;font:800 20px/1.15 var(--display);text-transform:uppercase}
+.portada-estelar b span{font-weight:600;opacity:.6;text-transform:lowercase}
+.portada-veredicto{margin:6px 0 8px;font-size:14px}
+.portada-veredicto span{font:700 14px var(--display);margin-left:6px}
+.inicio-actual .duelo-barra{height:7px}
+.inicio-actual .duelo-barra i[data-lado]{background:color-mix(in srgb,var(--bg) 35%,transparent)}
+.inicio-actual .duelo-barra i.fav{background:var(--bg)}
+.inicio-actual .primario{background:var(--bg);border-color:var(--bg);color:var(--txt)}
+.inicio-actual .primario:hover:not(:disabled){background:transparent;color:var(--bg)}
+.inicio-actual[data-vacia]{display:block;background:var(--sup);color:var(--txt);border-top:3px solid var(--txt)}
+.portada-vacia b{font:800 20px/1.1 var(--display);text-transform:uppercase}
+.portada-vacia p{margin:8px 0 14px;max-width:60ch;color:var(--txt2)}
+.inicio-actual[data-vacia] .primario{background:var(--txt);border-color:var(--txt);color:var(--sup)}
+[data-estilo="juez"] .inicio-actual:not([data-vacia]){background:var(--sup);color:var(--txt);border:1.5px solid var(--forma);
+  box-shadow:inset 0 0 0 4px var(--sup),inset 0 0 0 5px var(--forma)}
+[data-estilo="juez"] .portada-nombre,[data-estilo="juez"] .portada-estelar b,[data-estilo="juez"] .portada-veredicto span{font-family:var(--maquina);letter-spacing:-.04em}
+[data-estilo="juez"] .portada-veredicto span{color:var(--lapiz)}
+[data-estilo="juez"] .inicio-actual .duelo-barra i[data-lado]{background:var(--linea)}
+[data-estilo="juez"] .inicio-actual .duelo-barra i.fav{background:var(--lapiz)}
+[data-estilo="juez"] .inicio-actual:not([data-vacia]) .primario{background:var(--txt);border-color:var(--txt);color:var(--sup)}
+.col-vacio{border-top:3px solid var(--txt)}
+
+/* Cartelera: la forma de lo que viene, o el error con salida. */
+.cart-esq{padding:4px 0 18px}
+.cart-esq i{display:block;background:var(--sup2)}
+.cart-esq-cab i:first-child{width:min(420px,60%);height:34px}
+.cart-esq-cab i:last-child{width:min(260px,40%);height:14px;margin-top:10px}
+.cart-esq-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}
+.cart-esq-kpis i{height:76px}
+.cart-esq-lista{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.cart-esq-fila{display:grid;grid-template-columns:1fr 120px 1fr;gap:16px;padding:14px;background:var(--sup)}
+.cart-esq-fila i{height:16px}
+.cart-error{margin:0 0 18px}
 
 /* La nota de portada: la foto entera con el titular encima, como el cartel de
    apertura del noticiero. El velo oscuro solo cubre la parte del texto. */
