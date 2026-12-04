@@ -178,7 +178,7 @@ los 2 fallos previos; `node --test tests/*.test.cjs`, `node tests/test_analisis.
   - Acepta: T-F13-01, T-F13-02 · R9, R17
   - VERIFICAR: `grep -oE "media/[^) ]+" docs/portfolio.md README.md | cut -d: -f2 | sed 's#^#docs/#' | xargs ls -1 && wc -l docs/portfolio.md`
   - Skills: slack-gif-creator · Turnos: 50
-- [ ] **P13** — Verificación visual y de movimiento
+- [x] **P13** — Verificación visual y de movimiento
   - Features/pantallas: F1-F11 · S1-S10, J1-J5
   - Archivos: `webui/static/*.css`, `indice.js`, `detalle.js`, `cara.js`, `entrada.js` (solo arreglos
     puntuales) y `.orquestar/p13.js`
