@@ -5,7 +5,8 @@ Fecha: 2026-12-04 · Complementa `docs/TRD.md` (F1-F13, R1-R17). Alcance: `webui
 ## 1 Cómo correr las pruebas
 
 ```bash
-# Python (443 pruebas; ver nota de fallos previos)
+# Python (443 pruebas; ver nota de fallos previos). Con la demo DETENIDA:
+# la demo escribe data/ufc.db y hace fallar tests/test_zz_base_real.py
 python -m unittest discover -s tests -t .
 
 # Interfaz: pruebas unitarias/integración con vm
@@ -21,7 +22,8 @@ node --check webui/static/*.js
 **Fallos previos (R11):** `unittest` termina con 2 fallos ajenos a la UI que no se tocan:
 `test_scripts_simular` (CRLF en Linux) y `test_cuotas_fuentes` (Polymarket). Cualquier otro
 fallo es de esta rama. La CI (`.github/workflows/pruebas.yml`) corre unittest, `node --check`
-de `app.js` y `analisis.js`, `test_analisis.js` y `ui_cards.test.cjs`.
+de `app.js` y `analisis.js`, `test_analisis.js` y solo `ui_cards.test.cjs`; queda pendiente que
+corra `node --test tests/*.test.cjs` completo (`docs/IMPLEMENTATION-PLAN.md` §4).
 
 **Verificación visual** (Playwright y Chromium ya están instalados en el entorno; no son
 dependencia del proyecto, R9):
@@ -29,6 +31,12 @@ dependencia del proyecto, R9):
 ```bash
 python -m webui.server --demo   # http://127.0.0.1:8000, sin red ni base
 ```
+
+**Automatizado real:** `tests/ui_vida.test.cjs` (24 pruebas) cubre T-F1-01/02/03, T-F5-01, T-F6-01/02,
+T-F7-01/02/03 y `retrasoEntrada` (F8). Los e2e marcados "manual (script local)" se hicieron con
+scripts Playwright en `.orquestar/` que NO están versionados; para repetirlos: con la demo en
+:8000, abrir Chromium con Playwright (`NODE_PATH=$(npm root -g)`), fijar ancho y `data-estilo`, y medir
+`scrollWidth`, alturas y estilos del selector del caso.
 
 Estilo B "Transmisión" es el predeterminado; estilo C "Tarjeta del juez" se activa con
 `data-estilo="juez"` en `<html>`. Todo lo nuevo se captura en ambos, a 1440 y a 390 px.
@@ -39,7 +47,7 @@ Estilo B "Transmisión" es el predeterminado; estilo C "Tarjeta del juez" se act
 |-------|------------|-------|
 | Unitario | Helpers puros de `app.js` (formato, textos, umbrales) cargados con `vm` por marcadores de texto | `tests/ui_*.test.cjs` nuevos, mismo patrón que `ui_cards.test.cjs` |
 | Integración | Render de plantillas (HTML en cadena) alimentadas con `webui/demo/*.json` | `tests/ui_*.test.cjs` nuevos |
-| E2E / visual | Página real contra la demo: foco, scroll, hover, anchos, capturas B y C | Script Playwright (fuera de `tests/`, sin CI) y checklist de la sección 4 |
+| E2E / visual | Página real contra la demo: foco, scroll, hover, anchos, capturas B y C | Scripts Playwright locales `.orquestar/pNN.js` (no versionados, sin CI) y checklist de la sección 4 |
 
 Reglas para las pruebas `vm`: cargar con `source.slice(source.indexOf('<marcador>'), ...)`; no
 renombrar ni mover `const NBSP_FINO =`, `const SILUETA =`, `function cargarFotos(`,
@@ -50,40 +58,40 @@ renombrar ni mover `const NBSP_FINO =`, `const SILUETA =`, `function cargarFotos
 
 | ID | Feature | Dado / Cuando / Entonces | Nivel | Automatizado |
 |----|---------|--------------------------|-------|--------------|
-| T-F1-01 | F1 | Dado confianza fuerte/buena/justa, cuando se pinta la fila plegada, entonces dice "Gana X · 64 %" con coma decimal y espacio fino | unit | sí |
-| T-F1-02 | F1 | Dado confianza moneda o NO FIABLE, cuando se pinta la fila, entonces dice "Parejo · X" o "Sin datos fiables · X", con el sello al lado | unit | sí |
-| T-F1-03 | F1 | Dada una pelea sin `mercado`, cuando se pinta, entonces el factor de valor dice "sin cuotas" y sigue el método (`metodo`) | integración | sí |
-| T-F1-04 | F1 / R13 | Dado 390 px, cuando se ve la fila en B y C, entonces no hay scroll horizontal, el nombre se corta con elipsis antes que la cifra y los factores bajan | e2e | sí |
-| T-F2-01 | F2 | Dada una cartelera cargada, cuando se abre Inicio, entonces el orden es portada, resultados, Movimiento de cuotas, noticias/próximas/eventos | integración | no |
-| T-F2-02 | F2 | Dada la portada, cuando se pulsa "Ver pronósticos", entonces se abre Cartelera | e2e | sí |
-| T-F2-03 | F2 | Dado que no hay cartelera, cuando se abre Inicio, entonces la portada es un vacío que explica y lleva a Cargar | integración | no |
-| T-F3-01 | F3 | Dada una demo sin cuotas, cuando se abre Inicio, entonces `#vivo` mide ≤ 64 px y no hay SVG vacío | e2e | sí |
-| T-F3-02 | F3 | Dado que llegan cuotas, cuando se abre `#vivo`, entonces la altura se anima una sola vez; el refresco siguiente no reanima (R8) | e2e | no |
-| T-F3-03 | F3 / R5 | Dado reduced-motion, cuando llegan cuotas, entonces el bloque aparece sin desplazamiento | e2e | no |
-| T-F4-01 | F4 | Dada la cartelera, cuando se baja, entonces el índice queda pegado y sube con la barra que se esconde, sin hueco | e2e | no |
-| T-F4-02 | F4 | Dada una pelea visible, cuando entra al viewport, entonces su chip tiene `aria-current="true"` y marca no cromática | e2e | sí |
-| T-F4-03 | F4 / R13 | Dados 1440 y 390 px con 8 chips, cuando se mide, entonces el índice tiene scroll propio y `scrollWidth` de la página ≤ ancho | e2e | sí |
-| T-F4-04 | F4 / R6 | Dado foco en un chip, cuando se pulsa Enter, entonces salta a la pelea sin animación y el foco es visible | e2e | sí |
-| T-F5-01 | F5 | Dada la pelea 1 abierta, cuando se mira, entonces "Anterior" no aparece o está deshabilitado con motivo; "Siguiente" nombra la pelea 2 | unit | sí |
-| T-F5-02 | F5 / R6 | Dada una pelea abierta, cuando se activa "Siguiente" con teclado, entonces cierra la actual, abre la destino sin animar y enfoca su título | e2e | sí |
-| T-F6-01 | F6 | Dada una pelea con `mercado`, cuando se enfoca la barra, entonces el detalle trae modelo solo, la casa, combinado y cuotas, con `aria-describedby` | integración | sí |
-| T-F6-02 | F6 | Dada una pelea sin `mercado`, cuando se enfoca la barra, entonces el detalle dice solo la probabilidad final y "sin cuotas" | unit | sí |
-| T-F6-03 | F6 / R8 | Dado hover repetido, cuando entra y sale 5 veces, entonces no se apilan animaciones; Esc cierra; a 390 px abre con un toque | e2e | no |
-| T-F7-01 | F7 | Dados `wins`, `losses` y `slpm` de ambos lados, cuando se pinta el comparador, entonces hay filas A \| B y el lado mayor lleva peso y palabra | integración | sí |
-| T-F7-02 | F7 | Dado un dato faltante, cuando se pinta, entonces muestra "—" sin barra, nunca 0 | unit | sí |
-| T-F7-03 | F7 | Dado un peleador con menos de 3 peleas con resultado, cuando se calcula el % de victorias, entonces es "—" con causa en el texto accesible; con 3 o más, wins/(wins+losses) con coma y espacio fino | unit | sí |
-| T-F8-01 | F8 | Dada una fila que entra en pantalla, cuando ocurre la primera vez, entonces la cifra cuenta 0 a su valor y se escalona 28 ms con tope de 12 filas | e2e | no |
-| T-F8-02 | F8 / R5 / R8 | Dado reduced-motion o un refresco EN VIVO o cambio de pestaña, cuando vuelve la fila, entonces la cifra aparece final y nada se repite | e2e | no |
-| T-F9-01 | F9 | Dada la demo, cuando se abre Rankings o Peleadores, entonces dice que la demo no trae base, no "0 peleadores encontrados" | integración | sí |
-| T-F9-02 | F9 | Dado un error de `/api/*`, cuando se muestra, entonces hay mensaje y "Reintentar" que repite la carga sin recargar | e2e | sí |
-| T-F9-03 | F9 / R7 | Dada la carga, cuando se ve el esqueleto, entonces tiene la forma del contenido, sin salto de diseño y con contraste AA en B y C | e2e | no |
-| T-F10-01 | F10 | Dado cargar o soltar una cartelera, cuando cambia el contenido, entonces dura ≤ 240 ms y el nuevo sube 8 px | e2e | no |
-| T-F10-02 | F10 / R8 | Dado el poll de 2 s o el refresco EN VIVO, cuando se actualiza, entonces no hay transición | e2e | sí |
-| T-F11-01 | F11 | Dado 1440 px, cuando se ve la cabecera, entonces `#titulo-cartelera` muestra el nombre completo, sin "(" ni "×" sueltos | e2e | sí |
-| T-F11-02 | F11 / R13 | Dado 390 px, cuando se carga una cartelera, entonces el título se corta con elipsis, `title` trae el nombre completo y `#btn-soltar`, reloj y EN VIVO son visibles | e2e | sí |
-| T-F12-01 | F12 | Dado DESIGN.md, cuando se revisa "### Movimiento", entonces cubre F3-F10 con propiedad, duración, curva y token, más R1-R5 | integración | no |
-| T-F13-01 | F13 | Dados README y `docs/portfolio.md`, cuando se siguen los enlaces, entonces ningún medio en `docs/media/` está roto | integración | sí |
-| T-F13-02 | F13 / R17 | Dado `docs/portfolio.md`, cuando se cuenta, entonces está en español y ≤ ~200 líneas | integración | no |
+| T-F1-01 | F1 | Dado confianza fuerte/buena/justa, cuando se pinta la fila plegada, entonces dice "Gana X · 64 %" con coma decimal y espacio fino | unit | sí (`ui_vida`) |
+| T-F1-02 | F1 | Dado confianza moneda o NO FIABLE, cuando se pinta la fila, entonces dice "Parejo · X" o "Sin datos fiables · X", con el sello al lado | unit | sí (`ui_vida`) |
+| T-F1-03 | F1 | Dada una pelea sin `mercado`, cuando se pinta, entonces el factor de valor dice "sin cuotas" y sigue el método (`metodo`) | integración | sí (`ui_vida`) |
+| T-F1-04 | F1 / R13 | Dado 390 px, cuando se ve la fila en B y C, entonces no hay scroll horizontal, el nombre se corta con elipsis antes que la cifra y los factores bajan | e2e | manual (script local) |
+| T-F2-01 | F2 | Dada una cartelera cargada, cuando se abre Inicio, entonces el orden es portada, resultados, Movimiento de cuotas, noticias/próximas/eventos | integración | manual |
+| T-F2-02 | F2 | Dada la portada, cuando se pulsa "Ver pronósticos", entonces se abre Cartelera | e2e | manual (script local) |
+| T-F2-03 | F2 | Dado que no hay cartelera, cuando se abre Inicio, entonces la portada es un vacío que explica y lleva a Cargar | integración | manual |
+| T-F3-01 | F3 | Dada una demo sin cuotas, cuando se abre Inicio, entonces `#vivo` mide ≤ 64 px y no hay SVG vacío | e2e | manual (script local) |
+| T-F3-02 | F3 | Dado que llegan cuotas, cuando se abre `#vivo`, entonces la altura se anima una sola vez; el refresco siguiente no reanima (R8) | e2e | manual |
+| T-F3-03 | F3 / R5 | Dado reduced-motion, cuando llegan cuotas, entonces el bloque aparece sin desplazamiento | e2e | manual |
+| T-F4-01 | F4 | Dada la cartelera, cuando se baja, entonces el índice queda pegado y sube con la barra que se esconde, sin hueco | e2e | manual |
+| T-F4-02 | F4 | Dada una pelea visible, cuando entra al viewport, entonces su chip tiene `aria-current="true"` y marca no cromática | e2e | manual (script local) |
+| T-F4-03 | F4 / R13 | Dados 1440 y 390 px con 8 chips, cuando se mide, entonces el índice tiene scroll propio y `scrollWidth` de la página ≤ ancho | e2e | manual (script local) |
+| T-F4-04 | F4 / R6 | Dado foco en un chip, cuando se pulsa Enter, entonces salta a la pelea sin animación y el foco es visible | e2e | manual (script local) |
+| T-F5-01 | F5 | Dada la pelea 1 abierta, cuando se mira, entonces "Anterior" no aparece o está deshabilitado con motivo; "Siguiente" nombra la pelea 2 | unit | sí (`ui_vida`) |
+| T-F5-02 | F5 / R6 | Dada una pelea abierta, cuando se activa "Siguiente" con teclado, entonces cierra la actual, abre la destino sin animar y enfoca su título | e2e | manual (script local) |
+| T-F6-01 | F6 | Dada una pelea con `mercado`, cuando se enfoca la barra, entonces el detalle trae modelo solo, la casa, combinado y cuotas, con `aria-describedby` | integración | sí (`ui_vida`) |
+| T-F6-02 | F6 | Dada una pelea sin `mercado`, cuando se enfoca la barra, entonces el detalle dice solo la probabilidad final y "sin cuotas" | unit | sí (`ui_vida`) |
+| T-F6-03 | F6 / R8 | Dado hover repetido, cuando entra y sale 5 veces, entonces no se apilan animaciones; Esc cierra; a 390 px abre con un toque | e2e | manual |
+| T-F7-01 | F7 | Dados `wins`, `losses` y `slpm` de ambos lados, cuando se pinta el comparador, entonces hay filas A \| B y el lado mayor lleva peso y palabra | integración | sí (`ui_vida`) |
+| T-F7-02 | F7 | Dado un dato faltante, cuando se pinta, entonces muestra "—" sin barra, nunca 0 | unit | sí (`ui_vida`) |
+| T-F7-03 | F7 | Dado un peleador con menos de 3 peleas con resultado, cuando se calcula el % de victorias, entonces es "—" con causa en el texto accesible; con 3 o más, wins/(wins+losses) con coma y espacio fino | unit | sí (`ui_vida`) |
+| T-F8-01 | F8 | Dada una fila que entra en pantalla, cuando ocurre la primera vez, entonces la cifra cuenta 0 a su valor y se escalona 28 ms con tope de 12 filas | e2e | manual |
+| T-F8-02 | F8 / R5 / R8 | Dado reduced-motion o un refresco EN VIVO o cambio de pestaña, cuando vuelve la fila, entonces la cifra aparece final y nada se repite | e2e | manual |
+| T-F9-01 | F9 | Dada la demo, cuando se abre Rankings o Peleadores, entonces dice que la demo no trae base, no "0 peleadores encontrados" | integración | manual (script local) |
+| T-F9-02 | F9 | Dado un error de `/api/*`, cuando se muestra, entonces hay mensaje y "Reintentar" que repite la carga sin recargar | e2e | manual (script local) |
+| T-F9-03 | F9 / R7 | Dada la carga, cuando se ve el esqueleto, entonces tiene la forma del contenido, sin salto de diseño y con contraste AA en B y C | e2e | manual |
+| T-F10-01 | F10 | Dado cargar o soltar una cartelera, cuando cambia el contenido, entonces dura ≤ 240 ms y el nuevo sube 8 px | e2e | manual |
+| T-F10-02 | F10 / R8 | Dado el poll de 2 s o el refresco EN VIVO, cuando se actualiza, entonces no hay transición | e2e | manual (script local) |
+| T-F11-01 | F11 | Dado 1440 px, cuando se ve la cabecera, entonces `#titulo-cartelera` muestra el nombre completo, sin "(" ni "×" sueltos | e2e | manual (script local) |
+| T-F11-02 | F11 / R13 | Dado 390 px, cuando se carga una cartelera, entonces el título se corta con elipsis, `title` trae el nombre completo y `#btn-soltar`, reloj y EN VIVO son visibles | e2e | manual (script local) |
+| T-F12-01 | F12 | Dado DESIGN.md, cuando se revisa "### Movimiento", entonces cubre F3-F10 con propiedad, duración, curva y token, más R1-R5 | integración | manual |
+| T-F13-01 | F13 | Dados README y `docs/portfolio.md`, cuando se siguen los enlaces, entonces ningún medio en `docs/media/` está roto | integración | manual |
+| T-F13-02 | F13 / R17 | Dado `docs/portfolio.md`, cuando se cuenta, entonces está en español y ≤ ~200 líneas | integración | manual |
 
 Transversales (R5, R6, R8, R13) sin feature propia: reduced-motion en T-F3-03 y T-F8-02;
 teclado en T-F4-04 y T-F5-02; alta frecuencia en T-F6-03, T-F8-02 y T-F10-02; 390 px en

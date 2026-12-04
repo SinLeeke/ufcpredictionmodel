@@ -32,98 +32,78 @@ funciona (entrar a la jaula, conteos, despliegue de combates, pestañas, repetic
 | F12 | DESIGN.md con reglas de movimiento | Must | "### Movimiento" ampliado con lo nuevo y las reglas no negociables |
 | F13 | Docs de portafolio con capturas y GIFs | Should | `docs/portfolio.md` + medios, enlazado desde README |
 
-## 3 Comportamiento esperado
+## 3 Comportamiento esperado (lo construido, ver trazas en `.foreman/traspasos/P01-P13.md`)
 
-### F1 Jerarquía del pronóstico en la fila plegada
-- Plegada, cada fila dice primero quién gana: el nombre del favorito del modelo con su probabilidad
-  final ("Gana Gamrot · 64 %"); el otro nombre y su cifra quedan atenuados, con contraste AA igual.
-- Debajo o al lado van los factores clave en este orden: sello de confianza (vocabulario de
-  PRODUCT.md), valor según `mercado.veredicto` (o "sin cuotas"), método probable (`metodo`).
-- La barra de reparto se mantiene, con el lado ganador marcado por algo más que color.
-- En C el lápiz sigue encerrando al ganador; en B la jerarquía se lee con tipografía y peso.
-- A 390 px la fila cabe sin scroll horizontal: el nombre del ganador se corta con elipsis antes que
-  la cifra, y los factores bajan a una segunda línea.
+### F1 Jerarquía del pronóstico en la fila plegada (P06)
+- `veredictoFila(p)` da "Gana X · 64 %"; X es el nombre completo si mide ≤ 12 caracteres, si no el
+  apellido. El perdedor se atenúa con `data-fav` en `.combate-nombres` (color `--txt2`, AA igual).
+- Factores (`.fila-factores`): sello de confianza, valor ("Con valor +x %" si VALOR y ev > 0; "Sin
+  valor"; "Sin cuotas" sin mercado, texto largo en `title`) y método. El reparto lleva `data-num`.
+- A 390 px los factores bajan a una segunda línea; el nombre se corta antes que la cifra.
 
-### F2 Inicio reordenado
-- Con cartelera cargada, lo primero bajo la cabecera es su portada: nombre, fecha, número de peleas,
-  estelar con su pronóstico (formato F1) y el botón "Ver pronósticos", que lleva a Cartelera.
-- Después van los resultados de las últimas carteleras, luego Movimiento de cuotas (F3) y al final
-  Noticias, Próximas y Eventos.
-- Las columnas sin contenido muestran su estado vacío de una línea (F9), no textos sueltos.
-- La entrada de Inicio sigue ocurriendo una vez por visita, como hoy, en ambos estilos.
+### F2 Inicio reordenado (P09)
+- Orden real: portada (`#inicio-actual`: nombre, fecha, nº de peleas, apuestas sugeridas, estelar con
+  F1 y "Ver pronósticos" `data-ir`) → Resultados → Movimiento de cuotas (`#vivo`) → Noticias,
+  Próximas y Eventos. Sin cartelera, la portada es un vacío con `data-ir="datos"`.
+- Columnas sin contenido: `vacioColumna()`, una línea con causa. Entrada una vez por visita.
 
-### F3 Vivo compacto sin datos
-- Sin peleas con cuotas, `#vivo` es una franja de una línea (≤ 64 px de alto) que dice que no hay
-  cuotas en vivo y por qué; no aparece el gráfico SVG vacío de ~300 px.
-- Cuando llegan cuotas, el bloque se abre al gráfico completo una sola vez (altura animada como un
-  combate); los refrescos siguientes no lo vuelven a animar.
+### F3 Vivo compacto sin datos (P02)
+- Sin peleas con cuotas, `#vivo` es una franja de 59 px (título, causa, Actualizar), sin SVG.
+  A ≤ 560 px la causa es corta ("Sin peleas con cuotas guardadas.") y no hay botón.
+- Al llegar cuotas la altura se anima una vez (WAAPI, `MOV.entrada`, interrumpible); los refrescos no
+  reanima; con reduced-motion salta. Con opciones pero sin pelea elegida queda el gráfico vacío.
 
-### F4 Índice de peleas sticky con scroll-spy
-- Al bajar por la cartelera el índice queda pegado bajo la cabecera; cuando la barra superior se
-  esconde al bajar, el índice sube con ella y no deja hueco.
-- El chip de la pelea visible queda marcado (`aria-current="true"` y una marca que no es solo color);
-  si queda fuera del índice, el índice se desplaza para mostrarlo.
-- Los chips que no caben se recorren con scroll horizontal propio del índice; la página no se
-  ensancha (a 1440 y a 390 px).
-- Click o Enter en un chip lleva a esa pelea; con teclado el salto es inmediato.
+### F4 Índice de peleas sticky con scroll-spy (P04)
+- `.pelea-indice` pegado bajo la cabecera; con `.cab-oculta` sube con `translate` (`--dur-viaje`).
+- La actual es la última sección cuyo top pasó la línea bajo cabecera+índice; chip con
+  `aria-current="true"`, marca invertida y subrayado. Sobre la primera pelea no hay chip activo.
+- Scroll propio del índice; la página no se ensancha. Teclado: salto inmediato.
 
-### F5 Anterior / siguiente pelea
-- Una pelea abierta muestra "Anterior" y "Siguiente" con el nombre de la pelea destino; en los
-  extremos el botón correspondiente no aparece o está deshabilitado con su motivo.
-- Activarlo abre la pelea destino, la lleva a la vista y le pasa el foco a su título.
-- Con teclado no hay animación; con mouse, el desplazamiento usa `--dur-viaje`.
+### F5 Anterior / siguiente (P04)
+- Botones al pie de `.combate-contenido` con el nombre destino; `vecinas(ids,id)` es puro. Se
+  inyectan síncronos al pintar, para todas las peleas, sin duplicar (MutationObserver).
 
-### F6 Detalle de la barra al pasar mouse o foco
-- Al pasar el mouse o enfocar la barra aparece un detalle con: el modelo solo (`p_modelo_a`), le da
-  la casa (`p_mercado_a`), combinado (`p_final_a`) y las cuotas (`cuota_a`, `cuota_b`).
-- Sin `mercado`, el detalle muestra solo la probabilidad final y "sin cuotas".
-- Se cierra con Esc, al salir el mouse o al perder el foco; está asociado a la barra con
-  `aria-describedby`. A 390 px se abre con un toque y se cierra con otro toque o fuera.
-- Entra en `--dur-entrada` y sale en `--dur-salida`; repetir el hover no reanima nada que ya esté
-  visible.
+### F6 Detalle de la barra (P05, P13)
+- Un nodo `#detalle-barra` (`role="tooltip"`, `popover="manual"`) reutilizado; tabla A | B con
+  cabecera de apellidos (`tablaDetalle(p)`) y filas modelo solo, la casa, combinado y cuotas; sin
+  `mercado`: probabilidad final y "Sin cuotas".
+- Abre con hover (120 ms de espera), foco (instantáneo) o toque; cierra con Esc, salida, blur o
+  toque fuera. Barras de pelea abierta: `tabindex=0` + `aria-describedby`. En la fila plegada
+  (dentro del `summary`) solo con mouse (`hover:hover` y `pointer:fine`), sin `tabindex`.
+- Entra `MOV.entrada` (translateY 4 px + scale .97), sale `MOV.salida`; entre barras solo se mueve.
 
-### F7 Comparador cara a cara
-- Dentro de la pelea abierta, filas en espejo A | B con: probabilidad final, récord (W-L),
-  % de victorias (wins / (wins + losses)), golpes por minuto (`slpm`) y peleas registradas
-  (`n_peleas_hist`).
-- En cada fila el lado mayor se marca con peso y palabra o ícono, no solo color.
-- Un dato que falta se muestra como "—" sin barra; nunca como 0.
-- Las barras se llenan al abrir la pelea (420 ms, igual que las de método). En C se dibuja como
-  acta; en B como gráfica de transmisión. A 390 px las filas no desbordan.
+### F7 Comparador cara a cara (P07, P13)
+- Sección con rótulo visible "Cara a cara" (`h4.cara-titulo`, B y juez); `filasCara(p)` da 5 filas:
+  probabilidad, récord, % victorias, `slpm`, peleas. Dato faltante "—" sin barra, con causa.
+- Récord solo texto, sin barra ni mayor. Mayor: peso 800 + barra plena + palabra para lector; en
+  juez el menor va rayado. Anima solo al abrir con mouse: 420 ms, escalón 28 ms, origen al centro.
+  Teclado sin animar; reduced-motion fundido; un refresco EN VIVO no reanima (`data-animada`).
 
-### F8 Barras y cifras de la fila al entrar en pantalla
-- La primera vez que una fila plegada entra en pantalla, su barra se llena desde su esquina y su
-  cifra cuenta de 0 a su valor (`--dur-conteo`), escalonado 28 ms con tope de 12 filas.
-- Ocurre una vez por cartelera: volver a subir, refrescar EN VIVO o cambiar de pestaña no la repite.
-- Con "menos movimiento" la cifra aparece final y la barra solo se funde.
+### F8 Barras y cifras al entrar en pantalla (P08)
+- IntersectionObserver (0,3) sobre `#peleas [data-combate]`; filas fuera de vista quedan
+  `.entrada-pendiente` hasta entrar. Barra scaleX 420 ms; cifras con `contar()` (`--dur-conteo`).
+- Registro `vistas` por `S.claveCartelera` (no por `S.otraCartelera`): EN VIVO, volver a subir o
+  cambiar de pestaña no repite. `retrasoEntrada(i)`: 28 ms, tope 12. Reduced-motion: fundido 160 ms.
 
-### F9 Estados de carga, vacío y error
-- Carga: esqueleto con la forma del contenido (filas, columnas), sin saltos de diseño al llegar.
-- Vacío: una frase que explica la causa y el siguiente paso. En demo, Rankings y Peleadores dicen
-  que la demo no trae base de peleadores, en vez de "0 peleadores encontrados".
-- Error: mensaje claro y botón "Reintentar" que repite la carga sin recargar la página.
-- Mismo lenguaje visual en B y en C; contraste AA.
+### F9 Estados de carga, vacío y error (P03, P09)
+- Rankings y Peleadores: vacío sin base ("Sin base local", cita README › Construir la base),
+  "Sin resultados" con filtro, esqueleto de filas y error con "Reintentar" real.
+- Cartelera: `esqueletoCartelera()` al arrancar y `errorCartelera()` con "Reintentar" (→ `tick()`).
 
-### F10 Transición al cambiar de cartelera
-- Al cargar otra cartelera o soltarla, el contenido viejo se funde y el nuevo entra subiendo 8 px,
-  en ≤ 240 ms en total; después corren las entradas ya existentes ("Cartelera nueva").
-- El poll de `/api/estado` cada 2 s y el refresco de EN VIVO no disparan esta transición.
+### F10 Transición al cambiar de cartelera (P09)
+- `transicionCartelera()`: fundido + 8 px, `MOV.entrada`, `EASE_OUT`; solo con `S.otraCartelera` y
+  `S.claveAnterior` definido (no en primera carga ni poll). Reduced-motion: solo fundido.
 
-### F11 Arreglo de la cabecera
-- A 1440 px `#titulo-cartelera` muestra el nombre completo de la cartelera; no quedan "(" ni "×"
-  sueltos.
-- A anchos menores el título se corta con elipsis y conserva el nombre completo en `title`;
-  `#btn-soltar`, el reloj y el indicador EN VIVO siguen visibles y usables a 390 px.
+### F11 Arreglo de la cabecera (P01)
+- `#titulo-cartelera` con `min-width:120px` y elipsis; `title` con el nombre completo.
+- 1361-1520 px oculta el texto del reloj (queda el punto; texto en `title`); 1361-1620 px con EN
+  VIVO o repetición visibles oculta la caja de cartelera. A 390 px la caja ya está oculta.
 
-### F12 DESIGN.md con reglas de movimiento
-- "### Movimiento" incluye cada animación nueva (F3, F4, F5, F6, F7, F8, F9, F10) con propiedad,
-  duración, curva y token.
-- Contiene las reglas no negociables de R1-R5 y la lista de lo que no se anima.
+### F12 DESIGN.md (P11, P13)
+- "### Movimiento" cubre F3-F10 y R1-R5, R8 más "Lo que no se anima"; F2 y F10 confirmadas.
 
-### F13 Docs de portafolio
-- `docs/portfolio.md` (≤ ~200 líneas) muestra la página con capturas a 1440 y 390 px en B y C, y GIFs
-  cortos de F1, F4, F7 y la entrada a la jaula.
-- El README enlaza a `docs/portfolio.md`; ningún enlace a medios queda roto.
+### F13 Docs de portafolio (P12, en curso)
+- `docs/portfolio.md` (≤ ~200 líneas) con capturas a 1440 y 390 px en B y C y GIFs; README lo enlaza.
 
 ## 4 Requerimientos no funcionales
 
@@ -158,37 +138,37 @@ funciona (entrar a la jaula, conteos, despliegue de combates, pestañas, repetic
 - Pruebas nuevas cargan trozos de `app.js` por marcadores de texto, como las existentes.
 - Cómo verlo: `python -m webui.server --demo` → http://127.0.0.1:8000, con capturas en B y C.
 
+
 ## 6 Decisiones y supuestos
 
-- 2026-12-04 — Se mantienen los dos estilos (B y C) aunque el dueño llame "Tarjeta del juez" al
-  actual; todo lo nuevo se verifica con capturas en ambos.
-- 2026-12-04 — Ninguna librería de animación; CSS transitions + WAAPI.
-- 2026-12-04 — El comparador (F7) usa solo los datos de `/api/estado` (récord, `slpm`,
-  `n_peleas_hist`, probabilidad); no llama a `/api/peleadores/{id}`, que no existe en demo.
-- 2026-12-04 — La skill `redesign-existing-projects` no existe; se usó `design-taste-frontend`.
-- 2026-12-04 — Los 2 fallos previos de pruebas (`test_scripts_simular` por CRLF en Linux y
-  `test_cuotas_fuentes` por Polymarket) no se tocan.
-- 2026-12-04 — El movimiento que ya funciona no se rehace; se completa donde falta y se documenta.
-- 2026-12-04 — El índice (F4) acompaña a la barra superior que se esconde al bajar.
+- 2026-12-04 — Se mantienen los dos estilos (B y C); todo lo nuevo se verifica en ambos.
+- 2026-12-04 — Sin librería de animación: CSS transitions + WAAPI. Movimiento existente no se rehace.
+- 2026-12-04 — F7 usa solo `/api/estado`; no llama a `/api/peleadores/{id}` (no existe en demo).
+- 2026-12-04 — Los 2 fallos previos (`test_scripts_simular` por CRLF, `test_cuotas_fuentes` por
+  Polymarket) no se tocan. La skill `redesign-existing-projects` no existe; se usó `design-taste-frontend`.
+- 2026-12-04 — (P1) F1: fuerte/buena/justa "Gana X"; moneda "Parejo · X"; NO FIABLE "Sin datos
+  fiables · X"; siempre con cifra y sello. (P2) Medios en `docs/media/`. (P3) Capturas con Playwright
+  y ffmpeg del entorno, no son dependencia. (P4) Anterior/Siguiente cierra la actual y abre la destino.
+  (P5) % de victorias solo con ≥ 3 peleas con resultado. (P6) Sin cartelera, portada vacía que lleva a Cargar.
+- 2026-12-04 — F6 también en la fila plegada, solo con mouse; el índice (F4) acompaña a la barra superior.
 
-- 2026-12-04 — (P1 resuelta) F1 usa un verbo según la confianza, para no vender seguridad:
-  fuerte/buena/justa → "Gana X"; moneda → "Parejo · X"; NO FIABLE → "Sin datos fiables · X". El sello
-  de confianza va siempre al lado.
-- 2026-12-04 — (P2 resuelta) Los medios nuevos van a `docs/media/`, como pidió el dueño;
-  `docs/capturas/` queda intacta.
-- 2026-12-04 — (P3 resuelta) Capturas y GIFs se generan con Playwright y ffmpeg ya instalados en el
-  entorno, sin agregarlos como dependencia del proyecto.
-- 2026-12-04 — (P4 resuelta) "Siguiente/Anterior" cierra la pelea actual y abre la destino: la página
-  no crece sin control y el foco queda en un solo lugar.
-- 2026-12-04 — (P5 resuelta) El % de victorias se muestra solo con 3 o más peleas con resultado; si
-  no, "—" con la causa en el texto accesible.
-- 2026-12-04 — (P6 resuelta) Sin cartelera cargada, la portada es un estado vacío que explica y lleva
-  a Cargar; después siguen los resultados.
-
-- 2026-12-04 — (plan) Los verbos de F1 llevan siempre la cifra; el valor de `mercado.veredicto` se
-  resume en palabra corta como en Combinada; F6 también va en la fila plegada, solo con mouse.
+Decisiones de la implementación (2026-12-04, de los traspasos):
+- 2026-12-04 — Inyección síncrona al pintar: `cara.js` e `indice.js` insertan cara a cara y
+  Anterior/Siguiente en TODAS las peleas dentro del MutationObserver, antes de que
+  `desplegarCombate` mida la altura; así abrir una pelea no salta de altura (P13).
+- 2026-12-04 — Tokens `--dur-viaje` en lugar de `.28s` sueltos: índice, cabecera, aviso y guía-índice
+  suben sincronizados a 300 ms (P13; R2).
+- 2026-12-04 — Barras de cara/entrada usan 420 ms literal, sin token `--dur-*`: pendiente (R2, §4 del plan).
+- 2026-12-04 — Perdedor atenuado por `data-fav` del padre: el test de marcadores exige `<b data-lado>`
+  sin atributos (P06).
+- 2026-12-04 — Registro de filas vistas por `S.claveCartelera`: `app.js` deja `S.otraCartelera` en
+  false antes de que corra el observer (P08).
+- 2026-12-04 — Detalle de la barra con `pointer-events:none`; los 120 ms de salida hacen de puente (P05).
+- 2026-12-04 — `tests/test_zz_base_real` falla si la demo corre a la vez (escribe `data/ufc.db`):
+  correr la suite Python con el servidor detenido (P14).
+- 2026-12-04 — Los scripts Playwright `.orquestar/pNN.js` no se versionan; la cobertura versionada
+  es `tests/ui_vida.test.cjs` (P10).
 
 ## 7 Preguntas abiertas
 
-- Ninguna abierta al cerrar el TRD: las seis del arquitecto se resolvieron arriba (P1-P6). Si el
-  dueño prefiere otra opción, cada decisión está aislada en su F#.
+- Ninguna al cerrar el TRD. Pendientes de trabajo futuro: `docs/IMPLEMENTATION-PLAN.md` §4.

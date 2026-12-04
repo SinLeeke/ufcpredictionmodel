@@ -212,3 +212,16 @@ Resueltas por el jefe el 2026-12-04 (también en TRD §6):
 - P13: corre solo (sin otro builder en paralelo), así que puede hacer arreglos puntuales en `app.js`
   e `index.html` además de los listados.
 - T-F9-03 y las e2e marcadas "no" quedan en la checklist manual.
+
+## 4 Pendiente (trabajo futuro)
+
+Lo no hecho al cerrar P13 (P12 y P14 en curso; ver TRD §6 y `docs/TESTING-GUIDE.md`):
+- Token `--dur-*` para los 420 ms de las barras de F7 y F8 (hoy literal; cumple R2 a medias).
+- CI con todas las pruebas de UI: hoy `pruebas.yml` solo corre `ui_cards.test.cjs`; usar
+  `node --test tests/*.test.cjs`.
+- Avisos preexistentes del detector de impeccable: 122 `font-size` y 41 colores fuera de DESIGN.md,
+  fuentes Consolas y Cascadia Mono, radio `.7cqw` en `style.css`, `border-top` con redondeo en
+  `explorar.css`.
+- Versionar los e2e de Playwright (hoy en `.orquestar/`, sin versionar) para T-F2-02, T-F4-0x, etc.
+- T-F6-03 y T-F9-03 quedan manuales (checklist de `docs/TESTING-GUIDE.md` §4).
+- Ancho de `#titulo-cartelera` < 120 px en B a 1280 y 1024 px (F11; P01 lo dejó fuera de alcance).

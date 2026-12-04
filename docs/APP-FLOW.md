@@ -28,8 +28,9 @@ La cabecera (F11) es común a S1-S8: `#titulo-cartelera`, `#btn-soltar`, `#reloj
 ### J1 Abrir la demo y entender quién gana la estelar
 1. Abrir http://127.0.0.1:8000 con `--demo`: entra S1 con esqueleto (F9) y luego su contenido.
 2. La cabecera muestra el nombre completo de la cartelera sin aplastarse (F11).
-3. Lo primero bajo la cabecera es la portada: nombre, fecha, nº de peleas (F2).
-4. La estelar dice "Gana X · 64 %" con verbo según confianza y el sello al lado (F1, P1 del TRD).
+3. Orden real de Inicio: portada (nombre, fecha, nº de peleas, apuestas sugeridas, estelar) →
+   Resultados → Movimiento de cuotas (`#vivo`, franja sin cuotas, F3) → Noticias / Próximas / Eventos (F2).
+4. La estelar usa `veredictoFila`: "Gana X · 64 %" con verbo según confianza y el sello al lado (F1, TRD §6 P1).
 5. El otro nombre y su cifra quedan atenuados; debajo van confianza, valor y método probable (F1).
 6. "Ver pronósticos" lleva a S2 (F2).
 Sin cartelera: la portada es un vacío que explica y lleva a S6 (TRD §6, P6).
@@ -54,8 +55,8 @@ Sin cartelera: la portada es un vacío que explica y lleva a S6 (TRD §6, P6).
 
 ### J4 Cargar una cartelera desde Cargar y ver la transición
 1. Ir a S6 por la pestaña (o por un `data-ir="datos"`).
-2. Cargar una cartelera: durante la carga se ve esqueleto (F9); si falla, error con "Reintentar" (F9).
-3. Al llegar, el contenido viejo se funde y el nuevo entra subiendo 8 px (F10).
+2. Cargar una cartelera: al arrancar S2 muestra `esqueletoCartelera()`; si falla, `errorCartelera()` con "Reintentar" que llama `tick()` (F9).
+3. Al llegar, el contenido viejo se funde y el nuevo entra subiendo 8 px (F10, `transicionCartelera`, solo si había cartelera anterior).
 4. Corren las entradas ya existentes ("Cartelera nueva"); el título de la cabecera se actualiza (F11).
 5. Soltarla repite la transición hacia el estado vacío de S1 (F10, F2).
 El poll de `/api/estado` cada 2 s no repite esto (F10, R8).
@@ -98,26 +99,25 @@ Los estados usan el mismo lenguaje visual en B y C, con contraste AA (F9, R7).
 ## 5 Transiciones y movimiento
 
 Tokens: `--dur-entrada` 240 ms, `--dur-salida` 160 ms, `--dur-viaje` 300 ms, `--dur-conteo` 560 ms,
-escalón 28 ms con tope de 12 filas (R3), barras 420 ms. Solo tokens `--dur-*`, `--ease-*` y `MOV` (R2).
-Toda animación parte del valor visible y no se apila (R4). Con "menos movimiento" (R5) no hay
-desplazamientos ni escalas: quedan fundidos y el destello de EN VIVO.
+escalón 28 ms con tope de 12 filas (R3). Las barras de F7 y F8 usan 420 ms literal, sin token
+(pendiente, `docs/IMPLEMENTATION-PLAN.md` §4). Toda animación parte del valor visible y no se apila
+(R4). Con "menos movimiento" (R5) no hay desplazamientos ni escalas: quedan fundidos y el destello de EN VIVO.
 
-| Transición | Qué se mueve / propósito | Propiedad | Duración / token | Curva | Reduced-motion | Cuándo NO se anima |
-|------------|--------------------------|-----------|------------------|-------|----------------|--------------------|
-| Entrada de Inicio (F2) | Portada y bloques; orienta la lectura | opacity, transform | `--dur-entrada`, escalón 28 ms (R3) | `--ease-*` de entrada | solo fundido | Segunda visita; refrescos (R8) |
-| Vivo se abre (F3) | Franja pasa al gráfico completo | altura sancionada (como combate) | `--dur-entrada` | `--ease-*` de entrada | sin altura animada, aparece | Refrescos siguientes de EN VIVO (R8) |
-| Barra y cifra de fila (F8) | Barra desde su esquina; cifra 0 → valor | transform (scaleX), texto por `contar()` | barras 420 ms; `--dur-conteo` 560 ms; escalón 28 ms, tope 12 | `--ease-*` de barras | cifra final, barra solo se funde | Ya vista en la cartelera; poll de 2 s; cambio de pestaña (R8) |
-| Chip activo del índice (F4) | Marca y desplazamiento del chip | transform, opacity | `--dur-salida` para la marca; scroll del índice por `--dur-viaje` | `--ease-*` de viaje | sin desplazamiento, salto | Al navegar con teclado; sin listener de scroll que lea layout (R16) |
-| Salto a pelea por chip (F4) | Lleva la pelea a la vista | scroll | `--dur-viaje` | `--ease-*` de viaje | salto directo | Con teclado: inmediato (R6) |
-| Anterior / siguiente (F5) | Cierra la actual, abre y lleva la destino | scroll, altura de `<details>` | `--dur-viaje` | `--ease-*` de viaje | salto directo | Con teclado: sin animación (R6) |
-| Despliegue de combate (existente) | Abre el detalle de la pelea | altura de `<details>` sancionada | `MOV` existente | la existente | solo fundido | Filtros (R8) |
-| Comparador (F7) | Barras en espejo se llenan | transform (scaleX) | 420 ms | igual que barras de método | solo fundido | Al reabrir lo ya visible; dato faltante "—" sin barra |
-| Detalle de la barra (F6) | Aparece anclado a la barra | opacity, transform | entra `--dur-entrada`; sale `--dur-salida` | `--ease-*` de entrada / salida | solo fundido | Hover repetido sobre lo ya visible (R8) |
-| Cambio de cartelera (F10) | Contenido viejo se funde, el nuevo sube 8 px | opacity, transform | ≤ 240 ms en total (`--dur-entrada`) | `--ease-*` de entrada | solo fundido | Poll de 2 s y refresco de EN VIVO (R8) |
-| Esqueleto → contenido (F9) | Reemplazo sin saltos | opacity | `--dur-salida` | lineal corta | igual | Reintentos que fallan de nuevo |
-| Entrada a la jaula (existente) | Octágono de la estelar | clip-path, trazo SVG sancionados | `MOV` existente | la existente | solo fundido | No se rehace (TRD §1) |
-| Tema / estilo (S9) | Fundido de página | opacity | 200 ms | lineal | vale igual (solo opacidad) | Con teclado, o sin View Transitions |
+| Transición | Qué se mueve | Propiedad | Duración real | Reduced-motion | Cuándo NO se anima |
+|------------|--------------|-----------|---------------|----------------|--------------------|
+| Entrada de Inicio (F2) | Portada y bloques | opacity, transform | `--dur-entrada`, escalón 28 ms | solo fundido | Segunda visita; refrescos (R8) |
+| Vivo se abre (F3) | Franja pasa al gráfico | altura (WAAPI) | `MOV.entrada` (como el detalle de combate) | salta, sin altura | Refrescos siguientes (R8) |
+| Barra y cifra de fila (F8) | Barra desde su esquina; cifra 0 → valor | scaleX, `contar()` | barras 420 ms; `--dur-conteo`; escalón 28 ms, tope 12 | fundido 160 ms, cifra final | Fila ya vista (`S.claveCartelera`); poll; cambio de pestaña |
+| Índice sticky (F4) | Sube/baja con la cabecera | translate | `--dur-viaje` (igual que cabecera, aviso y guía-índice) | sin desplazamiento | Teclado; sin listener de scroll (R16) |
+| Chip activo (F4) | Marca invertida y subrayado | color, transform | `--dur-salida` | salto | Teclado |
+| Salto a pelea / Anterior-Siguiente (F4, F5) | Lleva la pelea a la vista | scroll, altura de `<details>` | `--dur-viaje` | salto directo | Teclado: inmediato (R6) |
+| Despliegue de combate (existente) | Abre la pelea | altura de `<details>` | `MOV` existente; mide con cara a cara ya inyectado | solo fundido | Filtros (R8) |
+| Cara a cara (F7) | Barras en espejo | scaleX | 420 ms + escalón 28 ms, origen al centro | fundido | Teclado; refresco EN VIVO (`data-animada`) |
+| Detalle de la barra (F6) | Aparece anclado | opacity, transform | entra `MOV.entrada` tras 120 ms de espera en hover (foco: 0); sale `MOV.salida` | fundido | Teclado; de barra a barra solo se mueve |
+| Cambio de cartelera (F10) | Viejo se funde, nuevo sube 8 px | opacity, transform | ≤ 240 ms (`MOV.entrada`) | solo fundido | Primera carga; poll; EN VIVO (R8) |
+| Esqueleto → contenido (F9) | Pulso del esqueleto | opacity .55-1 | pulso en bucle | estático | Reintentos que fallan |
+| Entrada a la jaula (existente) | Octágono de la estelar | clip-path, trazo SVG | `MOV` existente | solo fundido | No se rehace (TRD §1) |
+| Tema / estilo (S9) | Fundido de página | opacity | 200 ms | vale igual | Teclado, o sin View Transitions |
 
-Regla general (F12, R1): solo `transform` y `opacity`, más clip-path, altura de `<details>` y trazo SVG;
-nada nuevo toca width, height, top, left ni margin. Cada fila de arriba debe quedar en
-"### Movimiento" de `DESIGN.md` (F12).
+Regla general (F12, R1): solo `transform` y `opacity`, más clip-path, altura de `<details>` y trazo SVG.
+Cada fila debe quedar en "### Movimiento" de `DESIGN.md` (F12).
