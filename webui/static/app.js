@@ -598,7 +598,10 @@ async function tick() {
       const vivos = new Set(S.patas.map(p => p.id));
       S.elegidas = S.elegidas.filter(id => vivos.has(id));
       S.mov = e.movimiento || {};
+      S.errorTick = false; $('#cartelera-estado')?.remove();
+      transicionCartelera();
       pintarCartelera(e.datos, S.mov);
+      portadaInicio();
       pintarTiers(e.datos.tiers);
       pintarPatas();
       evaluarParlay();
@@ -606,13 +609,45 @@ async function tick() {
       // comparan cifras contra lo que se ve.
       S.otraCartelera = false;
     } else if (!e.datos && !e.cargando && S.datos === null) {
+      S.errorTick = false; $('#cartelera-estado')?.remove();
       mostrarVacio();
-    }
+    } else if (S.datos) { S.errorTick = false; $('#cartelera-estado')?.remove(); }
   } catch (err) {
     S.cargaConectada = false;
     pintarTiempoCarga();
     barra('No pude hablar con el servidor: ' + err.message, 'error');
+    if (S.datos === null) errorCartelera(err.message);
   }
+}
+
+// Mientras no llega el primer /api/estado con datos, la pestaña muestra la forma
+// de lo que viene; si el servidor no responde, lo dice y deja reintentar.
+function esqueletoCartelera() {
+  if (S.datos !== null || $('#cartelera-estado')) return;
+  const fila = '<li class="cart-esq-fila"><i></i><i></i><i></i></li>';
+  $('#tab-cartelera').insertAdjacentHTML('afterbegin', `<div id="cartelera-estado" class="cart-esq" aria-busy="true" aria-label="Cargando la cartelera">
+    <div class="cart-esq-cab"><i></i><i></i></div>
+    <div class="cart-esq-kpis">${'<i></i>'.repeat(4)}</div>
+    <ul class="cart-esq-lista" aria-hidden="true">${fila.repeat(6)}</ul></div>`);
+}
+function errorCartelera(msg) {
+  S.errorTick = true;
+  $('#cartelera-estado')?.remove();
+  $('#tab-cartelera').insertAdjacentHTML('afterbegin', `<div id="cartelera-estado" class="rk-error cart-error">
+    <p role="alert">No pude traer la cartelera: ${esc(msg)}</p>
+    <button type="button" class="secundario" id="cart-reintentar">Reintentar</button></div>`);
+  $('#cart-reintentar').onclick = () => { $('#cartelera-estado')?.remove(); esqueletoCartelera(); tick(); };
+}
+
+// Otra cartelera (no la primera carga, no el poll ni EN VIVO): el contenido
+// entra con fundido y 8 px de subida antes de las entradas de cada bloque.
+function transicionCartelera() {
+  const raiz = $('#cartelera-contenido');
+  if (!S.otraCartelera || S.datos === null || S.claveAnterior == null) return;
+  raiz.getAnimations?.().forEach(a => a.cancel());
+  raiz.animate(reducir() ? [{ opacity: 0 }, { opacity: 1 }]
+    : [{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }],
+    { duration: MOV.entrada, easing: EASE_OUT });
 }
 
 // Sin cartelera (al abrir, o después de soltarla con la ×) vuelve la
@@ -2601,17 +2636,52 @@ async function cargarInicio({ forzar = false } = {}) {
   return INI.pedido;
 }
 
-function pintarInicio(d, primera) {
-  // La cartelera que ya está cargada, arriba, para volver a ella.
-  const actual = $('#inicio-actual');
-  actual.classList.toggle('oculto', !d.actual);
-  if (d.actual) {
-    const ev = S.evento || evento({ titulo: d.actual.titulo });
-    actual.innerHTML = `<small>${d.actual.corte ? 'Repetición cargada' : 'Cartelera cargada'}</small>
-      <b>${esc(ev.nombre)}</b><small>${d.actual.peleas} peleas</small>
-      <button class="secundario" data-ir="cartelera">Ver pronósticos${ico('ir')}</button>`;
-    actual.querySelector('[data-ir]').onclick = () => irA('cartelera');
+// La portada: la cartelera cargada con su estelar y su veredicto. Se repinta
+// cuando llega /api/inicio y cuando llega la primera cartelera de /api/estado.
+function portadaInicio() {
+  const el = $('#inicio-actual');
+  const act = INI.datos?.actual, d = S.datos;
+  if (!d && !INI.datos) return;
+  el.classList.remove('oculto');
+  if (!d && !act) {
+    el.dataset.vacia = '';
+    el.innerHTML = `<div class="portada-vacia"><b>Todavía no hay una cartelera cargada</b>
+      <p>Carga una desde Datos y aquí verás su pelea estelar y qué pronostica el modelo.</p>
+      <button type="button" class="primario" data-ir="datos">Cargar una cartelera${ico('ir')}</button></div>`;
+    el.querySelector('[data-ir]').onclick = () => irA('datos');
+    return;
   }
+  delete el.dataset.vacia;
+  const ev = S.evento || evento({ titulo: act?.titulo });
+  const corte = d?.repeticion || act?.corte;
+  const n = d ? d.peleas.length : act.peleas;
+  let apuestas = '', estelar = '';
+  if (d) {
+    const k = recolectarApuestas(d).filter(a => !a.pocos.length).length;
+    apuestas = k ? `${k} ${k === 1 ? 'apuesta sugerida' : 'apuestas sugeridas'}` : 'Hoy no hay apuestas que valgan la pena';
+    const textos = S.textosEvento || [d.titulo];
+    const betano = S.origen === 'betano' || textos.some(t => /^betano_/i.test(String(t || '')));
+    const { peleas, idEstelar } = ordenarCartelera(d.peleas, textos, betano);
+    const p = peleas.find(x => x.id === idEstelar);
+    const v = p && veredictoFila(p);
+    if (p) estelar = `<div class="portada-estelar"><small>Pelea estelar</small>
+      <b>${esc(p.a)} <span>vs</span> ${esc(p.b)}</b>
+      ${v ? `<p class="portada-veredicto">${esc(v.texto)} <span>${v.cifra}</span></p>${barraDuelo(p)}` : ''}</div>`;
+  }
+  el.innerHTML = `<div class="portada-cab"><small>${corte ? 'Repetición cargada' : 'Cartelera cargada'}</small>
+      <h2 class="portada-nombre">${esc(ev.nombre)}</h2>
+      <p class="portada-meta">${[ev.fecha, `${n} peleas`, apuestas].filter(Boolean).map(esc).join(' · ')}</p></div>
+    ${estelar}
+    <button type="button" class="primario" data-ir="cartelera">Ver pronósticos${ico('ir')}</button>`;
+  el.querySelector('[data-ir]').onclick = () => irA('cartelera');
+}
+
+function vacioColumna(causa, texto) {
+  return `<p class="ev-vacio col-vacio" data-causa="${causa}">${texto}</p>`;
+}
+
+function pintarInicio(d, primera) {
+  portadaInicio();
   pintarNoticias(d);
   pintarProximas(d);
   pintarEventos(d);
@@ -2624,9 +2694,9 @@ function pintarNoticias(d) {
   $('#noticias-estado').textContent = d.sin_conexion ? 'sin conexión'
     : d.actualizando ? 'actualizando…' : d.consultado ? `al día · ${horaLocal(d.consultado)}` : '';
   if (!notas.length) {
-    $('#noticias').innerHTML = `<p class="ev-vacio">${d.sin_conexion
-      ? 'No se pudo consultar UFC y todavía no hay noticias guardadas. Se completan solas cuando haya internet; el resto de la aplicación funciona igual.'
-      : 'Todavía no hay noticias.'}</p>`;
+    $('#noticias').innerHTML = d.sin_conexion
+      ? vacioColumna('sin-red', 'Sin internet y sin noticias guardadas: se completan solas cuando haya red.')
+      : vacioColumna('sin-datos', 'Todavía no hay noticias guardadas.');
     return;
   }
   const [portada, ...resto] = notas;
@@ -2690,7 +2760,8 @@ function pintarProximas(d) {
   // Las próximas cuatro carteleras: más allá, la columna sería un listado eterno.
   const eventos = (d.proximos || []).slice(0, 4);
   if (!eventos.length) {
-    $('#proximas').innerHTML = `<p class="ev-vacio">${d.sin_conexion ? 'Sin conexión con UFC y sin carteleras guardadas.' : 'UFC no tiene carteleras anunciadas.'}</p>`;
+    $('#proximas').innerHTML = d.sin_conexion ? vacioColumna('sin-red', 'Sin conexión con UFC y sin carteleras guardadas.')
+      : vacioColumna('sin-datos', 'UFC no tiene carteleras anunciadas.');
     return;
   }
   const todas = INI.modo === 'todas';
@@ -2753,7 +2824,8 @@ function pintarEventos(d) {
     + grupo('Próximos', siguientes.map(filaProxima).join(''))
     + grupo('Terminados', (d.recientes || []).slice(0, 4).map(filaReciente).join(''))
     + grupo('En tu base', base.map(filaBase).join(''))
-    || `<p class="ev-vacio">Sin eventos para mostrar.</p>`;
+    || vacioColumna(d.sin_conexion ? 'sin-red' : 'sin-datos',
+      d.sin_conexion ? 'Sin internet ni base con eventos: no hay nada que listar.' : 'Sin eventos para mostrar.');
   $$('#eventos button.ev[data-ufc]').forEach(b => b.onclick = () => accionEvento(b,
     () => post('/api/cartelera/ufc', { id: b.dataset.ufc })));
   $$('#eventos button.ev[data-evento]').forEach(b => b.onclick = () => accionEvento(b, async () => {

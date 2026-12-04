@@ -430,6 +430,39 @@ métodos y datos finales se presentan en una columna lateral, debajo en pantalla
 estrechas. La coestelar sin título usa una tarjeta normal con su rótulo.
 Sin foto oficial, una silueta de peleador; nunca la foto de otro.
 
+### Veredicto de la fila
+Plegada, la fila dice primero quién gana (F1): "Gana X · 64 %" con el nombre del favorito
+y su cifra; el otro lado queda atenuado con contraste AA. Si el pronóstico es una moneda
+dice "Parejo" y si los datos no alcanzan "Sin datos fiables", sin marcar ganador. Debajo
+van los factores: sello de confianza, valor del mercado (o "sin cuotas") y método
+probable. El lado ganador de la barra se marca con peso, no solo con color; a 390 px el
+nombre se corta con elipsis antes que la cifra y los factores bajan a una segunda línea.
+
+### Índice de peleas
+Franja de chips pegada bajo la cabecera (F4); si la cabecera se esconde al bajar, el
+índice sube con ella. El chip de la pelea visible va invertido, con subrayado grueso y
+`aria-current="true"`: se lee sin color. Los chips que no caben se recorren con el
+scroll horizontal propio del índice. Una pelea abierta ofrece Anterior y Siguiente con
+el nombre de la pelea destino (F5), que abren esa pelea y le pasan el foco al título.
+
+### Detalle de la barra
+Al pasar el mouse o enfocar la barra de probabilidad (F6) aparece un detalle anclado a
+ella: modelo solo, la casa, combinado y las cuotas de cada lado. Sin cuotas dice solo la
+probabilidad final y "sin cuotas". Se cierra con Esc, al salir o al perder el foco; en
+390 px se abre y se cierra con un toque. Es un popover asociado con `aria-describedby`.
+
+### Cara a cara
+Dentro de la pelea abierta (F7), filas en espejo A | B: probabilidad final, récord,
+% de victorias, golpes por minuto y peleas registradas. El lado mayor se marca con peso y
+no solo con color; un dato ausente es "—" sin barra, nunca 0. En C se dibuja como acta y
+en B como gráfica de transmisión.
+
+### Estados vacío, carga y error
+Un lenguaje para B y C (F9). Carga: esqueleto con la forma del contenido, para que nada
+salte al llegar. Vacío: una frase que dice la causa y el siguiente paso (en la demo,
+Rankings y Peleadores explican que no trae base de peleadores). Error: mensaje con rol
+de alerta y botón "Reintentar" que repite la carga sin recargar la página.
+
 ### Rankings
 La cabecera muestra el nombre del peso y una franja inclinada Hombres o Mujeres:
 `rk-genero`, con fondo `var(--txt)` y texto `var(--sup)`. Sobre el menú de divisiones
@@ -643,8 +676,80 @@ combates animan su altura al abrir y cerrar.
   realce 160 ms, entrada 240 ms, salida 160 ms, modal 200 / 140 ms, conteo 560 ms,
   brillo de un marco dorado 700 ms (una vez) y 28 ms de desfase entre filas, cortado
   en la fila 12. Rankings, Peleadores, el perfil y su historial usan estas.
+- **Vivo compacto → gráfico** (F3, `vivo.js`): sin cuotas, `#vivo` es una franja de una
+  línea. Cuando llegan las primeras, la altura se anima de la franja al gráfico
+  (`height`, sancionada como la de un combate) en `--dur-entrada` (240 ms, `MOV.entrada`)
+  con `--ease-out`, una sola vez; los refrescos de 2 s no la repiten. La primera aparición
+  del bloque es un fundido de 180 ms (120 ms con menos movimiento) y no ocurre por teclado.
+- **Índice sticky** (F4, `indice.css`): al esconderse la cabecera el índice sube con ella
+  con `translate` en 280 ms y `--ease-out` (valor local, pendiente de pasar a token). El
+  chip activo cambia color y fondo en `--dur-press` (160 ms, `--ease-out`). El desplazamiento
+  del índice para mostrar el chip activo y de la página a la pelea (F5, Anterior/Siguiente)
+  es `scroll-behavior: smooth` del navegador, solo con mouse; con teclado o menos movimiento
+  es inmediato. En la práctica la duración la fija el navegador, no un token.
+- **Detalle de la barra** (F6, `detalle.js`): entra con `opacity` y `transform`
+  (`translateY` de 4 px y `scale(.97)`, hacia el lado contrario al ancla) en `--dur-entrada`
+  (`MOV.entrada`, 240 ms) con `--ease-out`; sale solo con `opacity` en `--dur-salida`
+  (`MOV.salida`, 160 ms). Si ya estaba visible no se reanima; por teclado aparece y se va sin
+  animar; con menos movimiento queda el fundido.
+- **Cara a cara** (F7, `cara.js`): al abrir la pelea las barras de cada fila se llenan con
+  `transform: scaleX` en 420 ms (como las de método) con `--ease-out`, desfasadas 28 ms por
+  fila (`MOV.escalon`). Por teclado no se anima; con menos movimiento el bloque solo se
+  funde en `--dur-entrada`.
+- **Entrada en pantalla de las filas** (F8, `entrada.js`/`entrada.css`): la primera vez que
+  una fila plegada llega a la pantalla (30 % visible), su barra se llena desde su esquina
+  (`scaleX`, 420 ms, `--ease-out`; `transform-origin` izquierda para A y derecha para B) y
+  la cifra corre hasta su valor en `--dur-conteo` (560 ms). Desfase de 28 ms por fila con
+  tope en la 12.ª (`MOV.escalon`, `MOV.escalonMax`). Una vez por cartelera: EN VIVO,
+  volver a subir o cambiar de pestaña no la repiten. Con menos movimiento solo hay un
+  fundido de `--dur-salida`; las filas ya abiertas no se animan.
+- **Esqueletos y vacíos** (F9, `explorar.css`): el catálogo respira con un pulso de
+  `opacity` de 1 a 0,55 (1,4 s, `--ease-in-out`, alternado); el octágono y las filas de
+  Rankings llevan un brillo que cruza (`translate`, 1,3 s, `--ease-in-out`). Con menos
+  movimiento quedan estáticos. Los vacíos y el error con "Reintentar" no se animan.
+- **Inicio reordenado** (F2, P09): la portada de la cartelera cargada va primero y su
+  entrada sigue siendo una vez por visita, igual en B y en C; no se agrega ninguna
+  animación nueva. (P09, por confirmar)
+- **Transición al cambiar de cartelera** (F10, P09): al cargar o soltar una cartelera el
+  contenido viejo se funde y el nuevo entra subiendo 8 px (`MOV.desplazamiento`), en
+  ≤ 240 ms en total (`--dur-entrada`, `--ease-out`); después corren las entradas de
+  "Cartelera nueva". El poll de 2 s y el refresco de EN VIVO no la disparan. (P09, por
+  confirmar)
+
 - Con teclado (Enter, Espacio, Esc) nada se anima. Con "menos movimiento" se quitan
   desplazamientos, escalas y el latido de EN VIVO; quedan los fundidos y el destello.
+
+#### Reglas de movimiento
+Las cinco no negociables, más la de alta frecuencia. Un movimiento nuevo que no las
+cumple no entra.
+
+- **R1 Propósito y propiedades.** Todo movimiento tiene un propósito nombrado: orientar,
+  confirmar o dar continuidad; si no se puede decir en una frase, no se hace. Solo se
+  animan `transform` y `opacity`, más lo ya sancionado: `clip-path`, la altura de los
+  `<details>` y el trazo del SVG. Ninguna animación nueva toca `width`, `height`, `top`,
+  `left` ni `margin`.
+- **R2 Tokens, nada de ms sueltos.** Duraciones y curvas salen de `--dur-*`, `--ease-out`
+  y `--ease-in-out` en CSS, y de `MOV`, `EASE_OUT` y `EASE_IN_OUT` en JS. Lo nuevo de UI
+  dura ≤ 300 ms; las excepciones son el conteo (560 ms) y las barras (420 ms), como hoy.
+- **R3 Escalón.** Toda entrada en lista se desfasa 28 ms por fila y se corta en la fila
+  12 (`MOV.escalon`, `MOV.escalonMax`).
+- **R4 Interrumpible.** Cada animación parte del valor visible (transición CSS o WAAPI);
+  no se apilan animaciones sobre el mismo elemento, y reabrir o cerrar a medio camino
+  cancela la anterior.
+- **R5 Menos movimiento.** Con `prefers-reduced-motion: reduce` no hay desplazamientos ni
+  escalas; quedan los fundidos y el destello de EN VIVO.
+- **R8 Alta frecuencia y teclado.** Nada se anima por una acción de teclado ni en lo que
+  ocurre a menudo: el poll de 2 s, el refresco de EN VIVO, el hover repetido y los
+  filtros no disparan animaciones nuevas.
+
+**Lo que no se anima**
+- Acciones de teclado: Enter, Espacio, Esc, Tab, saltos del índice y Anterior/Siguiente.
+- El poll de 2 s y el refresco de EN VIVO, salvo el destello de cifras que cambian.
+- Repetir el hover o el foco sobre algo que ya está visible (detalle de la barra).
+- Filtros, orden y cambios de estilo o tema: la cartelera se repinta sin animar.
+- Estados vacío y de error, y el texto de apoyo.
+- Filas ya vistas en la cartelera actual, y filas con el combate abierto.
+- Cualquier propiedad de layout (R1) y cualquier ms fuera de los tokens (R2).
 
 ## Do's and Don'ts
 
