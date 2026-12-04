@@ -77,7 +77,7 @@
     const filas = filasCara(p).map(f =>
       `<div class="cara-fila" data-clave="${f.clave}"><span class="cara-rotulo">${esc_(f.rotulo)}</span>` +
       `${cifra(f, 'a', p.a)}${pista(f, 'a')}${pista(f, 'b')}${cifra(f, 'b', p.b)}</div>`).join('');
-    return `<div class="cara-nombres" aria-hidden="true"><b data-lado="a">${esc_(p.a)}</b><b data-lado="b">${esc_(p.b)}</b></div>${filas}`;
+    return `<h4 class="cara-titulo">Cara a cara</h4><div class="cara-nombres" aria-hidden="true"><b data-lado="a">${esc_(p.a)}</b><b data-lado="b">${esc_(p.b)}</b></div>${filas}`;
   }
 
   const reduce = () => typeof reducir === 'function' && reducir();
@@ -111,16 +111,17 @@
       if (b) return;
       b = document.createElement('section');
       b.className = 'cara-a-cara';
-      b.setAttribute('aria-label', 'Cara a cara');
+      b.setAttribute('aria-labelledby', 'cara-t-' + det.dataset.combate);
       b.innerHTML = html(p);
+      b.firstElementChild.id = 'cara-t-' + det.dataset.combate;
       const vec = cont.querySelector(':scope > .pelea-vecinas');
       cont.insertBefore(b, vec);               // vec null → al final
       if (det.open && S.otraCartelera === false) b.dataset.animada = '1';
     });
   }
 
-  let pendiente = false;
-  const programar = () => { if (!pendiente) { pendiente = true; requestAnimationFrame(() => { pendiente = false; asegurar(); }); } };
+  // Síncrono (microtarea): el bloque ya existe cuando desplegarCombate mide la altura destino.
+  const programar = () => asegurar();
   const raiz = document.getElementById('peleas');
   if (raiz) new MutationObserver(programar).observe(raiz, { childList: true, subtree: true });
   else addEventListener('DOMContentLoaded', () => {

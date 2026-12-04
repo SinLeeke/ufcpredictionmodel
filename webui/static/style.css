@@ -204,7 +204,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
 .botonera{display:flex;gap:8px;flex-wrap:wrap}
 
 /* --------------------------- barra superior --------------------------- */
-.barra-superior{position:sticky;top:0;z-index:30;transition:transform .28s var(--ease-out)}
+.barra-superior{position:sticky;top:0;z-index:30;transition:transform var(--dur-viaje) var(--ease-out)}
 .barra-superior.oculta{transform:translateY(-100%)}
 .cab{
   display:flex;align-items:center;gap:22px;min-height:60px;padding:0 28px;
@@ -331,9 +331,9 @@ button:disabled{opacity:.45;cursor:not-allowed}
   background:var(--txt);color:var(--bg);
   /* Escondido: arriba y transparente. Sale más rápido (160 ms) de lo que entra (220 ms). */
   opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,-10px);
-  transition:opacity 160ms var(--ease-out),transform 160ms var(--ease-out),visibility 0s linear 160ms,translate .28s var(--ease-out)}
+  transition:opacity 160ms var(--ease-out),transform 160ms var(--ease-out),visibility 0s linear 160ms,translate var(--dur-viaje) var(--ease-out)}
 .barra.visible{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0);
-  transition:opacity 220ms var(--ease-out),transform 220ms var(--ease-out),visibility 0s,translate .28s var(--ease-out)}
+  transition:opacity 220ms var(--ease-out),transform 220ms var(--ease-out),visibility 0s,translate var(--dur-viaje) var(--ease-out)}
 .cab-oculta .barra{translate:0 calc(var(--alto-cab,84px) * -1)}
 .barra.error{background:var(--error);color:var(--sobre-solido)}
 .barra.visible{cursor:pointer}               /* un clic lo cierra (app.js) */
@@ -1705,7 +1705,7 @@ pre#log:empty::before{content:"Acá aparece lo que va haciendo cada tarea, líne
 /* Es la pantalla de LEER: una columna de lectura (~70 caracteres) y, al lado, un
    índice fijo que marca dónde vas. */
 .guia-marco{display:grid;grid-template-columns:220px minmax(0,780px);gap:56px;justify-content:center;align-items:start}
-.guia-indice{position:sticky;top:calc(var(--alto-cab,84px) + 22px);display:grid;gap:2px;transition:translate .28s var(--ease-out)}
+.guia-indice{position:sticky;top:calc(var(--alto-cab,84px) + 22px);display:grid;gap:2px;transition:translate var(--dur-viaje) var(--ease-out)}
 /* Si la cabecera se esconde, el índice sube con ella (translate, no top). */
 .cab-oculta .guia-indice{translate:0 calc(var(--alto-cab,84px) * -1)}
 .guia-indice-tit{font:700 13px/1 var(--display);letter-spacing:.09em;text-transform:uppercase;color:var(--tenue);margin:0 0 8px}

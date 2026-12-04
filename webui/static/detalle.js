@@ -27,7 +27,24 @@
     return lineas;
   }
 
-  if (typeof module !== 'undefined' && module.exports) module.exports = { textoDetalle };
+  // Tabla compacta (cabecera con los dos apellidos, filas rótulo | A | B). Puro.
+  // Sin mercado: solo la probabilidad final y el aviso "Sin cuotas".
+  function tablaDetalle(p) {
+    const ult = (n) => String(n ?? '').trim().split(/\s+/).pop() || '';
+    const ap = ult(p.a).toLowerCase() === ult(p.b).toLowerCase() ? [p.a, p.b] : [ult(p.a), ult(p.b)];
+    const m = p.mercado;
+    const fila = (rotulo, a) => ({ rotulo, a: _pct(a), b: _pct(1 - a) });
+    const filas = [];
+    if (!m) return { nombres: ap, filas: [fila('Probabilidad final', p.p_a)], aviso: 'Sin cuotas' };
+    if (num(m.p_modelo_a)) filas.push(fila('El modelo solo', m.p_modelo_a));
+    if (num(m.p_mercado_a)) filas.push(fila('La casa', m.p_mercado_a));
+    filas.push(fila('Combinado', num(m.p_final_a) ? m.p_final_a : p.p_a));
+    const hayCuota = m.cuota_a && m.cuota_b;
+    if (hayCuota) filas.push({ rotulo: 'Cuota', a: _cuota(m.cuota_a), b: _cuota(m.cuota_b) });
+    return { nombres: ap, filas, aviso: hayCuota ? null : 'Sin cuotas' };
+  }
+
+  if (typeof module !== 'undefined' && module.exports) module.exports = { textoDetalle, tablaDetalle };
   if (typeof document === 'undefined') return;
 
   const ID = 'detalle-barra';
@@ -54,11 +71,11 @@
     return id == null ? null : (S.datos?.peleas || []).find(p => String(p.id) === id) || null;
   }
   function pintar(p) {
-    nodo.innerHTML = textoDetalle(p).map(l => {
-      const i = l.indexOf(': ');
-      return i < 0 ? `<p class="detalle-aviso">${esc_(l)}</p>`
-        : `<p><span class="detalle-et">${esc_(l.slice(0, i))}</span><span>${esc_(l.slice(i + 2))}</span></p>`;
-    }).join('');
+    const t = tablaDetalle(p);
+    nodo.innerHTML = `<table><thead><tr><th scope="col"><span class="detalle-sr">Dato</span></th>` +
+      `<th scope="col" data-lado="a">${esc_(t.nombres[0])}</th><th scope="col" data-lado="b">${esc_(t.nombres[1])}</th></tr></thead><tbody>` +
+      t.filas.map(f => `<tr><th scope="row" class="detalle-et">${esc_(f.rotulo)}</th><td data-lado="a">${esc_(f.a)}</td><td data-lado="b">${esc_(f.b)}</td></tr>`).join('') +
+      `</tbody></table>` + (t.aviso ? `<p class="detalle-aviso">${esc_(t.aviso)}</p>` : '');
   }
   function situar(b) {
     const r = b.getBoundingClientRect(), vw = innerWidth, vh = innerHeight;

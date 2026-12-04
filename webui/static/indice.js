@@ -130,7 +130,7 @@
   function iniciar() {
     const r = raiz();
     if (!r) return;
-    new MutationObserver(repintado).observe(r, { childList: true, subtree: true });
+    new MutationObserver(() => { asegurarBotones(); repintado(); }).observe(r, { childList: true, subtree: true });
     let t = 0;
     addEventListener('resize', () => { clearTimeout(t); t = setTimeout(observar, 150); });
     repintado();

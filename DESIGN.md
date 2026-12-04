@@ -682,7 +682,8 @@ combates animan su altura al abrir y cerrar.
   con `--ease-out`, una sola vez; los refrescos de 2 s no la repiten. La primera aparición
   del bloque es un fundido de 180 ms (120 ms con menos movimiento) y no ocurre por teclado.
 - **Índice sticky** (F4, `indice.css`): al esconderse la cabecera el índice sube con ella
-  con `translate` en 280 ms y `--ease-out` (valor local, pendiente de pasar a token). El
+  con `translate` en `--dur-viaje` (300 ms) y `--ease-out`, igual que la cabecera, el aviso y el
+  índice de la Guía, para que suban juntos. El
   chip activo cambia color y fondo en `--dur-press` (160 ms, `--ease-out`). El desplazamiento
   del índice para mostrar el chip activo y de la página a la pelea (F5, Anterior/Siguiente)
   es `scroll-behavior: smooth` del navegador, solo con mouse; con teclado o menos movimiento
@@ -709,12 +710,11 @@ combates animan su altura al abrir y cerrar.
   movimiento quedan estáticos. Los vacíos y el error con "Reintentar" no se animan.
 - **Inicio reordenado** (F2, P09): la portada de la cartelera cargada va primero y su
   entrada sigue siendo una vez por visita, igual en B y en C; no se agrega ninguna
-  animación nueva. (P09, por confirmar)
+  animación nueva.
 - **Transición al cambiar de cartelera** (F10, P09): al cargar o soltar una cartelera el
   contenido viejo se funde y el nuevo entra subiendo 8 px (`MOV.desplaza`), en
   ≤ 240 ms en total (`--dur-entrada`, `--ease-out`); después corren las entradas de
-  "Cartelera nueva". El poll de 2 s y el refresco de EN VIVO no la disparan. (P09, por
-  confirmar)
+  "Cartelera nueva". El poll de 2 s y el refresco de EN VIVO no la disparan.
 
 - Con teclado (Enter, Espacio, Esc) nada se anima. Con "menos movimiento" se quitan
   desplazamientos, escalas y el latido de EN VIVO; quedan los fundidos y el destello.

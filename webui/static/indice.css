@@ -1,7 +1,7 @@
 /* indice.css — P04: índice sticky bajo la cabecera, chip activo y Anterior/Siguiente. */
 .pelea-indice{position:sticky;top:var(--alto-cab,84px);z-index:20;background:var(--bg);
   padding:8px 0 10px;margin-bottom:6px;scrollbar-width:none;
-  transition:translate .28s var(--ease-out)}
+  transition:translate var(--dur-viaje) var(--ease-out)}
 .pelea-indice::-webkit-scrollbar{display:none}
 /* La cabecera se esconde: el índice sube con ella, sin hueco (mismo recurso que la Guía). */
 .cab-oculta .pelea-indice{translate:0 calc(var(--alto-cab,84px) * -1)}

@@ -5,6 +5,7 @@
   --c-a:var(--esquina-roja);--c-b:var(--esquina-azul)}
 .cara-a-cara [data-lado="a"]{--c-lado:var(--c-a)}
 .cara-a-cara [data-lado="b"]{--c-lado:var(--c-b)}
+.cara-titulo{margin:0 0 8px;font:800 13px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--tenue)}
 .cara-nombres{display:flex;justify-content:space-between;gap:12px;margin-bottom:6px;
   font-family:var(--display);font-size:15px;line-height:1.15;letter-spacing:.02em;text-transform:uppercase}
 .cara-nombres b{min-width:0;overflow-wrap:anywhere;color:var(--c-lado)}
@@ -32,6 +33,8 @@
 /* Tarjeta del juez: casillas de acta. Filete de tinta impreso, relleno con la tinta; el menor va
    rayado en vez de más claro, así no depende del color. */
 [data-estilo="juez"] .cara-a-cara{border-top:1.5px solid var(--forma);--c-a:var(--forma);--c-b:var(--forma)}
+[data-estilo="juez"] .cara-titulo{font:700 11px/1 var(--maquina);letter-spacing:.14em;color:var(--forma);
+  padding-bottom:5px;border-bottom:1px solid var(--forma)}
 [data-estilo="juez"] .cara-nombres,[data-estilo="juez"] .cara-cifra{font-family:var(--maquina)}
 [data-estilo="juez"] .cara-nombres{font-size:13px;letter-spacing:0}
 [data-estilo="juez"] .cara-nombres b,[data-estilo="juez"] .cara-rotulo{color:var(--forma)}
