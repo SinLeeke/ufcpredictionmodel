@@ -2275,6 +2275,11 @@ pre#log:empty::before{content:"Acá aparece lo que va haciendo cada tarea, líne
   .reloj-caja{min-width:0;flex:0 1 auto}
   #reloj{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 }
+/* Con el reloj apretado solo queda su punto de estado (el texto sigue en el title):
+   un "a." cortado a medias se leía como un error. */
+@media (min-width:1361px) and (max-width:1520px){
+  #reloj{display:none}
+}
 /* Con EN VIVO o una repetición a la vista, el nombre ya no cabe junto a las 8
    pestañas: se oculta entero (sin resto de borde) en vez de aplastarse. */
 @media (min-width:1361px) and (max-width:1620px){
