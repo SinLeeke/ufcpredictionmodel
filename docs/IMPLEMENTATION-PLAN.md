@@ -30,7 +30,7 @@ Fecha: 2026-12-04 · Fuentes: `.orquestar/brief.md` (reparto del jefe), `docs/TR
 ## 2 Fases
 
 ### Ola 1 — Base y módulos independientes
-- [ ] **P01** — Arreglo de la cabecera
+- [x] **P01** — Arreglo de la cabecera
   - Features/pantallas: F11 · S1-S8 (cabecera común)
   - Archivos: `webui/static/style.css`
   - Cambio: en la cabecera (style.css 262-321) dar a `#titulo-cartelera` `min-width:0`, `flex:1 1 auto`,
@@ -41,7 +41,7 @@ Fecha: 2026-12-04 · Fuentes: `.orquestar/brief.md` (reparto del jefe), `docs/TR
     ancho de `#titulo-cartelera` > 120 px a 1440, `scrollWidth ≤ 390` y visibilidad de `#btn-soltar`,
     `#reloj-caja`, `#vivo-caja`)
   - Skills: impeccable · Turnos: 30
-- [ ] **P02** — Vivo compacto sin datos
+- [x] **P02** — Vivo compacto sin datos
   - Features/pantallas: F3 · S1
   - Archivos: `webui/static/vivo.js`, `webui/static/vivo.css`
   - Cambio: sin peleas con cuotas (vivo.js:368) no llamar a `graficoVacio()` (387-401): `#vivo` queda
@@ -51,7 +51,7 @@ Fecha: 2026-12-04 · Fuentes: `.orquestar/brief.md` (reparto del jefe), `docs/TR
   - VERIFICAR: `node --test tests/ui_vivo.test.cjs && NODE_PATH=$(npm root -g) node .orquestar/p02.js`
     (mide alto de `#vivo` ≤ 64 y que no hay `svg` vacío, B y C)
   - Skills: impeccable, animate · Turnos: 45
-- [ ] **P03** — Estados vacío/error en Rankings y Peleadores
+- [x] **P03** — Estados vacío/error en Rankings y Peleadores
   - Features/pantallas: F9 · S3, S4
   - Archivos: `webui/static/explorar.js`, `webui/static/explorar.css`
   - Cambio: helper puro `vacioExplorar(d)` antes de `async function cargarRankings(` (rango que ya
@@ -74,7 +74,7 @@ Fecha: 2026-12-04 · Fuentes: `.orquestar/brief.md` (reparto del jefe), `docs/TR
   - VERIFICAR: `node --check webui/static/indice.js && NODE_PATH=$(npm root -g) node .orquestar/p04.js`
     (baja la cartelera, lee `aria-current`, Tab+Enter en chip y en "Siguiente", `scrollWidth` a 1440/390)
   - Skills: animate, impeccable · Turnos: 60
-- [ ] **P05** — Detalle de la barra
+- [x] **P05** — Detalle de la barra
   - Features/pantallas: F6 · S2
   - Archivos: `webui/static/detalle.js`, `webui/static/detalle.css`
   - Cambio: helper puro `textoDetalle(p)` → líneas modelo solo (`p_modelo_a`), la casa
