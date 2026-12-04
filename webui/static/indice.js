@@ -50,7 +50,7 @@
     if (!n.offsetHeight) return;           // pestaña oculta: lo rehace el ResizeObserver
     const cab = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--alto-cab')) || 84;
     document.documentElement.style.setProperty('--alto-ind', n.offsetHeight + 'px');
-    const linea = Math.round(cab + n.offsetHeight + 16);
+    const linea = Math.round(cab + n.offsetHeight + 40);
     const abajo = Math.max(0, innerHeight - linea - 1);
     observador = new IntersectionObserver(es => {
       es.forEach(e => { if (e.isIntersecting) fijarActivo(e.target.id.replace(/^pelea-/, '')); });
