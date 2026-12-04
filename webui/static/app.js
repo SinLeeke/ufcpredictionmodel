@@ -1961,6 +1961,41 @@ const ranuraCuerpo = (p, titulo = false) => MERCADO.mostrar
   ? `<section class="consenso${titulo ? ' consenso-aside' : ''}" data-consenso-cuerpo="${esc(p.id)}" aria-label="Consenso del mercado">${
       titulo ? '<h3>Consenso del mercado</h3>' : ''}<div class="cons-contenido"></div></section>` : '';
 
+// La jerarquía de la fila plegada: quién gana, con cuánta probabilidad y, en
+// una línea chica, los factores (sello, valor, método). Es puro: no depende de
+// nada que se declare después (el método se resume aquí mismo).
+function veredictoFila(p) {
+  if (!Number.isFinite(p.p_a) || !Number.isFinite(p.p_b)) return null;
+  const lado = p.p_a >= p.p_b ? 'a' : 'b';
+  const nombre = String(lado === 'a' ? p.a : p.b);
+  // El nombre completo si es corto; si no, el apellido (la última palabra).
+  const x = nombre.length <= 12 ? nombre : (nombre.trim().split(/\s+/).pop() || nombre);
+  const conf = String(p.confianza || '').toLowerCase();
+  const texto = conf === 'moneda' ? `Parejo · ${x}`
+    : conf === 'no fiable' ? `Sin datos fiables · ${x}` : `Gana ${x}`;
+  const cifra = pct(Math.max(p.p_a, p.p_b), 0);
+  const factores = [{tipo:'sello', texto:String(p.confianza || '')}];
+  const m = p.mercado;
+  if (m && typeof m === 'object' && Number.isFinite(m.ev)) {
+    const ev = (m.ev > 0 ? '+' : '') + pct(m.ev, 1);
+    const valor = String(m.veredicto || '').toUpperCase() === 'VALOR' && m.ev > 0;
+    factores.push({tipo:'valor', texto:valor ? `Con valor ${ev}` : 'Sin valor',
+      title:`${m.veredicto || 'Sin veredicto'} (valor esperado ${ev})`});
+  } else {
+    factores.push({tipo:'valor', texto:'Sin cuotas', title:'Sin cuotas publicadas todavía'});
+  }
+  const mt = p.metodo;
+  if (mt && typeof mt === 'object') {
+    const ks = Object.keys(mt).filter(k => Number.isFinite(mt[k]));
+    const nom = {'KO/TKO':'KO/TKO', Submission:'sumisión', Decision:'decisión'};
+    if (ks.length) {
+      const k = ks.reduce((a, b) => mt[a] > mt[b] ? a : b);
+      if (nom[k]) factores.push({tipo:'metodo', texto:`Por ${nom[k]} ${fmt(mt[k] * 100, 0)}${NBSP_FINO}%`,
+        title:'Método de victoria más probable'});
+    }
+  }
+  return {lado, texto, cifra, factores};
+}
 // En la fila plegada, el reparto en chico: quién es favorito y por cuánto se
 // lee sin abrir cada pelea. Es el mismo dato y la misma barra de adentro; al
 // abrir el combate se apaga, porque la grande ya lo dice.
@@ -1969,7 +2004,7 @@ function repartoPlegado(p) {
   const favA = p.p_a >= p.p_b;
   // Las cifras redondeadas son solo para el ojo: un lector de pantalla ya oye
   // los dos nombres con su porcentaje en la descripción de la barra.
-  return `<span class="combate-reparto"><span data-lado="a" class="${favA ? '' : 'menos'}" aria-hidden="true">${pct(p.p_a, 0)}</span>${barraDuelo(p)}<span data-lado="b" class="${favA ? 'menos' : ''}" aria-hidden="true">${pct(p.p_b, 0)}</span></span>`;
+  return `<span class="combate-reparto"><span data-lado="a" data-num="${esc(p.id)}:fila:A" class="${favA ? '' : 'menos'}" aria-hidden="true">${pct(p.p_a, 0)}</span>${barraDuelo(p)}<span data-lado="b" data-num="${esc(p.id)}:fila:B" class="${favA ? 'menos' : ''}" aria-hidden="true">${pct(p.p_b, 0)}</span></span>`;
 }
 // La línea chica bajo los nombres: el segmento y, en una cartelera futura, el
 // consenso del mercado al lado, separado por un filete.
@@ -1982,10 +2017,16 @@ function etiquetasCab(p, etiqueta) {
 function combatePlegable(p, contenido, tipo = '', abierto = false) {
   const titulo = p.es_titulo === true;
   const etiqueta = tipo === 'estelar' ? 'Pelea estelar' : tipo === 'coestelar' ? 'Co-estelar' : p.segmento;
+  const v = veredictoFila(p);
+  const sello = `<span class="pill ${claseConf(p.confianza)}">${esc(p.confianza)}</span>`;
+  const lineaVeredicto = v ? `<span class="fila-veredicto"><span class="fila-gana">${esc(v.texto)}</span><span class="fila-cifra">${v.cifra}</span></span>
+      <span class="fila-factores">${v.factores.map(f => f.tipo === 'sello' ? sello
+        : `<span class="fila-factor fila-${f.tipo}"${f.title ? ` title="${esc(f.title)}"` : ''}>${esc(f.texto)}</span>`).join('')}</span>` : sello;
   return `<details class="combate-desplegable ${titulo ? 'combate-titulo' : ''}" data-combate="${esc(p.id)}"${abierto ? ' open' : ''}>
-    <summary class="combate-cab"><span class="combate-rotulo"><span class="combate-nombres"><b data-lado="a">${esc(p.a)}${insigniasIdentidad(p.identidad_a)}</b><small>vs</small><b data-lado="b">${esc(p.b)}${insigniasIdentidad(p.identidad_b)}</b></span>
+    <summary class="combate-cab"><span class="combate-rotulo"><span class="combate-nombres"${v ? ` data-fav="${v.lado}"` : ''}><b data-lado="a">${esc(p.a)}${insigniasIdentidad(p.identidad_a)}</b><small>vs</small><b data-lado="b">${esc(p.b)}${insigniasIdentidad(p.identidad_b)}</b></span>
+      ${lineaVeredicto}
       ${etiquetasCab(p, etiqueta)}</span>
-      ${repartoPlegado(p)}<span class="pill ${claseConf(p.confianza)}">${esc(p.confianza)}</span>${pillResultado(p)}<svg class="combate-flecha" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg>
+      ${repartoPlegado(p)}${pillResultado(p)}<svg class="combate-flecha" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg>
     </summary><div class="combate-contenido">${contenido}</div></details>`;
 }
 

@@ -1,1 +1,8 @@
-/* entrada.css — ver docs/IMPLEMENTATION-PLAN.md */
+/* entrada.css — estado inicial de las barras de la fila plegada (P08). La clase la pone entrada.js
+   solo a filas que aún no se vieron y están fuera de pantalla; sin JS, nada queda oculto. */
+.combate-reparto .duelo-barra i:first-child { transform-origin: left; }
+.combate-reparto .duelo-barra i:last-child { transform-origin: right; }
+.entrada-pendiente .combate-reparto .duelo-barra i { transform: scaleX(0); }
+@media (prefers-reduced-motion: reduce) {
+  .entrada-pendiente .combate-reparto .duelo-barra i { transform: none; opacity: 0; }
+}

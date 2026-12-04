@@ -8,6 +8,8 @@
     if (i < 0) return { anterior: null, siguiente: null };
     return { anterior: i > 0 ? ids[i - 1] : null, siguiente: i < ids.length - 1 ? ids[i + 1] : null };
   };
+  if (typeof module !== 'undefined' && module.exports) module.exports = { vecinas };
+  if (typeof document === 'undefined') return;
   window.indiceVecinas = vecinas;
 
   const raiz = () => document.getElementById('peleas');

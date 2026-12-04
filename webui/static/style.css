@@ -532,6 +532,19 @@ main{padding:30px 28px 70px;max-width:1300px;margin:0 auto;width:100%;flex:1 0 a
 .combate-desplegable:not(.combate-titulo) .ac-prob .ac-v[data-lado],
 .combate-desplegable:not(.combate-titulo) .estelar-datos-nombres [data-lado]{color:var(--color-esquina)}
 .combate-desplegable:not(.combate-titulo) .duelo-barra i[data-lado]{background:var(--color-esquina)}
+/* Jerarquía de la fila plegada: quién gana → cuánto → factores. El favorito
+   lleva la tinta plena; el otro baja a --txt2 (AA sobre la superficie). */
+.combate-rotulo{min-width:0;display:flex;flex-direction:column;gap:3px}
+.combate-nombres[data-fav="a"] b[data-lado="b"],.combate-nombres[data-fav="b"] b[data-lado="a"]{color:var(--txt2);font-weight:600}
+.combate-titulo .combate-nombres[data-fav="a"] b[data-lado="b"],.combate-titulo .combate-nombres[data-fav="b"] b[data-lado="a"]{color:var(--txt2)}
+.fila-veredicto{display:flex;align-items:baseline;gap:8px;min-width:0;font:700 16px/1.2 var(--display);color:var(--txt)}
+.fila-gana{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fila-cifra{flex:none;font-weight:800;font-variant-numeric:tabular-nums}
+.fila-factores{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;font:600 13px/1.2 var(--display);color:var(--txt2)}
+.fila-factores .pill{font-size:11px;padding:3px 7px}
+.fila-factor+.fila-factor::before{content:"·";margin-right:10px;color:var(--tenue)}
+.fila-valor{color:var(--txt)}
+.combate-cab .pill.res{margin-left:0}
 /* El reparto en chico de la fila plegada (repartoPlegado). Al abrir se funde:
    la barra grande de adentro ya lo dice. */
 .combate-reparto{display:grid;grid-template-columns:auto 112px auto;align-items:center;gap:8px;margin-left:auto;flex:none;
@@ -544,7 +557,6 @@ main{padding:30px 28px 70px;max-width:1300px;margin:0 auto;width:100%;flex:1 0 a
    quedan en la misma columna aunque una diga JUSTA y otra NO FIABLE. */
 .combate-reparto>span{min-width:2.6em}
 .combate-reparto>span[data-lado="a"]{text-align:right}
-.combate-reparto+.pill{min-width:76px;text-align:center}
 /* En una repetición la fila suma los sellos del resultado: "FALLÓ" es más angosto
    que "ACERTÓ" o "MÉTODO" y corría las barras 9 px. También van a ancho fijo. */
 .combate-cab .pill.res{min-width:77px;text-align:center}
@@ -555,6 +567,7 @@ main{padding:30px 28px 70px;max-width:1300px;margin:0 auto;width:100%;flex:1 0 a
      sellos, la barra y la flecha, y los nombres quedaban de a una letra por
      línea. Si no cabe todo, la barra y los sellos pasan a una segunda línea. */
   .combate-rotulo{flex:1 1 180px}
+  .fila-factores{font-size:12px}
   .combate-flecha{margin-left:auto}    /* a la derecha también cuando pasa a la segunda línea */
   /* En el celular no caben las cifras: queda la barra, cuyo color dice la esquina. */
   .combate-reparto{grid-template-columns:56px;gap:0}
