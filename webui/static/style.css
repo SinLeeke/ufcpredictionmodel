@@ -540,9 +540,8 @@ main{padding:30px 28px 70px;max-width:1300px;margin:0 auto;width:100%;flex:1 0 a
 .fila-veredicto{display:flex;align-items:baseline;gap:8px;min-width:0;font:700 16px/1.2 var(--display);color:var(--txt)}
 .fila-gana{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .fila-cifra{flex:none;font-weight:800;font-variant-numeric:tabular-nums}
-.fila-factores{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;font:600 13px/1.2 var(--display);color:var(--txt2)}
+.fila-factores{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;font:600 13px/1.2 var(--display);color:var(--txt2)}
 .fila-factores .pill{font-size:11px;padding:3px 7px}
-.fila-factor+.fila-factor::before{content:"·";margin-right:10px;color:var(--tenue)}
 .fila-valor{color:var(--txt)}
 .combate-cab .pill.res{margin-left:0}
 /* El reparto en chico de la fila plegada (repartoPlegado). Al abrir se funde:

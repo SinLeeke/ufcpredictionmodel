@@ -46,3 +46,5 @@
   .cara-fila{grid-template-columns:3.9rem minmax(0,1fr) minmax(0,1fr) 3.9rem;column-gap:5px}
   .cara-cifra{font-size:14px}
 }
+/* Sin dato (o fila sin barra, como el récord): ni barra ni pista, para que no parezca un 0. */
+.cara-pista:empty,[data-estilo="juez"] .cara-pista:empty{background:none;border-color:transparent}
