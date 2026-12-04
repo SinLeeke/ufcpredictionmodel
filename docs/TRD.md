@@ -102,7 +102,7 @@ funciona (entrar a la jaula, conteos, despliegue de combates, pestañas, repetic
 ### F12 DESIGN.md (P11, P13)
 - "### Movimiento" cubre F3-F10 y R1-R5, R8 más "Lo que no se anima"; F2 y F10 confirmadas.
 
-### F13 Docs de portafolio (P12, en curso)
+### F13 Docs de portafolio (P12)
 - `docs/portfolio.md` (≤ ~200 líneas) con capturas a 1440 y 390 px en B y C y GIFs; README lo enlaza.
 
 ## 4 Requerimientos no funcionales
