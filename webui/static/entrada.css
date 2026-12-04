@@ -6,3 +6,7 @@
 @media (prefers-reduced-motion: reduce) {
   .entrada-pendiente .combate-reparto .duelo-barra i { transform: none; opacity: 0; }
 }
+/* Al imprimir no hay scroll que dispare la entrada: las barras van completas. */
+@media print {
+  .entrada-pendiente .combate-reparto .duelo-barra i { transform: none; opacity: 1; }
+}
