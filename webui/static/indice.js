@@ -42,6 +42,17 @@
     activo = id; pintarActivo(); chipALaVista();
   }
 
+  // La actual es la última sección cuyo borde superior ya pasó la línea (en dos
+  // columnas, a igual altura, la primera del DOM).
+  function elegir(linea) {
+    let mejor = null, top = -Infinity;
+    lista().forEach(id => {
+      const t = seccion(id)?.getBoundingClientRect().top;
+      if (t != null && t <= linea && t > top) { mejor = id; top = t; }
+    });
+    fijarActivo(mejor);
+  }
+
   // Una banda de 1 px justo bajo cabecera + índice: la sección que la cruza es la actual.
   function observar() {
     observador?.disconnect(); observador = null;
@@ -52,9 +63,7 @@
     document.documentElement.style.setProperty('--alto-ind', n.offsetHeight + 'px');
     const linea = Math.round(cab + n.offsetHeight + 40);
     const abajo = Math.max(0, innerHeight - linea - 1);
-    observador = new IntersectionObserver(es => {
-      es.forEach(e => { if (e.isIntersecting) fijarActivo(e.target.id.replace(/^pelea-/, '')); });
-    }, { rootMargin: `-${linea}px 0px -${abajo}px 0px` });
+    observador = new IntersectionObserver(() => elegir(linea), { rootMargin: `-${linea}px 0px -${abajo}px 0px` });
     lista().forEach(id => { const s = seccion(id); if (s) observador.observe(s); });
   }
 
