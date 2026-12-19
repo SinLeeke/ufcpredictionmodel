@@ -1,0 +1,221 @@
+/* Accesibilidad y tema claro (W23). Se carga al final: solo pisa tokens y agrega el panel.
+   Los atributos de <html> los pone el script de index.html antes del primer pintado. */
+
+/* ---------- Tema claro: el programa de mano impreso. Papel hueso y tinta carbón; la hoja destacada
+   se invierte (tinta negra con letra hueso) para seguir mandando en cada lista. ---------- */
+html[data-tema='claro'] {
+  --fondo: #efe8dc;
+  --fondo-elevado: #f5f0e7;
+  --superficie: #e8e0d2;
+  --superficie-2: #dfd6c6;
+  --superficie-3: #d4c9b6;
+  --panel: rgb(232 224 210 / 0.97);
+  --panel-2: rgb(223 214 198 / 0.98);
+  --panel-oscuro: rgb(239 232 220 / 0.97);
+  --regla: #cfc4b1;
+  --regla-fuerte: #857a69; /* 3,4:1 sobre el papel: borde de control */
+  --hueso: #16130f; /* el token de texto pasa a tinta carbón */
+  --texto-2: #3d362e;
+  --apagado: #5c5347; /* 5,2:1 sobre --superficie-2 */
+  --acento: #c40910; /* 5,1:1 sobre papel; letra blanca encima 6,2:1 */
+  --acento-vivo: #a8070d;
+  --acento-tinta: #fffaf6;
+  --roja-texto: #b0170b;
+  --roja-tinte: rgb(224 49 36 / 0.12);
+  --azul-texto: #1c4fc4;
+  --azul-tinte: rgb(37 104 239 / 0.12);
+  --oro: #7a5608; /* dorado de tinta: 5,4:1 como texto sobre papel */
+  --oro-interino: #94700f;
+  --oro-tinta: #fff8e8;
+  --oro-tinte: rgb(122 86 8 / 0.12);
+  --ok-texto: #17713f;
+  --fallo-texto: #a8200f;
+  --aviso: #8a5a00;
+  --papel: #1a1714;
+  --papel-2: #2a2520;
+  --papel-luz: #2e2924;
+  --tinta: #f2ece1;
+  --tinta-2: #cfc6b7;
+  --roja-noche: #f1d6cf;
+  --azul-noche: #d5def3;
+  --velo: 239 232 220;
+  --luz: 22 19 15;
+}
+
+/* La jaula 3D queda detrás de un velo de papel en todas las vistas; el video del héroe, aclarado. */
+html[data-tema='claro'] .velo,
+html[data-tema='claro'] .velo[data-on='false'] { opacity: 0.94; animation: none; }
+html[data-tema='claro'] .heroe-fondo video,
+html[data-tema='claro'] .heroe-fondo img { filter: grayscale(0.35) contrast(0.8) brightness(1.25); }
+html[data-tema='claro'] .heroe-fondo::after {
+  background:
+    linear-gradient(180deg, rgb(var(--velo) / 0.62) 0%, rgb(var(--velo) / 0.5) 30%, rgb(var(--velo) / 0.86) 62%, rgb(var(--velo) / 0.97) 100%),
+    linear-gradient(90deg, rgb(var(--velo) / 0.6) 0%, rgb(var(--velo) / 0) 70%);
+}
+html[data-tema='claro'] .bandera { box-shadow: 0 0 0 1px var(--regla); } /* banderas blancas (Japón) sobre papel */
+
+/* ---------- Alto contraste: texto secundario y reglas casi al nivel del texto principal ---------- */
+html[data-contraste='alto'] {
+  --texto-2: #ece5d9;
+  --apagado: #d9d0c2;
+  --regla: #6b6259;
+  --regla-fuerte: #b3a998;
+  --roja-texto: #ff9a8f;
+  --azul-texto: #9cc2ff;
+}
+html[data-tema='claro'][data-contraste='alto'] {
+  --texto-2: #1f1b16;
+  --apagado: #2e2822;
+  --regla: #857a69;
+  --regla-fuerte: #2e2822;
+  --roja-texto: #8f1208;
+  --azul-texto: #153d9a;
+}
+
+/* ---------- Subrayar enlaces ---------- */
+html[data-subrayar='si'] a {
+  text-decoration: underline !important;
+  text-decoration-thickness: 2px !important;
+  text-underline-offset: 0.2em;
+}
+
+/* ---------- Movimiento reducido por elección del usuario (lo del sistema ya lo cubre cada regla) ---------- */
+html[data-movimiento='reducido'] *,
+html[data-movimiento='reducido'] *::before,
+html[data-movimiento='reducido'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* ---------- Foco: siempre visible, con halo del fondo para que se lea sobre hojas y banderas ---------- */
+:focus-visible {
+  outline: 3px solid var(--hueso);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px var(--fondo);
+}
+
+/* ---------- Botón y panel ---------- */
+.boton-a11y .icono { width: 18px; height: 18px; fill: currentColor; }
+.lat-a11y .icono { width: 18px; height: 18px; fill: currentColor; }
+
+.a11y {
+  width: min(520px, calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  background: var(--superficie);
+  color: var(--hueso);
+  border: 2px solid var(--regla-fuerte);
+  border-top: 6px solid var(--acento);
+  overscroll-behavior: contain;
+}
+.a11y[open] { animation: a11y-entra 160ms var(--salida) both; }
+@keyframes a11y-entra { from { opacity: 0; transform: translateY(8px); } }
+.a11y::backdrop { background: rgb(var(--velo) / 0.8); }
+
+.a11y-cabeza {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 20px 14px;
+  border-bottom: 2px solid var(--regla);
+}
+.a11y-cabeza h2 {
+  margin: 0;
+  font-size: clamp(1.75rem, 6vw, 2.25rem);
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+.a11y-desc {
+  margin: 0;
+  padding: 12px 20px 0;
+  color: var(--texto-2);
+  font-size: var(--t-s);
+  line-height: 1.5;
+}
+.a11y-grupo {
+  margin: 0;
+  padding: 16px 20px;
+  border: 0;
+  border-bottom: 1px solid var(--regla);
+  min-width: 0;
+}
+.a11y-grupo legend { padding: 0; margin-bottom: 10px; color: var(--texto-2); }
+fieldset.a11y-grupo legend { float: left; width: 100%; }
+.a11y-opciones { clear: both; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.a11y-opcion { position: relative; display: grid; }
+.a11y-opcion input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.a11y-opcion span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 6px 8px;
+  border: 2px solid var(--regla-fuerte);
+  margin-left: -2px;
+  text-align: center;
+  font-stretch: var(--ancho-rotulo);
+  font-size: var(--t-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.15;
+  transition: background-color var(--dur-rapida) var(--salida), color var(--dur-rapida) var(--salida);
+}
+.a11y-opcion:first-child span { margin-left: 0; }
+/* elegida: hoja invertida y una marca de texto, no solo color */
+.a11y-opcion input:checked + span { background: var(--hueso); color: var(--fondo); border-color: var(--hueso); }
+.a11y-opcion input:checked + span::before { content: '●'; margin-right: 0.45em; font-size: 0.8em; }
+.a11y-opcion input:focus-visible + span { outline: 3px solid var(--acento); outline-offset: 2px; position: relative; z-index: 1; }
+
+.a11y-interruptor {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  min-height: 56px;
+  padding: 8px 0;
+  cursor: pointer;
+}
+.a11y-interruptor + .a11y-interruptor { border-top: 1px solid var(--regla); }
+.a11y-interruptor input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.a11y-int-texto { display: grid; gap: 2px; }
+.a11y-int-texto b { font-size: var(--t-base); font-weight: 700; }
+.a11y-int-texto small { color: var(--texto-2); font-size: var(--t-s); line-height: 1.4; }
+.a11y-int-estado {
+  min-width: 56px;
+  padding: 8px 10px;
+  border: 2px solid var(--regla-fuerte);
+  text-align: center;
+  font-stretch: var(--ancho-rotulo);
+  font-size: var(--t-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.a11y-interruptor input:checked ~ .a11y-int-estado { background: var(--hueso); color: var(--fondo); border-color: var(--hueso); }
+.a11y-interruptor input:focus-visible ~ .a11y-int-estado { outline: 3px solid var(--acento); outline-offset: 2px; }
+.a11y-reset { margin: 16px 20px 20px; }
+
+/* En móvil la cabecera deja el ícono y una palabra corta para que entren marca, Accesibilidad y Buscar. */
+@media (max-width: 760px) {
+  .boton-a11y { padding: 0 12px; gap: 6px; }
+  .barra nav .boton { padding: 0 12px; }
+  .lat-a11y { gap: 6px; }
+}
+/* A 375 px entran marca, Accesibilidad y Buscar con texto visible: menos aire y tracking en la cabecera. */
+@media (max-width: 420px) {
+  .barra { gap: 8px; }
+  .barra nav { gap: 6px; }
+  .barra nav .boton { padding: 0 9px; letter-spacing: 0.03em; }
+  .boton-a11y .icono { width: 16px; height: 16px; }
+  /* la cabecera no crece con el tamaño de texto propio (el zoom del navegador sí la agranda): si creciera, Buscar se sale */
+  .barra nav .boton { font-size: 12px; }
+  .marca { font-size: 22px; }
+}

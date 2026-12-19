@@ -59,7 +59,7 @@ Total: **~6 $/mes** (0 $ + dominio con Oracle). Caddy y Cloudflare cachean segú
 
 ## Preguntas abiertas
 1. ¿Cara a cara de **cualquier** par? Se precalculan los pares de activos de la misma división (~25.000). Para los demás, la API devuelve `prediccion: null` con un motivo, sin calcular en vivo. ¿Sirve así?
-2. Wikipedia (reemplazos de corto aviso) es CC BY-SA y exige atribución. ¿Entra en la web pública?
+2. ~~Wikipedia (reemplazos de corto aviso) es CC BY-SA y exige atribución. ¿Entra en la web pública?~~ Sí (usuario, 2026-12-18), con atribución visible junto al bloque de reemplazos.
 3. BFO no da licencia expresa (`docs/fuentes-y-uso.md`). ¿Se publica igual o solo The Odds API?
 4. ¿Hetzner (~4,5 €) u Oracle gratis?
 

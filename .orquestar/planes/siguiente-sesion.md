@@ -30,15 +30,15 @@ Leer antes: `.orquestar/cerebro.md` (decisiones y cuidado) y este archivo.
 - **De A se queda:** las luces interactivas que siguen al cursor. En peleas por **campeonato las luces son doradas**; en las demás, las normales (rojo y azul por esquina).
 - **De B se queda:** las letras que reaccionan al pasar el cursor por encima.
 - **De C:** casi nada ("no mucho"). No tomar sus ideas salvo que el usuario lo pida.
-- Sigue pendiente: qué hacer con la jaula (J1–J3) y qué entra en la barra lateral.
+- **Jaula: J1, octágono de datos.** Barra lateral: **todos** los bloques de la tabla de abajo (elegido el 2026-11-29). Paso 1 hecho.
 
 ## Ideas que se rescatan de B y C
 - De B (Póster cinético): titulares gigantes que entran por letras; la cartelera se compone con el scroll como en una imprenta; el semitono WebGL donde el cursor corre la tinta, como textura de fondo y de los retratos; los números protagonistas que cuentan hasta su valor; y los retratos que se descuadran según cuánto discrepan el modelo y el mercado.
 - De C (Telemetría): partículas que se ordenan hasta formar la barra de probabilidad; un fondo que se tiñe hacia el lado favorito; el ELO en el tiempo como una línea que se traza; y números tabulares de transmisión deportiva.
 - De A (base): la cámara que baja con el scroll, las luces roja y azul que siguen al cursor y se encienden según la pelea en pantalla, y el medidor central con barras enfrentadas.
 
-## Barra lateral (regla del usuario: NADA de datos locales; todo sale de la base)
-Sin localStorage ni cookies: nada de "seguidos" ni "búsquedas recientes" guardados en el navegador. Las preferencias de vista viajan en la URL (`?prob=mezcla&division=ligero`), no se guardan. Cada bloque sale de una tabla de `db/migraciones/0001_inicial.sql`; el usuario quiere **muchas funciones ligadas al propósito** (predecir peleas con honestidad). Candidatas:
+## Barra lateral (regla del usuario, aclarada el 2026-11-29)
+"Nada de datos locales" se refería a no sacar el contenido de Excel/CSV sueltos: **todo dato de peleas, cuotas y predicciones sale de la base**. localStorage y cookies **sí** se permiten para funcionalidad (seguidos, búsquedas recientes, preferencias de vista); las preferencias también pueden ir en la URL para compartir. El usuario quiere **muchas funciones ligadas al propósito** (predecir peleas con honestidad). Candidatas:
 
 | Bloque | Qué muestra | Tablas |
 |---|---|---|
@@ -54,6 +54,8 @@ Sin localStorage ni cookies: nada de "seguidos" ni "búsquedas recientes" guarda
 | Resultados recientes | Último evento: qué acertó y qué falló | peleas, predicciones |
 | En racha | Peleadores con más victorias seguidas y mayor subida de ELO | calificaciones, peleas |
 | Reemplazos de corto aviso | Peleas del próximo evento con reemplazo | peleas |
+| Seguidos | Peleadores que el usuario sigue y sus próximas peleas (lista en localStorage; datos desde la base) | peleadores, peleas |
+| Búsquedas recientes | Últimos peleadores y peleas abiertos (localStorage) | — |
 | Comparador rápido | Elegir dos peleadores (desde el buscador) y abrir el cara a cara | peleadores |
 | Filtro por división | Se aplica a carteleras, peleadores y rankings (en la URL) | divisiones |
 | Estado de los datos | Última actualización por fuente y aviso si alguna falló | actualizaciones, fuentes |

@@ -1,0 +1,1396 @@
+{
+  "corte": "2026-03-28",
+  "rendimiento": {
+    "ultimo_evento": {
+      "nombre": "UFC Fight Night: Adesanya vs. Pyfer",
+      "fecha": "2026-03-28",
+      "n": 12,
+      "acierto_modelo": 0.5833,
+      "acierto_mercado": 0.5
+    },
+    "acumulado": {
+      "desde": "2016-01-02",
+      "hasta": "2026-03-28",
+      "n": 4744,
+      "acierto_modelo": 0.6071,
+      "acierto_mercado": 0.6615
+    }
+  },
+  "campeones": [
+    {
+      "division": "Peso mosca",
+      "nombre": "Joshua Van",
+      "interino": false
+    },
+    {
+      "division": "Peso gallo",
+      "nombre": "Petr Yan",
+      "interino": false
+    },
+    {
+      "division": "Peso pluma",
+      "nombre": "Alexander Volkanovski",
+      "interino": false
+    },
+    {
+      "division": "Ligero",
+      "nombre": "Justin Gaethje",
+      "interino": false
+    },
+    {
+      "division": "Peso welter",
+      "nombre": "Islam Makhachev",
+      "interino": false
+    },
+    {
+      "division": "Peso medio",
+      "nombre": "Sean Strickland",
+      "interino": false
+    },
+    {
+      "division": "Peso semipesado",
+      "nombre": "Carlos Ulberg",
+      "interino": false
+    },
+    {
+      "division": "De peso pesado",
+      "nombre": "Ciryl Gane",
+      "interino": false
+    },
+    {
+      "division": "Peso de la mujer",
+      "nombre": "Mackenzie Dern",
+      "interino": false
+    },
+    {
+      "division": "Women's Flyweight",
+      "nombre": "Valentina Shevchenko",
+      "interino": false
+    },
+    {
+      "division": "Gallo de las mujeres",
+      "nombre": "Kayla Harrison",
+      "interino": false
+    }
+  ],
+  "rankings_fecha": "2026-10-03",
+  "rankings": [
+    {
+      "division": "Men's Pound-for-Pound",
+      "peleadores": [
+        {
+          "puesto": 1,
+          "nombre": "Islam Makhachev",
+          "interino": false
+        },
+        {
+          "puesto": 2,
+          "nombre": "Alexander Volkanovski",
+          "interino": false
+        },
+        {
+          "puesto": 3,
+          "nombre": "Justin Gaethje",
+          "interino": false
+        },
+        {
+          "puesto": 4,
+          "nombre": "Petr Yan",
+          "interino": false
+        },
+        {
+          "puesto": 5,
+          "nombre": "Ilia Topuria",
+          "interino": false
+        },
+        {
+          "puesto": 6,
+          "nombre": "Joshua Van",
+          "interino": false
+        },
+        {
+          "puesto": 7,
+          "nombre": "Sean Strickland",
+          "interino": false
+        },
+        {
+          "puesto": 8,
+          "nombre": "Tom Aspinall",
+          "interino": false
+        },
+        {
+          "puesto": 9,
+          "nombre": "Merab Dvalishvili",
+          "interino": false
+        },
+        {
+          "puesto": 10,
+          "nombre": "Alex Pereira",
+          "interino": false
+        },
+        {
+          "puesto": 11,
+          "nombre": "Ciryl Gane",
+          "interino": false
+        },
+        {
+          "puesto": 12,
+          "nombre": "Khamzat Chimaev",
+          "interino": false
+        },
+        {
+          "puesto": 13,
+          "nombre": "Arman Tsarukyan",
+          "interino": false
+        },
+        {
+          "puesto": 14,
+          "nombre": "Alexandre Pantoja",
+          "interino": false
+        },
+        {
+          "puesto": 15,
+          "nombre": "Carlos Ulberg",
+          "interino": false
+        }
+      ]
+    },
+    {
+      "division": "Peso mosca",
+      "peleadores": [
+        {
+          "puesto": 0,
+          "nombre": "Joshua Van",
+          "interino": false
+        },
+        {
+          "puesto": 1,
+          "nombre": "Alexandre Pantoja",
+          "interino": false
+        },
+        {
+          "puesto": 2,
+          "nombre": "Manel Kape",
+          "interino": false
+        },
+        {
+          "puesto": 3,
+          "nombre": "Brandon Royval",
+          "interino": false
+        },
+        {
+          "puesto": 4,
+          "nombre": "Tatsuro Taira",
+          "interino": false
+        },
+        {
+          "puesto": 5,
+          "nombre": "Kyoji Horiguchi",
+          "interino": false
+        },
+        {
+          "puesto": 6,
+          "nombre": "Lone’er Kavanagh",
+          "interino": false
+        },
+        {
+          "puesto": 7,
+          "nombre": "Asu Almabayev",
+          "interino": false
+        },
+        {
+          "puesto": 8,
+          "nombre": "Brandon Moreno",
+          "interino": false
+        },
+        {
+          "puesto": 9,
+          "nombre": "Amir Albazi",
+          "interino": false
+        },
+        {
+          "puesto": 10,
+          "nombre": "Ramazan Temirov",
+          "interino": false
+        },
+        {
+          "puesto": 11,
+          "nombre": "Tim Elliott",
+          "interino": false
+        },
+        {
+          "puesto": 12,
+          "nombre": "Steve Erceg",
+          "interino": false
+        },
+        {
+          "puesto": 13,
+          "nombre": "Sumudaerji",
+          "interino": false
+        },
+        {
+          "puesto": 14,
+          "nombre": "Tagir Ulanbekov",
+          "interino": false
+        },
+        {
+          "puesto": 15,
+          "nombre": "Alex Perez",
+          "interino": false
+        }
+      ]
+    },
+    {
+      "division": "Peso gallo",
+      "peleadores": [
+        {
+          "puesto": 0,
+          "nombre": "Petr Yan",
+          "interino": false
+        },
+        {
+          "puesto": 1,
+          "nombre": "Merab Dvalishvili",
+          "interino": false
+        },
+        {
+          "puesto": 2,
+          "nombre": "Sean O'Malley",
+          "interino": false
+        },
+        {
+          "puesto": 3,
+          "nombre": "Song Yadong",
+          "interino": false
+        },
+        {
+          "puesto": 4,
+          "nombre": "Umar Nurmagomedov",
+          "interino": false
+        },
+        {
+          "puesto": 5,
+          "nombre": "Mario Bautista",
+          "interino": false
+        },
+        {
+          "puesto": 6,
+          "nombre": "Cory Sandhagen",
+          "interino": false
+        },
+        {
+          "puesto": 7,
+          "nombre": "Aiemann Zahabi",
+          "interino": false
+        },
+        {
+          "puesto": 8,
+          "nombre": "David Martinez",
+          "interino": false
+        },
+        {
+          "puesto": 9,
+          "nombre": "Deiveson Figueiredo",
+          "interino": false
+        },
+        {
+          "puesto": 10,
+          "nombre": "Marlon Vera",
+          "interino": false
+        },
+        {
+          "puesto": 11,
+          "nombre": "Raul Rosas Jr.",
+          "interino": false
+        },
+        {
+          "puesto": 12,
+          "nombre": "Payton Talbott",
+          "interino": false
+        },
+        {
+          "puesto": 13,
+          "nombre": "Farid Basharat",
+          "interino": false
+        },
+        {
+          "puesto": 14,
+          "nombre": "Raoni Barcelos",
+          "interino": false
+        },
+        {
+          "puesto": 15,
+          "nombre": "Marcus McGhee",
+          "interino": false
+        }
+      ]
+    },
+    {
+      "division": "Peso pluma",
+      "peleadores": [
+        {
+          "puesto": 0,
+          "nombre": "Alexander Volkanovski",
+          "interino": false
+        },
+        {
+          "puesto": 1,
+          "nombre": "Movsar Evloev",
+          "interino": false
+        },
+        {
+          "puesto": 2,
+          "nombre": "Diego Lopes",
+          "interino": false
+        },
+        {
+          "puesto": 3,
+          "nombre": "Lerone Murphy",
+          "interino": false
+        },
+        {
+          "puesto": 4,
+          "nombre": "Aljamain Sterling",
+          "interino": false
+        },
+        {
+          "puesto": 5,
+          "nombre": "Jean Silva",
+          "interino": false
+        },
+        {
+          "puesto": 6,
+          "nombre": "Yair Rodriguez",
+          "interino": false
+        },
+        {
+          "puesto": 7,
+          "nombre": "Arnold Allen",
+          "interino": false
+        },
+        {
+          "puesto": 8,
+          "nombre": "Youssef Zalal",
+          "interino": false
+        },
+        {
+          "puesto": 9,
+          "nombre": "Kevin Vallejos",
+          "interino": false
+        },
+        {
+          "puesto": 10,
+          "nombre": "Steve Garcia",
+          "interino": false
+        },
+        {
+          "puesto": 11,
+          "nombre": "Aaron Pico",
+          "interino": false
+        },
+        {
+          "puesto": 12,
+          "nombre": "Melquizael Costa",
+          "interino": false
+        },
+        {
+          "puesto": 13,
+          "nombre": "Brian Ortega",
+          "interino": false
+        },
+        {
+          "puesto": 14,
+          "nombre": "Patricio Pitbull",
+          "interino": false
+        },
+        {
+          "puesto": 15,
+          "nombre": "David Onama",
+          "interino": false
+        }
+      ]
+    },
+    {
+      "division": "Ligero",
+      "peleadores": [
+        {
+          "puesto": 0,
+          "nombre": "Justin Gaethje",
+          "interino": false
+        },
+        {
+          "puesto": 1,
+          "nombre": "Ilia Topuria",
+          "interino": false
+        },
+        {
+          "puesto": 2,
+          "nombre": "Arman Tsarukyan",
+          "interino": false
+        },
+        {
+          "puesto": 3,
+          "nombre": "Charles Oliveira",
+          "interino": false
+        },
+        {
+          "puesto": 4,
+          "nombre": "Max Holloway",
+          "interino": false
+        },
+        {
+          "puesto": 5,
+          "nombre": "Paddy Pimblett",
+          "interino": false
+        },
+        {
+          "puesto": 6,
+          "nombre": "Benoît Saint Denis",
+          "interino": false
+        },
+        {
+          "puesto": 7,
+          "nombre": "Quillan Salkilld",
+          "interino": false
+        },
+        {
+          "puesto": 8,
+          "nombre": "Mauricio Ruffy",
+          "interino": false
+        },
+        {
+          "puesto": 9,
+          "nombre": "Salahdine Parnasse",
+          "interino": false
+        },
+        {
+          "puesto": 10,
+          "nombre": "Mateusz Gamrot",
+          "interino": false
+        },
+        {
+          "puesto": 11,
+          "nombre": "Rafael Fiziev",
+          "interino": false
+        },
+        {
+          "puesto": 12,
+          "nombre": "Renato Moicano",
+          "interino": false
+        },
+        {
+          "puesto": 13,
+          "nombre": "Dan Hooker",
+          "interino": false
+        },
+        {
+          "puesto": 14,
+          "nombre": "Tom Nolan",
+          "interino": false
+        },
+        {
+          "puesto": 15,
+          "nombre": "Beneil Dariush",
+          "interino": false
+        }
+      ]
+    },
+    {
+      "division": "Peso welter",
+      "peleadores": [
+        {
+          "puesto": 0,
+          "nombre": "Islam Makhachev",
+          "interino": false
+        },
+        {
+          "puesto": 1,
+          "nombre": "Ian Machado Garry",
+          "interino": false
+        },
+        {
+          "puesto": 2,
+          "nombre": "Carlos Prates",
+          "interino": false
+        },
+        {
+          "puesto": 3,
+          "nombre": "Michael Morales",
+          "interino": false
+        },
+        {
+          "puesto": 4,
+          "nombre": "Jack Della Maddalena",
+          "interino": false
+        },
+        {
+          "puesto": 5,
+          "nombre": "Gabriel Bonfim",
+          "interino": false
+        },
+        {
+          "puesto": 6,
+          "nombre": "Sean Brady",
+          "interino": false
+        },
+        {
+          "puesto": 7,
+          "nombre": "Belal Muhammad",
+          "interino": false
+        },
+        {
+          "puesto": 8,
+          "nombre": "Leon Edwards",
+          "interino": false
+        },
+        {
+          "puesto": 9,
+          "nombre": "Kamaru Usman",
+          "interino": false
+        },
+        {
+          "puesto": 10,
+          "nombre": "Joaquin Buckley",
+          "interino": false
+        },
+        {
+          "puesto": 11,
+          "nombre": "Yaroslav Amosov",
+          "interino": false
+        },
+        {
+          "puesto": 12,
+          "nombre": "Uroš Medić",
+          "interino": false
+        },
+        {
+          "puesto": 13,
+          "nombre": "Mike Malott",
+          "interino": false
+        },
+        {
+          "puesto": 14,
+          "nombre": "Daniel Rodriguez",
+          "interino": false
+        },
+        {
+          "puesto": 15,
+          "nombre": "Neil Magny",
+          "interino": false
+        }
+      ]
+    },
+    {
+      "division": "Peso medio",
+      "peleadores": [
+        {
+          "puesto": 0,
+          "nombre": "Sean Strickland",
+          "interino": false
+        },
+        {
+          "puesto": 1,
+          "nombre": "Khamzat Chimaev",
+          "interino": false
+        },
+        {
+          "puesto": 2,
+          "nombre": "Dricus Du Plessis",
+          "interino": false
+        },
+        {
+          "puesto": 3,
+          "nombre": "Nassourdine Imavov",
+          "interino": false
+        },
+        {
+          "puesto": 4,
+          "nombre": "Brendan Allen",
+          "interino": false
+        },
+        {
+          "puesto": 5,
+          "nombre": "Caio Borralho",
+          "interino": false
+        },
+        {
+          "puesto": 6,
+          "nombre": "Joe Pyfer",
+          "interino": false
+        },
+        {
+          "puesto": 7,
+          "nombre": "Gregory Rodrigues",
+          "interino": false
+        },
+        {
+          "puesto": 8,
+          "nombre": "Anthony Hernandez",
+          "interino": false
+        },
+        {
+          "puesto": 9,
+          "nombre": "Israel Adesanya",
+          "interino": false
+        },
+        {
+          "puesto": 10,
+          "nombre": "Christian Leroy Duncan",
+          "interino": false
+        },
+        {
+          "puesto": 11,
+          "nombre": "Jared Cannonier",
+          "interino": false
+        },
+        {
+          "puesto": 12,
+          "nombre": "Abus Magomedov",
+          "interino": false
+        },
+        {
+          "puesto": 13,
+          "nombre": "Ikram Aliskerov",
+          "interino": false
+        },
+        {
+          "puesto": 14,
+          "nombre": "Bo Nickal",
+          "interino": false
+        },
+        {
+          "puesto": 15,
+          "nombre": "Shara Magomedov",
+          "interino": false
+        }
+      ]
+    },
+    {
+      "division": "Peso semipesado",
+      "peleadores": [
+        {
+          "puesto": 0,
+          "nombre": "Carlos Ulberg",
+          "interino": false
+        },
+        {
+          "puesto": 1,
+          "nombre": "Magomed Ankalaev",
+          "interino": false
+        },
+        {
+          "puesto": 2,
+          "nombre": "Jiří Procházka",
+          "interino": false
+        },
+        {
+          "puesto": 3,
+          "nombre": "Alex Pereira",
+          "interino": false
+        },
+        {
+          "puesto": 4,
+          "nombre": "Khalil Rountree Jr.",
+          "interino": false
+        },
+        {
+          "puesto": 5,
+          "nombre": "Navajo Stirling",
+          "interino": false
+        },
+        {
+          "puesto": 6,
+          "nombre": "Paulo Costa",
+          "interino": false
+        },
+        {
+          "puesto": 7,
+          "nombre": "Jamahal Hill",
+          "interino": false
+        },
+        {
+          "puesto": 8,
+          "nombre": "Azamat Murzakanov",
+          "interino": false
+        },
+        {
+          "puesto": 9,
+          "nombre": "Jan Błachowicz",
+          "interino": false
+        },
+        {
+          "puesto": 10,
+          "nombre": "Dominick Reyes",
+          "interino": false
+        },
+        {
+          "puesto": 11,
+          "nombre": "Bogdan Guskov",
+          "interino": false
+        },
+        {
+          "puesto": 12,
+          "nombre": "Robert Whittaker",
+          "interino": false
+        },
+        {
+          "puesto": 13,
+          "nombre": "Johnny Walker",
+          "interino": false
+        },
+        {
+          "puesto": 14,
+          "nombre": "Alonzo Menifield",
+          "interino": false
+        },
+        {
+          "puesto": 15,
+          "nombre": "Nikita Krylov",
+          "interino": false
+        }
+      ]
+    },
+    {
+      "division": "De peso pesado",
+      "peleadores": [
+        {
+          "puesto": 0,
+          "nombre": "Ciryl Gane",
+          "interino": false
+        },
+        {
+          "puesto": 1,
+          "nombre": "Tom Aspinall",
+          "interino": false
+        },
+        {
+          "puesto": 2,
+          "nombre": "Alexander Volkov",
+          "interino": false
+        },
+        {
+          "puesto": 3,
+          "nombre": "Sergei Pavlovich",
+          "interino": false
+        },
+        {
+          "puesto": 4,
+          "nombre": "Josh Hokit",
+          "interino": false
+        },
+        {
+          "puesto": 5,
+          "nombre": "Curtis Blaydes",
+          "interino": false
+        },
+        {
+          "puesto": 6,
+          "nombre": "Waldo Cortes Acosta",
+          "interino": false
+        },
+        {
+          "puesto": 7,
+          "nombre": "Rizvan Kuniev",
+          "interino": false
+        },
+        {
+          "puesto": 8,
+          "nombre": "Vitor Petrino",
+          "interino": false
+        },
+        {
+          "puesto": 9,
+          "nombre": "Serghei Spivac",
+          "interino": false
+        },
+        {
+          "puesto": 10,
+          "nombre": "Ante Delija",
+          "interino": false
+        },
+        {
+          "puesto": 11,
+          "nombre": "Valter Walker",
+          "interino": false
+        },
+        {
+          "puesto": 12,
+          "nombre": "Tyrell Fortune",
+          "interino": false
+        },
+        {
+          "puesto": 13,
+          "nombre": "Derrick Lewis",
+          "interino": false
+        },
+        {
+          "puesto": 14,
+          "nombre": "Mario Pinto",
+          "interino": false
+        },
+        {
+          "puesto": 15,
+          "nombre": "Aleksandar Rakić",
+          "interino": false
+        }
+      ]
+    },
+    {
+      "division": "Women's Pound-for-Pound",
+      "peleadores": [
+        {
+          "puesto": 1,
+          "nombre": "Valentina Shevchenko",
+          "interino": false
+        },
+        {
+          "puesto": 2,
+          "nombre": "Kayla Harrison",
+          "interino": false
+        },
+        {
+          "puesto": 3,
+          "nombre": "Zhang Weili",
+          "interino": false
+        },
+        {
+          "puesto": 4,
+          "nombre": "Natalia Silva",
+          "interino": false
+        },
+        {
+          "puesto": 5,
+          "nombre": "Mackenzie Dern",
+          "interino": false
+        },
+        {
+          "puesto": 6,
+          "nombre": "Alexa Grasso",
+          "interino": false
+        },
+        {
+          "puesto": 7,
+          "nombre": "Manon Fiorot",
+          "interino": false
+        },
+        {
+          "puesto": 8,
+          "nombre": "Erin Blanchfield",
+          "interino": false
+        },
+        {
+          "puesto": 9,
+          "nombre": "Tatiana Suarez",
+          "interino": false
+        },
+        {
+          "puesto": 10,
+          "nombre": "Julianna Peña",
+          "interino": false
+        },
+        {
+          "puesto": 11,
+          "nombre": "Virna Jandiroba",
+          "interino": false
+        },
+        {
+          "puesto": 12,
+          "nombre": "Rose Namajunas",
+          "interino": false
+        },
+        {
+          "puesto": 13,
+          "nombre": "Raquel Pennington",
+          "interino": false
+        },
+        {
+          "puesto": 14,
+          "nombre": "Denise Gomes",
+          "interino": false
+        },
+        {
+          "puesto": 15,
+          "nombre": "Maycee Barber",
+          "interino": false
+        }
+      ]
+    },
+    {
+      "division": "Peso de la mujer",
+      "peleadores": [
+        {
+          "puesto": 0,
+          "nombre": "Mackenzie Dern",
+          "interino": false
+        },
+        {
+          "puesto": 1,
+          "nombre": "Zhang Weili",
+          "interino": false
+        },
+        {
+          "puesto": 2,
+          "nombre": "Tatiana Suarez",
+          "interino": false
+        },
+        {
+          "puesto": 3,
+          "nombre": "Virna Jandiroba",
+          "interino": false
+        },
+        {
+          "puesto": 4,
+          "nombre": "Denise Gomes",
+          "interino": false
+        },
+        {
+          "puesto": 5,
+          "nombre": "Gillian Robertson",
+          "interino": false
+        },
+        {
+          "puesto": 6,
+          "nombre": "Yan Xiaonan",
+          "interino": false
+        },
+        {
+          "puesto": 7,
+          "nombre": "Fatima Kline",
+          "interino": false
+        },
+        {
+          "puesto": 8,
+          "nombre": "Loopy Godinez",
+          "interino": false
+        },
+        {
+          "puesto": 9,
+          "nombre": "Alexia Thainara",
+          "interino": false
+        },
+        {
+          "puesto": 10,
+          "nombre": "Jéssica Andrade",
+          "interino": false
+        },
+        {
+          "puesto": 11,
+          "nombre": "Tabatha Ricci",
+          "interino": false
+        },
+        {
+          "puesto": 12,
+          "nombre": "Amanda Lemos",
+          "interino": false
+        },
+        {
+          "puesto": 13,
+          "nombre": "Amanda Ribas",
+          "interino": false
+        },
+        {
+          "puesto": 14,
+          "nombre": "Angela Hill",
+          "interino": false
+        },
+        {
+          "puesto": 15,
+          "nombre": "Mizuki",
+          "interino": false
+        }
+      ]
+    },
+    {
+      "division": "Women's Flyweight",
+      "peleadores": [
+        {
+          "puesto": 0,
+          "nombre": "Valentina Shevchenko",
+          "interino": false
+        },
+        {
+          "puesto": 1,
+          "nombre": "Natalia Silva",
+          "interino": false
+        },
+        {
+          "puesto": 2,
+          "nombre": "Alexa Grasso",
+          "interino": false
+        },
+        {
+          "puesto": 3,
+          "nombre": "Manon Fiorot",
+          "interino": false
+        },
+        {
+          "puesto": 4,
+          "nombre": "Erin Blanchfield",
+          "interino": false
+        },
+        {
+          "puesto": 5,
+          "nombre": "Rose Namajunas",
+          "interino": false
+        },
+        {
+          "puesto": 6,
+          "nombre": "Maycee Barber",
+          "interino": false
+        },
+        {
+          "puesto": 7,
+          "nombre": "Jasmine Jasudavicius",
+          "interino": false
+        },
+        {
+          "puesto": 8,
+          "nombre": "Wang Cong",
+          "interino": false
+        },
+        {
+          "puesto": 9,
+          "nombre": "Tracy Cortez",
+          "interino": false
+        },
+        {
+          "puesto": 10,
+          "nombre": "Miranda Maverick",
+          "interino": false
+        },
+        {
+          "puesto": 11,
+          "nombre": "Karine Silva",
+          "interino": false
+        },
+        {
+          "puesto": 12,
+          "nombre": "Casey O'Neill",
+          "interino": false
+        },
+        {
+          "puesto": 13,
+          "nombre": "Eduarda Moura",
+          "interino": false
+        },
+        {
+          "puesto": 14,
+          "nombre": "Regina Tarin",
+          "interino": false
+        },
+        {
+          "puesto": 15,
+          "nombre": "Gabriella Fernandes",
+          "interino": false
+        }
+      ]
+    },
+    {
+      "division": "Gallo de las mujeres",
+      "peleadores": [
+        {
+          "puesto": 0,
+          "nombre": "Kayla Harrison",
+          "interino": false
+        },
+        {
+          "puesto": 1,
+          "nombre": "Julianna Peña",
+          "interino": false
+        },
+        {
+          "puesto": 2,
+          "nombre": "Joselyne Edwards",
+          "interino": false
+        },
+        {
+          "puesto": 3,
+          "nombre": "Ailin Perez",
+          "interino": false
+        },
+        {
+          "puesto": 3,
+          "nombre": "Raquel Pennington",
+          "interino": false
+        },
+        {
+          "puesto": 5,
+          "nombre": "Norma Dumont",
+          "interino": false
+        },
+        {
+          "puesto": 6,
+          "nombre": "Yana Santos",
+          "interino": false
+        },
+        {
+          "puesto": 7,
+          "nombre": "Luana Santos",
+          "interino": false
+        },
+        {
+          "puesto": 8,
+          "nombre": "Macy Chiasson",
+          "interino": false
+        },
+        {
+          "puesto": 9,
+          "nombre": "Jacqueline Cavalcanti",
+          "interino": false
+        },
+        {
+          "puesto": 10,
+          "nombre": "Karol Rosa",
+          "interino": false
+        },
+        {
+          "puesto": 11,
+          "nombre": "Bia Mesquita",
+          "interino": false
+        },
+        {
+          "puesto": 12,
+          "nombre": "Michelle Montague",
+          "interino": false
+        },
+        {
+          "puesto": 13,
+          "nombre": "Nora Cornolle",
+          "interino": false
+        },
+        {
+          "puesto": 14,
+          "nombre": "Miesha Tate",
+          "interino": false
+        },
+        {
+          "puesto": 15,
+          "nombre": "Melissa Croden",
+          "interino": false
+        }
+      ]
+    }
+  ],
+  "en_racha": [
+    {
+      "id": "islam-makhachev",
+      "nombre": "Islam Makhachev",
+      "division": "Welterweight",
+      "racha": 17,
+      "elo_subida": null
+    },
+    {
+      "id": "carlos-ulberg",
+      "nombre": "Carlos Ulberg",
+      "division": "Light Heavyweight",
+      "racha": 10,
+      "elo_subida": 46.61
+    },
+    {
+      "id": "natalia-silva",
+      "nombre": "Natalia Silva",
+      "division": "Women's Flyweight",
+      "racha": 9,
+      "elo_subida": 40.35
+    },
+    {
+      "id": "joshua-van",
+      "nombre": "Joshua Van",
+      "division": "Flyweight",
+      "racha": 8,
+      "elo_subida": 53.13
+    },
+    {
+      "id": "michael-morales",
+      "nombre": "Michael Morales",
+      "division": "Welterweight",
+      "racha": 7,
+      "elo_subida": 55.55
+    },
+    {
+      "id": "navajo-stirling",
+      "nombre": "Navajo Stirling",
+      "division": "Light Heavyweight",
+      "racha": 7,
+      "elo_subida": 48.86
+    },
+    {
+      "id": "ailin-perez",
+      "nombre": "Ailin Perez",
+      "division": "Women's Bantamweight",
+      "racha": 7,
+      "elo_subida": 45.0
+    },
+    {
+      "id": "farid-basharat",
+      "nombre": "Farid Basharat",
+      "division": "Bantamweight",
+      "racha": 7,
+      "elo_subida": null
+    },
+    {
+      "id": "tom-nolan",
+      "nombre": "Tom Nolan",
+      "division": "Lightweight",
+      "racha": 6,
+      "elo_subida": 55.09
+    },
+    {
+      "id": "quillan-salkilld",
+      "nombre": "Quillan Salkilld",
+      "division": "Lightweight",
+      "racha": 6,
+      "elo_subida": 53.96
+    }
+  ],
+  "reemplazos": [
+    {
+      "evento": "UFC Fight Night: Adesanya vs. Pyfer",
+      "peleador": "alexia thainara according"
+    },
+    {
+      "evento": "UFC Fight Night: Adesanya vs. Pyfer",
+      "peleador": "bruna brasil"
+    },
+    {
+      "evento": "UFC Fight Night: Adesanya vs. Pyfer",
+      "peleador": "niko price"
+    },
+    {
+      "evento": "UFC Fight Night: Adesanya vs. Pyfer",
+      "peleador": "stephanie luciano foro"
+    },
+    {
+      "evento": "UFC Fight Night: Adesanya vs. Pyfer",
+      "peleador": "tyrell fortune"
+    }
+  ],
+  "movimiento_cuotas": [
+    {
+      "pelea": "natalia silva|wang cong",
+      "a": "Natalia Silva",
+      "b": "Wang Cong",
+      "casa": "Polymarket",
+      "apertura_a": 0.65,
+      "ultima_a": 0.785,
+      "cambio_pp": 13.5
+    },
+    {
+      "pelea": "francisco prado|ismael bonfim",
+      "a": "Francisco Prado",
+      "b": "Ismael Bonfim",
+      "casa": "Polymarket",
+      "apertura_a": 0.5,
+      "ultima_a": 0.42,
+      "cambio_pp": -8.0
+    },
+    {
+      "pelea": "brendan allen|christian leroy duncan",
+      "a": "Brendan Allen",
+      "b": "Christian Leroy Duncan",
+      "casa": "Polymarket",
+      "apertura_a": 0.5,
+      "ultima_a": 0.565,
+      "cambio_pp": 6.5
+    },
+    {
+      "pelea": "andre fili|kai kamaka iii",
+      "a": "Andre Fili",
+      "b": "Kai Kamaka III",
+      "casa": "Polymarket",
+      "apertura_a": 0.52,
+      "ultima_a": 0.57,
+      "cambio_pp": 5.0
+    },
+    {
+      "pelea": "leon shahbazyan|niko price",
+      "a": "Leon Shahbazyan",
+      "b": "Niko Price",
+      "casa": "Polymarket",
+      "apertura_a": 0.57,
+      "ultima_a": 0.605,
+      "cambio_pp": 3.5
+    },
+    {
+      "pelea": "alice pereira|daria zhelezniakova",
+      "a": "Alice Pereira",
+      "b": "Daria Zhelezniakova",
+      "casa": "Polymarket",
+      "apertura_a": 0.55,
+      "ultima_a": 0.575,
+      "cambio_pp": 2.5
+    },
+    {
+      "pelea": "allen frye jr|rj harris",
+      "a": "Allen Frye Jr.",
+      "b": "RJ Harris",
+      "casa": "Polymarket",
+      "apertura_a": 0.33,
+      "ultima_a": 0.305,
+      "cambio_pp": -2.5
+    },
+    {
+      "pelea": "ernesta kareckaite|melissa gatto",
+      "a": "Ernesta Kareckaite",
+      "b": "Melissa Gatto",
+      "casa": "Polymarket",
+      "apertura_a": 0.395,
+      "ultima_a": 0.42,
+      "cambio_pp": 2.5
+    }
+  ],
+  "evidencia": [
+    {
+      "nivel": "A",
+      "nombre": "Probado",
+      "resumen": "+15,4% de ROI, t=3,0 (1.145 apuestas, 2018-2024)",
+      "detalle": "Apostar DECISIONES en el mercado de método es la única ventaja del proyecto que aguanta el test estadístico. El público paga de más por las finalizaciones, así que las decisiones quedan baratas."
+    },
+    {
+      "nivel": "B",
+      "nombre": "Sin ventaja clara",
+      "resumen": "+1,0% de retorno ± 7,5 puntos (4.744 apuestas)",
+      "detalle": "Apostar al ganador no le gana a la casa ni le pierde: el margen de error se come el resultado, así que no se puede afirmar que haya ventaja en ninguna dirección. Y buscar solo las peleas donde el modelo discrepa fuerte del precio es peor todavía (−8,1%): cuando se separan, el que suele equivocarse es el modelo."
+    },
+    {
+      "nivel": "C",
+      "nombre": "Ruido",
+      "resumen": "t=0,5 — indistinguible de la suerte",
+      "detalle": "Apostar FINALIZACIONES (KO o sumisión) en el mercado de método no sobrevivió al backtest. El EV puede verse enorme justamente porque son cuotas altas, y eso no lo convierte en valor."
+    },
+    {
+      "nivel": "D",
+      "nombre": "Sin validar",
+      "resumen": "cero cuotas históricas: imposible saber si hay ventaja",
+      "detalle": "Rondas, 'llega al final', total de asaltos: el modelo puede predecirlos (AUC 0,65) pero el proyecto no tiene ni una cuota histórica de esos mercados, así que no hay forma de saber si esa señal le gana al precio."
+    }
+  ],
+  "estado_datos": [
+    {
+      "fuente": "Cuotas",
+      "actualizado": "2026-08-03T23:54:30Z"
+    },
+    {
+      "fuente": "Noticias y carteleras",
+      "actualizado": "2026-12-18T06:38:11Z"
+    },
+    {
+      "fuente": "Rankings",
+      "actualizado": "2026-10-04T00:23:13Z"
+    },
+    {
+      "fuente": "Reemplazos de último momento (Wikipedia, CC BY-SA)",
+      "actualizado": "2026-12-18T17:04:03Z"
+    },
+    {
+      "fuente": "Resultados y estadísticas de peleas",
+      "actualizado": "2026-12-18T17:40:07Z"
+    }
+  ],
+  "modelo": {
+    "accuracy": 0.669,
+    "auc": 0.726,
+    "brier": 0.211,
+    "nota": "No le gana al mercado; la única ventaja probada es apostar decisiones en el mercado de método."
+  }
+}

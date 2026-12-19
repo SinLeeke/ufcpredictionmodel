@@ -185,7 +185,31 @@ def build(limit: int | None = None, refrescar_incompletos: bool = True) -> pd.Da
         fetch_many([e["url"] for e in pendientes], guardar, label="eventos")
         DB.write_text(EVENTS_CACHE, json.dumps(cache, ensure_ascii=False), encoding="utf-8")
 
-    rows = [f for fights in cache.values() for f in fights]
+    return escribir_csv(cache)
+
+
+def _fecha_evento(fights: list) -> str:
+    fecha = pd.to_datetime(fights[0].get("date", "") if fights else "", format="mixed", errors="coerce")
+    return "" if pd.isna(fecha) else f"{fecha:%Y-%m-%d}"
+
+
+def claves_vigentes(cache: dict) -> list[str]:
+    """
+    Claves del caché que entran al CSV.
+
+    El caché mezcla dos fuentes: UFCStats (claves http://ufcstats.com/...) y
+    ESPN (claves 'espn:...', ver src/espn.py). Si un mismo día está en las dos,
+    manda UFCStats, que es la fuente con la que se construyó todo el historial:
+    así una pelea nunca entra dos veces aunque UFCStats vuelva a responder.
+    """
+    fechas_ufcstats = {_fecha_evento(v) for k, v in cache.items() if not str(k).startswith("espn:")}
+    return [k for k, v in cache.items()
+            if not str(k).startswith("espn:") or _fecha_evento(v) not in fechas_ufcstats]
+
+
+def escribir_csv(cache: dict) -> pd.DataFrame:
+    """Arma ufcstats_fights.csv desde el caché de eventos (sin red)."""
+    rows = [f for k in claves_vigentes(cache) for f in cache[k]]
     df = pd.DataFrame(rows)
     if df.empty:
         raise SystemExit("No se extrajo ninguna pelea; revisa los selectores.")

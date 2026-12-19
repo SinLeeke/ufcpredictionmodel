@@ -59,7 +59,7 @@ class RecetaMensual(unittest.TestCase):
         from webui.jobs import RECETAS
         pasos = [" ".join(p[1:]) for p in RECETAS["actualizar_bd"].pasos]
         self.assertIn("-m src.scraper --refrescar-kaggle", pasos)
-        self.assertIn("-m src.ufcstats_fightstats", pasos)
+        self.assertIn("-m src.espn", pasos)
 
 
 if __name__ == "__main__":

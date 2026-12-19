@@ -8,34 +8,24 @@ echo ==================================================
 echo   Actualizar base de datos y reentrenar el modelo
 echo ==================================================
 echo.
-echo [1/6] Actualizando resultados de UFCStats (rapido, ~1 min)...
-echo       Necesario ANTES del paso 5: de aca sale la calidad de oposicion
-echo       (ultimas 5 peleas de cada peleador). Sin esto quedaria vieja.
-call "%~dp0ejecutar_python.bat" -m src.ufcstats_events
+echo [1/4] Actualizando resultados, fichas y estadisticas desde ESPN (incremental)...
+echo       Solo baja los eventos UFC que faltan y conserva TODO el historial previo.
+echo       De aca salen la calidad de oposicion, biometria, control y defensa real.
+call "%~dp0ejecutar_python.bat" -m src.espn
 if errorlevel 1 goto error
 echo.
-echo [2/6] Fichas de UFCStats de quien debuto (altura, alcance, edad)...
-call "%~dp0ejecutar_python.bat" -m src.ufcstats_fighters
-if errorlevel 1 goto error
-echo.
-echo [3/6] Estadisticas de las peleas nuevas (golpes, derribos, CONTROL)...
-echo       Solo baja las que faltan. De aca sale el control y la defensa real
-echo       de cada peleador al predecir.
-call "%~dp0ejecutar_python.bat" -m src.ufcstats_fightstats
-if errorlevel 1 goto error
-echo.
-echo [4/6] Actualizando reemplazos (corto aviso) desde Wikipedia...
+echo [2/4] Actualizando reemplazos (corto aviso) desde Wikipedia...
 echo       Solo consulta los eventos nuevos, no rebaja todo.
 call "%~dp0ejecutar_python.bat" -m src.reemplazos
 if errorlevel 1 goto error
 echo.
-echo [5/6] Dataset de Kaggle y reconstruccion de features/ELO...
+echo [3/4] Dataset de Kaggle y reconstruccion de features/ELO...
 echo       Intenta bajar la version nueva; si no puede (falta kaggle.json o
 echo       internet), sigue con la copia que ya hay en vez de borrarla.
 call "%~dp0ejecutar_python.bat" -m src.scraper --refrescar-kaggle
 if errorlevel 1 goto error
 echo.
-echo [6/6] Reentrenando modelos (mira las metricas Acc / Log loss / AUC / Brier)...
+echo [4/4] Reentrenando modelos (mira las metricas Acc / Log loss / AUC / Brier)...
 call "%~dp0ejecutar_python.bat" -m modelado.train_model
 if errorlevel 1 goto error
 echo.

@@ -46,24 +46,21 @@ RECETAS: dict[str, Receta] = {r.id: r for r in [
     Receta(
         id="actualizar_bd",
         nombre="Actualizar BD + reentrenar",
-        descripcion=("Lo de todos los meses. Baja de UFCStats los eventos nuevos, sus "
-                     "estadísticas por pelea y las fichas de quien debutó, los reemplazos "
-                     "de Wikipedia y la versión nueva del dataset de Kaggle (si no se "
-                     "puede, sigue con la copia que hay), reconstruye features/ELO y "
-                     "reentrena los dos modelos. Al final imprime las métricas: míralas."),
-        # Todos son incrementales: cada paso pide solo lo que falta. Las stats por
-        # pelea estaban fuera y solo se actualizaban con la descarga profunda, así
-        # que el control y la defensa real de cada peleador al predecir se
-        # quedaban congelados en la última descarga profunda.
+        descripcion=("Lo de todas las semanas/meses. Baja de ESPN los eventos UFC nuevos, "
+                     "sus estadísticas por pelea y las fichas de quien debutó (conservando "
+                     "todo el historial previo), los reemplazos de Wikipedia y la versión "
+                     "nueva del dataset de Kaggle (si no se puede, sigue con la copia que "
+                     "hay), reconstruye features/ELO y reentrena los dos modelos. Al final "
+                     "imprime las métricas: míralas."),
+        # Todos son incrementales: cada paso pide solo lo que falta. src.espn baja
+        # eventos, fichas de debutantes y estadísticas por pelea en una sola corrida.
         pasos=[
-            [sys.executable, "-m", "src.ufcstats_events"],
-            [sys.executable, "-m", "src.ufcstats_fighters"],
-            [sys.executable, "-m", "src.ufcstats_fightstats"],
+            [sys.executable, "-m", "src.espn"],
             [sys.executable, "-m", "src.reemplazos"],
             [sys.executable, "-m", "src.scraper", "--refrescar-kaggle"],
             [sys.executable, "-m", "modelado.train_model"],
         ],
-        minutos="5-12 min",
+        minutos="2-6 min",
     ),
     Receta(
         id="entrenar",

@@ -53,6 +53,11 @@ METHOD_MODEL = MODELS / "method_xgb.pkl"
 WINNER_MODEL_SPLIT = MODELS / "winner_xgb_split.pkl"
 ELO_TABLE = DATA_PROCESSED / "elo_ratings.csv"
 
+# Tablas separadas de Dana White's Contender Series (DWCS): nunca se mezclan con
+# UFCStats ni con el modelo (un debutante desde DWCS sigue siendo debutante).
+DWCS_FIGHTS_CSV = DATA_PROCESSED / "dwcs_fights.csv"
+DWCS_FIGHT_STATS_CSV = DATA_PROCESSED / "dwcs_fight_stats.csv"
+
 # --------------------------------------------------------------------------- #
 # Scraping
 # --------------------------------------------------------------------------- #

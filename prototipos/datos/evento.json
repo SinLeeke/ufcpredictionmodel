@@ -35,7 +35,7 @@
         }
       },
       "margen_incertidumbre": null,
-      "cuotas_americanas_bfo": null,
+      "cuotas_americanas": null,
       "resultado": {
         "ganador": "alexia-thainara",
         "metodo": "Decision",
@@ -74,7 +74,7 @@
         }
       },
       "margen_incertidumbre": null,
-      "cuotas_americanas_bfo": {
+      "cuotas_americanas": {
         "a": -440.0,
         "b": 600.0
       },
@@ -116,7 +116,7 @@
         }
       },
       "margen_incertidumbre": null,
-      "cuotas_americanas_bfo": null,
+      "cuotas_americanas": null,
       "resultado": {
         "ganador": "casey-oneill",
         "metodo": "KO/TKO",
@@ -155,7 +155,7 @@
         }
       },
       "margen_incertidumbre": null,
-      "cuotas_americanas_bfo": {
+      "cuotas_americanas": {
         "a": 116.0,
         "b": -122.0
       },
@@ -197,7 +197,7 @@
         }
       },
       "margen_incertidumbre": null,
-      "cuotas_americanas_bfo": {
+      "cuotas_americanas": {
         "a": -280.0,
         "b": 320.0
       },
@@ -239,7 +239,7 @@
         }
       },
       "margen_incertidumbre": null,
-      "cuotas_americanas_bfo": {
+      "cuotas_americanas": {
         "a": -295.0,
         "b": 280.0
       },
@@ -281,7 +281,7 @@
         }
       },
       "margen_incertidumbre": null,
-      "cuotas_americanas_bfo": {
+      "cuotas_americanas": {
         "a": -150.0,
         "b": 165.0
       },
@@ -323,7 +323,7 @@
         }
       },
       "margen_incertidumbre": null,
-      "cuotas_americanas_bfo": null,
+      "cuotas_americanas": null,
       "resultado": {
         "ganador": "yousri-belgaroui",
         "metodo": "KO/TKO",
@@ -362,7 +362,7 @@
         }
       },
       "margen_incertidumbre": null,
-      "cuotas_americanas_bfo": null,
+      "cuotas_americanas": null,
       "resultado": {
         "ganador": "lerryan-douglas",
         "metodo": "KO/TKO",
@@ -401,7 +401,7 @@
         }
       },
       "margen_incertidumbre": null,
-      "cuotas_americanas_bfo": null,
+      "cuotas_americanas": null,
       "resultado": {
         "ganador": "michael-chiesa",
         "metodo": "Submission",
@@ -440,7 +440,7 @@
         }
       },
       "margen_incertidumbre": null,
-      "cuotas_americanas_bfo": null,
+      "cuotas_americanas": null,
       "resultado": {
         "ganador": "alexa-grasso",
         "metodo": "KO/TKO",
@@ -479,7 +479,7 @@
         }
       },
       "margen_incertidumbre": null,
-      "cuotas_americanas_bfo": null,
+      "cuotas_americanas": null,
       "resultado": {
         "ganador": "joe-pyfer",
         "metodo": "KO/TKO",

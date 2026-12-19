@@ -16,18 +16,29 @@
       "nombre": "Aaron Pico",
       "division": "Featherweight",
       "record": {
-        "ganadas": 0,
+        "ganadas": 2,
         "perdidas": 1,
         "empates": 0
       },
       "pais": "US"
     },
     {
+      "id": "abdul-hussein",
+      "nombre": "Abdul Hussein",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "FI"
+    },
+    {
       "id": "abdul-rakhman-yakhyaev",
       "nombre": "Abdul Rakhman Yakhyaev",
       "division": "Light Heavyweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 4,
         "perdidas": 0,
         "empates": 0
       },
@@ -78,11 +89,22 @@
       "pais": null
     },
     {
+      "id": "abubakar-vagaev",
+      "nombre": "Abubakar Vagaev",
+      "division": "Middleweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "RU"
+    },
+    {
       "id": "abus-magomedov",
       "nombre": "Abus Magomedov",
       "division": "Middleweight",
       "record": {
-        "ganadas": 4,
+        "ganadas": 6,
         "perdidas": 3,
         "empates": 0
       },
@@ -100,13 +122,24 @@
       "pais": "US"
     },
     {
+      "id": "adrian-luna-martinetti",
+      "nombre": "Adrian Luna Martinetti",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "EC"
+    },
+    {
       "id": "adrian-yanez",
       "nombre": "Adrian Yanez",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 7,
         "perdidas": 3,
-        "empates": 0
+        "empates": 1
       },
       "pais": "US"
     },
@@ -116,7 +149,7 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "CA"
@@ -126,7 +159,7 @@
       "nombre": "Ailin Perez",
       "division": "Women's Bantamweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 7,
         "perdidas": 1,
         "empates": 0
       },
@@ -166,12 +199,23 @@
       "pais": null
     },
     {
+      "id": "akbar-abdullaev",
+      "nombre": "Akbar Abdullaev",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": null
+    },
+    {
       "id": "alatengheili",
       "nombre": "Alatengheili",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 5,
-        "perdidas": 3,
+        "ganadas": 6,
+        "perdidas": 4,
         "empates": 1
       },
       "pais": "CN"
@@ -193,7 +237,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "VE"
@@ -203,8 +247,8 @@
       "nombre": "Alden Coria",
       "division": "Flyweight",
       "record": {
-        "ganadas": 2,
-        "perdidas": 0,
+        "ganadas": 3,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "US"
@@ -223,9 +267,9 @@
     {
       "id": "aleksandar-rakic",
       "nombre": "Aleksandar Rakic",
-      "division": "Light Heavyweight",
+      "division": "Heavyweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 7,
         "perdidas": 5,
         "empates": 0
       },
@@ -237,7 +281,7 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "GE"
@@ -247,8 +291,8 @@
       "nombre": "Alessandro Costa",
       "division": "Flyweight",
       "record": {
-        "ganadas": 2,
-        "perdidas": 3,
+        "ganadas": 5,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "BR"
@@ -278,10 +322,10 @@
     {
       "id": "alex-pereira",
       "nombre": "Alex Pereira",
-      "division": "Light Heavyweight",
+      "division": "Heavyweight",
       "record": {
-        "ganadas": 10,
-        "perdidas": 2,
+        "ganadas": 11,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "BR"
@@ -292,7 +336,7 @@
       "division": "Flyweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 6,
+        "perdidas": 7,
         "empates": 0
       },
       "pais": "US"
@@ -313,7 +357,7 @@
       "nombre": "Alexa Grasso",
       "division": "Women's Flyweight",
       "record": {
-        "ganadas": 8,
+        "ganadas": 10,
         "perdidas": 5,
         "empates": 1
       },
@@ -324,8 +368,8 @@
       "nombre": "Alexander Hernandez",
       "division": "Lightweight",
       "record": {
-        "ganadas": 10,
-        "perdidas": 7,
+        "ganadas": 11,
+        "perdidas": 8,
         "empates": 0
       },
       "pais": "US"
@@ -342,11 +386,22 @@
       "pais": null
     },
     {
+      "id": "alexander-poppeck",
+      "nombre": "Alexander Poppeck",
+      "division": "Heavyweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "DE"
+    },
+    {
       "id": "alexander-volkanovski",
       "nombre": "Alexander Volkanovski",
       "division": "Featherweight",
       "record": {
-        "ganadas": 15,
+        "ganadas": 16,
         "perdidas": 3,
         "empates": 0
       },
@@ -357,7 +412,7 @@
       "nombre": "Alexander Volkov",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 13,
+        "ganadas": 15,
         "perdidas": 5,
         "empates": 0
       },
@@ -380,7 +435,7 @@
       "division": "Flyweight",
       "record": {
         "ganadas": 14,
-        "perdidas": 4,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "BR"
@@ -390,7 +445,7 @@
       "nombre": "Alexia Thainara",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 4,
         "perdidas": 0,
         "empates": 0
       },
@@ -423,7 +478,7 @@
       "nombre": "Alice Ardelean",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 3,
         "perdidas": 2,
         "empates": 0
       },
@@ -434,19 +489,30 @@
       "nombre": "Alice Pereira",
       "division": "Women's Bantamweight",
       "record": {
-        "ganadas": 0,
+        "ganadas": 2,
         "perdidas": 1,
         "empates": 0
       },
       "pais": "BR"
     },
     {
+      "id": "alik-lorenz",
+      "nombre": "Alik Lorenz",
+      "division": "Light Heavyweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": null
+    },
+    {
       "id": "aljamain-sterling",
       "nombre": "Aljamain Sterling",
-      "division": "Catch Weight",
+      "division": "Featherweight",
       "record": {
-        "ganadas": 17,
-        "perdidas": 5,
+        "ganadas": 18,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "US"
@@ -454,10 +520,10 @@
     {
       "id": "allan-nascimento",
       "nombre": "Allan Nascimento",
-      "division": "Catch Weight",
+      "division": "Flyweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "BR"
@@ -467,7 +533,7 @@
       "nombre": "Allen Frye Jr.",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 0,
+        "ganadas": 1,
         "perdidas": 1,
         "empates": 0
       },
@@ -478,7 +544,7 @@
       "nombre": "Alonzo Menifield",
       "division": "Light Heavyweight",
       "record": {
-        "ganadas": 10,
+        "ganadas": 12,
         "perdidas": 6,
         "empates": 1
       },
@@ -490,7 +556,7 @@
       "division": "Heavyweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "US"
@@ -501,7 +567,7 @@
       "division": "Women's Strawweight",
       "record": {
         "ganadas": 9,
-        "perdidas": 6,
+        "perdidas": 7,
         "empates": 0
       },
       "pais": "BR"
@@ -512,7 +578,7 @@
       "division": "Women's Bantamweight",
       "record": {
         "ganadas": 16,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "BR"
@@ -533,7 +599,7 @@
       "nombre": "Amir Albazi",
       "division": "Flyweight",
       "record": {
-        "ganadas": 5,
+        "ganadas": 6,
         "perdidas": 2,
         "empates": 0
       },
@@ -555,8 +621,8 @@
       "nombre": "Andre Fili",
       "division": "Featherweight",
       "record": {
-        "ganadas": 13,
-        "perdidas": 12,
+        "ganadas": 14,
+        "perdidas": 13,
         "empates": 0
       },
       "pais": "US"
@@ -566,8 +632,8 @@
       "nombre": "Andre Lima",
       "division": "Flyweight",
       "record": {
-        "ganadas": 4,
-        "perdidas": 0,
+        "ganadas": 5,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "BR"
@@ -588,8 +654,8 @@
       "nombre": "Andre Petroski",
       "division": "Middleweight",
       "record": {
-        "ganadas": 8,
-        "perdidas": 4,
+        "ganadas": 9,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "US"
@@ -633,7 +699,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 2,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "RU"
@@ -665,8 +731,19 @@
       "nombre": "Angela Hill",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 13,
+        "ganadas": 15,
         "perdidas": 16,
+        "empates": 0
+      },
+      "pais": "US"
+    },
+    {
+      "id": "anna-melisano",
+      "nombre": "Anna Melisano",
+      "division": "Women's Flyweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "US"
@@ -699,10 +776,21 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 9,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "US"
+    },
+    {
+      "id": "anthony-romero",
+      "nombre": "Anthony Romero",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": null
     },
     {
       "id": "anthony-smith",
@@ -714,6 +802,17 @@
         "empates": 0
       },
       "pais": null
+    },
+    {
+      "id": "anthony-wint",
+      "nombre": "Anthony Wint",
+      "division": "Heavyweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "US"
     },
     {
       "id": "anton-turkalj",
@@ -738,12 +837,23 @@
       "pais": "BR"
     },
     {
+      "id": "anvarbek-daniyalbekov",
+      "nombre": "Anvarbek Daniyalbekov",
+      "division": "Middleweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": null
+    },
+    {
       "id": "aoriqileng",
       "nombre": "Aoriqileng",
       "division": "Bantamweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 4,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "CN"
@@ -754,7 +864,7 @@
       "division": "Women's Strawweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "BR"
@@ -775,7 +885,7 @@
       "nombre": "Arman Tsarukyan",
       "division": "Lightweight",
       "record": {
-        "ganadas": 10,
+        "ganadas": 11,
         "perdidas": 2,
         "empates": 0
       },
@@ -797,11 +907,33 @@
       "nombre": "Arnold Allen",
       "division": "Featherweight",
       "record": {
-        "ganadas": 11,
+        "ganadas": 12,
         "perdidas": 3,
         "empates": 0
       },
       "pais": "GB"
+    },
+    {
+      "id": "artur-minev",
+      "nombre": "Artur Minev",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "UA"
+    },
+    {
+      "id": "asaf-chopurov",
+      "nombre": "Asaf Chopurov",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": null
     },
     {
       "id": "ashlee-evanssmith",
@@ -830,8 +962,8 @@
       "nombre": "Asu Almabayev",
       "division": "Flyweight",
       "record": {
-        "ganadas": 6,
-        "perdidas": 1,
+        "ganadas": 7,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "KZ"
@@ -841,8 +973,8 @@
       "nombre": "Ateba Gautier",
       "division": "Middleweight",
       "record": {
-        "ganadas": 4,
-        "perdidas": 0,
+        "ganadas": 5,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "CM"
@@ -874,8 +1006,8 @@
       "nombre": "Austin Bashi",
       "division": "Featherweight",
       "record": {
-        "ganadas": 1,
-        "perdidas": 1,
+        "ganadas": 2,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "US"
@@ -918,7 +1050,7 @@
       "nombre": "Axel Sola",
       "division": "Lightweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 3,
         "perdidas": 1,
         "empates": 0
       },
@@ -930,7 +1062,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "RU"
@@ -941,7 +1073,7 @@
       "division": "Light Heavyweight",
       "record": {
         "ganadas": 6,
-        "perdidas": 0,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "RU"
@@ -973,7 +1105,7 @@
       "nombre": "Baisangur Susurkaev",
       "division": "Middleweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 3,
         "perdidas": 0,
         "empates": 0
       },
@@ -1007,7 +1139,7 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "KZ"
@@ -1018,17 +1150,28 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 15,
-        "perdidas": 5,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "PS"
+    },
+    {
+      "id": "ben-johnston",
+      "nombre": "Ben Johnston",
+      "division": "Middleweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "AU"
     },
     {
       "id": "benardo-sopaj",
       "nombre": "Benardo Sopaj",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 2,
         "perdidas": 1,
         "empates": 0
       },
@@ -1040,7 +1183,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 17,
-        "perdidas": 7,
+        "perdidas": 8,
         "empates": 1
       },
       "pais": "US"
@@ -1051,7 +1194,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 9,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "FR"
@@ -1061,11 +1204,22 @@
       "nombre": "Bia Mesquita",
       "division": "Women's Bantamweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 4,
         "perdidas": 0,
         "empates": 0
       },
       "pais": "BR"
+    },
+    {
+      "id": "bilal-hasan",
+      "nombre": "Bilal Hasan",
+      "division": "Flyweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "ID"
     },
     {
       "id": "bill-algeo",
@@ -1084,7 +1238,7 @@
       "division": "Light Heavyweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "US"
@@ -1092,10 +1246,10 @@
     {
       "id": "billy-quarantillo",
       "nombre": "Billy Quarantillo",
-      "division": "Featherweight",
+      "division": "Lightweight",
       "record": {
         "ganadas": 6,
-        "perdidas": 5,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "US"
@@ -1106,7 +1260,7 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "US"
@@ -1149,7 +1303,7 @@
       "nombre": "Bo Nickal",
       "division": "Middleweight",
       "record": {
-        "ganadas": 5,
+        "ganadas": 6,
         "perdidas": 1,
         "empates": 0
       },
@@ -1160,7 +1314,7 @@
       "nombre": "Bogdan Grad",
       "division": "Featherweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 2,
         "perdidas": 2,
         "empates": 0
       },
@@ -1172,7 +1326,7 @@
       "division": "Light Heavyweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 1
       },
       "pais": "UZ"
@@ -1180,13 +1334,24 @@
     {
       "id": "bolaji-oki",
       "nombre": "Bolaji Oki",
-      "division": "Lightweight",
+      "division": "Featherweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "BE"
+    },
+    {
+      "id": "borislav-nikolic",
+      "nombre": "Borislav Nikolic",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "RS"
     },
     {
       "id": "brad-katona",
@@ -1215,7 +1380,7 @@
       "nombre": "Brady Hiestand",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 4,
         "perdidas": 1,
         "empates": 0
       },
@@ -1226,7 +1391,7 @@
       "nombre": "Brando Pericic",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 3,
         "perdidas": 0,
         "empates": 0
       },
@@ -1237,7 +1402,7 @@
       "nombre": "Brandon Moreno",
       "division": "Flyweight",
       "record": {
-        "ganadas": 11,
+        "ganadas": 13,
         "perdidas": 7,
         "empates": 2
       },
@@ -1248,7 +1413,7 @@
       "nombre": "Brandon Royval",
       "division": "Flyweight",
       "record": {
-        "ganadas": 7,
+        "ganadas": 8,
         "perdidas": 5,
         "empates": 0
       },
@@ -1270,7 +1435,7 @@
       "nombre": "Brendan Allen",
       "division": "Middleweight",
       "record": {
-        "ganadas": 14,
+        "ganadas": 16,
         "perdidas": 4,
         "empates": 0
       },
@@ -1292,8 +1457,8 @@
       "nombre": "Brendson Ribeiro",
       "division": "Light Heavyweight",
       "record": {
-        "ganadas": 2,
-        "perdidas": 4,
+        "ganadas": 3,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "BR"
@@ -1312,10 +1477,10 @@
     {
       "id": "brian-ortega",
       "nombre": "Brian Ortega",
-      "division": "Catch Weight",
+      "division": "Lightweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 5,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "US"
@@ -1332,12 +1497,23 @@
       "pais": "GU"
     },
     {
+      "id": "bruce-whitehead",
+      "nombre": "Bruce Whitehead",
+      "division": "Welterweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "US"
+    },
+    {
       "id": "bruna-brasil",
       "nombre": "Bruna Brasil",
       "division": "Women's Strawweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 4,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "BR"
@@ -1348,7 +1524,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 6,
-        "perdidas": 3,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "BR"
@@ -1359,7 +1535,7 @@
       "division": "Light Heavyweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 1,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "BR"
@@ -1370,7 +1546,7 @@
       "division": "Flyweight",
       "record": {
         "ganadas": 5,
-        "perdidas": 5,
+        "perdidas": 7,
         "empates": 0
       },
       "pais": null
@@ -1413,7 +1589,7 @@
       "nombre": "Bryce Mitchell",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 9,
+        "ganadas": 10,
         "perdidas": 3,
         "empates": 0
       },
@@ -1424,7 +1600,7 @@
       "nombre": "Caio Borralho",
       "division": "Middleweight",
       "record": {
-        "ganadas": 8,
+        "ganadas": 9,
         "perdidas": 1,
         "empates": 0
       },
@@ -1453,12 +1629,23 @@
       "pais": null
     },
     {
+      "id": "cam-nelson",
+      "nombre": "Cam Nelson",
+      "division": "Welterweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "CA"
+    },
+    {
       "id": "cam-rowston",
       "nombre": "Cam Rowston",
       "division": "Middleweight",
       "record": {
-        "ganadas": 2,
-        "perdidas": 0,
+        "ganadas": 3,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "AU"
@@ -1480,7 +1667,7 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "US"
@@ -1523,11 +1710,22 @@
       "nombre": "Carli Judice",
       "division": "Women's Flyweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 4,
         "perdidas": 1,
         "empates": 0
       },
       "pais": "US"
+    },
+    {
+      "id": "carlos-calderon",
+      "nombre": "Carlos Calderon",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": null
     },
     {
       "id": "carlos-hernandez",
@@ -1556,7 +1754,7 @@
       "nombre": "Carlos Prates",
       "division": "Welterweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 7,
         "perdidas": 1,
         "empates": 0
       },
@@ -1567,7 +1765,7 @@
       "nombre": "Carlos Ulberg",
       "division": "Light Heavyweight",
       "record": {
-        "ganadas": 9,
+        "ganadas": 10,
         "perdidas": 1,
         "empates": 0
       },
@@ -1582,7 +1780,7 @@
         "perdidas": 1,
         "empates": 0
       },
-      "pais": null
+      "pais": "EC"
     },
     {
       "id": "carlston-harris",
@@ -1590,17 +1788,28 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "GY"
+    },
+    {
+      "id": "carol-foro",
+      "nombre": "Carol Foro",
+      "division": "Women's Strawweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "BR"
     },
     {
       "id": "casey-oneill",
       "nombre": "Casey O'Neill",
       "division": "Women's Flyweight",
       "record": {
-        "ganadas": 5,
+        "ganadas": 7,
         "perdidas": 2,
         "empates": 0
       },
@@ -1609,10 +1818,10 @@
     {
       "id": "cesar-almeida",
       "nombre": "Cesar Almeida",
-      "division": "Middleweight",
+      "division": "Catch Weight",
       "record": {
-        "ganadas": 3,
-        "perdidas": 2,
+        "ganadas": 4,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "BR"
@@ -1626,7 +1835,7 @@
         "perdidas": 0,
         "empates": 0
       },
-      "pais": null
+      "pais": "PL"
     },
     {
       "id": "chad-anheliger",
@@ -1634,7 +1843,7 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "CA"
@@ -1677,8 +1886,8 @@
       "nombre": "Charles Johnson",
       "division": "Flyweight",
       "record": {
-        "ganadas": 8,
-        "perdidas": 6,
+        "ganadas": 9,
+        "perdidas": 8,
         "empates": 0
       },
       "pais": "US"
@@ -1688,8 +1897,8 @@
       "nombre": "Charles Jourdain",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 8,
-        "perdidas": 7,
+        "ganadas": 9,
+        "perdidas": 8,
         "empates": 1
       },
       "pais": "CA"
@@ -1700,7 +1909,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 25,
-        "perdidas": 11,
+        "perdidas": 12,
         "empates": 0
       },
       "pais": "BR"
@@ -1710,8 +1919,8 @@
       "nombre": "Charles Radtke",
       "division": "Welterweight",
       "record": {
-        "ganadas": 4,
-        "perdidas": 2,
+        "ganadas": 5,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "US"
@@ -1732,8 +1941,8 @@
       "nombre": "Chase Hooper",
       "division": "Lightweight",
       "record": {
-        "ganadas": 8,
-        "perdidas": 4,
+        "ganadas": 9,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "US"
@@ -1754,7 +1963,7 @@
       "nombre": "Chelsea Chandler",
       "division": "Women's Bantamweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 4,
         "perdidas": 3,
         "empates": 0
       },
@@ -1776,7 +1985,7 @@
       "nombre": "Chidi Njokuani",
       "division": "Welterweight",
       "record": {
-        "ganadas": 5,
+        "ganadas": 6,
         "perdidas": 5,
         "empates": 0
       },
@@ -1802,7 +2011,7 @@
         "perdidas": 5,
         "empates": 0
       },
-      "pais": null
+      "pais": "US"
     },
     {
       "id": "chris-daukaus",
@@ -1820,7 +2029,18 @@
       "nombre": "Chris Duncan",
       "division": "Lightweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 7,
+        "perdidas": 2,
+        "empates": 0
+      },
+      "pais": null
+    },
+    {
+      "id": "chris-ewert",
+      "nombre": "Chris Ewert",
+      "division": "Light Heavyweight",
+      "record": {
+        "ganadas": 0,
         "perdidas": 1,
         "empates": 0
       },
@@ -1832,7 +2052,7 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 10,
-        "perdidas": 4,
+        "perdidas": 5,
         "empates": 1
       },
       "pais": "US"
@@ -1842,9 +2062,9 @@
       "nombre": "Chris Padilla",
       "division": "Lightweight",
       "record": {
-        "ganadas": 4,
+        "ganadas": 5,
         "perdidas": 0,
-        "empates": 0
+        "empates": 1
       },
       "pais": "US"
     },
@@ -1860,12 +2080,23 @@
       "pais": null
     },
     {
+      "id": "christian-edwards",
+      "nombre": "Christian Edwards",
+      "division": "Light Heavyweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "US"
+    },
+    {
       "id": "christian-leroy-duncan",
       "nombre": "Christian Leroy Duncan",
       "division": "Middleweight",
       "record": {
-        "ganadas": 7,
-        "perdidas": 2,
+        "ganadas": 8,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "GB"
@@ -1875,7 +2106,7 @@
       "nombre": "Christian Rodriguez",
       "division": "Featherweight",
       "record": {
-        "ganadas": 5,
+        "ganadas": 6,
         "perdidas": 4,
         "empates": 0
       },
@@ -1897,7 +2128,7 @@
       "nombre": "Ciryl Gane",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 10,
+        "ganadas": 12,
         "perdidas": 2,
         "empates": 0
       },
@@ -1953,7 +2184,7 @@
       "division": "Flyweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "US"
@@ -1963,19 +2194,30 @@
       "nombre": "Cody Brundage",
       "division": "Middleweight",
       "record": {
-        "ganadas": 5,
+        "ganadas": 6,
         "perdidas": 8,
         "empates": 1
       },
       "pais": "US"
     },
     {
+      "id": "cody-chovancek",
+      "nombre": "Cody Chovancek",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "CA"
+    },
+    {
       "id": "cody-durden",
       "nombre": "Cody Durden",
       "division": "Flyweight",
       "record": {
-        "ganadas": 6,
-        "perdidas": 8,
+        "ganadas": 8,
+        "perdidas": 9,
         "empates": 1
       },
       "pais": "US"
@@ -1986,7 +2228,7 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 10,
-        "perdidas": 7,
+        "perdidas": 8,
         "empates": 0
       },
       "pais": "US"
@@ -1997,7 +2239,7 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 7,
+        "perdidas": 8,
         "empates": 0
       },
       "pais": "US"
@@ -2007,7 +2249,7 @@
       "nombre": "Cody Haddon",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 3,
         "perdidas": 0,
         "empates": 0
       },
@@ -2040,7 +2282,7 @@
       "nombre": "Colby Thicknesse",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 3,
         "perdidas": 1,
         "empates": 0
       },
@@ -2056,6 +2298,17 @@
         "empates": 0
       },
       "pais": null
+    },
+    {
+      "id": "conor-mcgregor",
+      "nombre": "Conor McGregor",
+      "division": "Welterweight",
+      "record": {
+        "ganadas": 10,
+        "perdidas": 5,
+        "empates": 0
+      },
+      "pais": "IE"
     },
     {
       "id": "cortavious-romious",
@@ -2085,7 +2338,7 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 11,
-        "perdidas": 5,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "US"
@@ -2096,10 +2349,21 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 11,
-        "perdidas": 13,
+        "perdidas": 14,
         "empates": 0
       },
       "pais": "US"
+    },
+    {
+      "id": "cristian-perez",
+      "nombre": "Cristian Perez",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": null
     },
     {
       "id": "cristian-quinonez",
@@ -2117,7 +2381,7 @@
       "nombre": "Cub Swanson",
       "division": "Featherweight",
       "record": {
-        "ganadas": 15,
+        "ganadas": 16,
         "perdidas": 10,
         "empates": 0
       },
@@ -2128,8 +2392,8 @@
       "nombre": "Curtis Blaydes",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 14,
-        "perdidas": 5,
+        "ganadas": 15,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "US"
@@ -2157,15 +2421,48 @@
       "pais": null
     },
     {
-      "id": "damian-pinas",
-      "nombre": "Damian Pinas",
-      "division": "Middleweight",
+      "id": "dakota-hope",
+      "nombre": "Dakota Hope",
+      "division": "Featherweight",
       "record": {
         "ganadas": 1,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": null
+    },
+    {
+      "id": "damian-pinas",
+      "nombre": "Damian Pinas",
+      "division": "Light Heavyweight",
+      "record": {
+        "ganadas": 4,
         "perdidas": 0,
         "empates": 0
       },
       "pais": "AW"
+    },
+    {
+      "id": "damian-rzepecki",
+      "nombre": "Damian Rzepecki",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "PL"
+    },
+    {
+      "id": "damien-anderson",
+      "nombre": "Damien Anderson",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "US"
     },
     {
       "id": "damir-hadzovic",
@@ -2227,8 +2524,8 @@
       "nombre": "Dan Hooker",
       "division": "Lightweight",
       "record": {
-        "ganadas": 14,
-        "perdidas": 10,
+        "ganadas": 15,
+        "perdidas": 11,
         "empates": 0
       },
       "pais": "NZ"
@@ -2236,10 +2533,10 @@
     {
       "id": "dan-ige",
       "nombre": "Dan Ige",
-      "division": "Featherweight",
+      "division": "Bantamweight",
       "record": {
         "ganadas": 11,
-        "perdidas": 10,
+        "perdidas": 11,
         "empates": 0
       },
       "pais": "US"
@@ -2250,7 +2547,7 @@
       "division": "Flyweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "ES"
@@ -2305,7 +2602,7 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 10,
-        "perdidas": 4,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "US"
@@ -2313,10 +2610,10 @@
     {
       "id": "daniel-santos",
       "nombre": "Daniel Santos",
-      "division": "Catch Weight",
+      "division": "Featherweight",
       "record": {
-        "ganadas": 4,
-        "perdidas": 1,
+        "ganadas": 5,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "BR"
@@ -2337,7 +2634,7 @@
       "nombre": "Daniil Donchenko",
       "division": "Welterweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 4,
         "perdidas": 0,
         "empates": 0
       },
@@ -2382,7 +2679,7 @@
       "division": "Women's Bantamweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 1,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "RU"
@@ -2393,7 +2690,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 19,
-        "perdidas": 11,
+        "perdidas": 12,
         "empates": 0
       },
       "pais": "US"
@@ -2401,9 +2698,9 @@
     {
       "id": "darrius-flowers",
       "nombre": "Darrius Flowers",
-      "division": "Welterweight",
+      "division": "Lightweight",
       "record": {
-        "ganadas": 0,
+        "ganadas": 1,
         "perdidas": 3,
         "empates": 0
       },
@@ -2414,8 +2711,8 @@
       "nombre": "Davey Grant",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 8,
-        "perdidas": 7,
+        "ganadas": 9,
+        "perdidas": 8,
         "empates": 0
       },
       "pais": "GB"
@@ -2436,7 +2733,7 @@
       "nombre": "David Martinez",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 4,
         "perdidas": 0,
         "empates": 0
       },
@@ -2459,10 +2756,21 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 14,
-        "perdidas": 6,
+        "perdidas": 8,
         "empates": 1
       },
       "pais": "BR"
+    },
+    {
+      "id": "delphine-benouaich",
+      "nombre": "Delphine Benouaich",
+      "division": "Women's Strawweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "FR"
     },
     {
       "id": "denis-tiuliulin",
@@ -2480,7 +2788,7 @@
       "nombre": "Denise Gomes",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 7,
         "perdidas": 2,
         "empates": 0
       },
@@ -2489,10 +2797,10 @@
     {
       "id": "dennis-buzukja",
       "nombre": "Dennis Buzukja",
-      "division": "Lightweight",
+      "division": "Featherweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 3,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "US"
@@ -2536,7 +2844,7 @@
       "division": "Heavyweight",
       "record": {
         "ganadas": 20,
-        "perdidas": 11,
+        "perdidas": 12,
         "empates": 0
       },
       "pais": "US"
@@ -2568,7 +2876,7 @@
       "nombre": "Diego Ferreira",
       "division": "Lightweight",
       "record": {
-        "ganadas": 10,
+        "ganadas": 11,
         "perdidas": 7,
         "empates": 0
       },
@@ -2577,20 +2885,31 @@
     {
       "id": "diego-lopes",
       "nombre": "Diego Lopes",
-      "division": "Featherweight",
+      "division": "Lightweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 8,
         "perdidas": 3,
         "empates": 0
       },
       "pais": "BR"
     },
     {
+      "id": "ding-meng",
+      "nombre": "Ding Meng",
+      "division": "Welterweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 2,
+        "empates": 0
+      },
+      "pais": "CN"
+    },
+    {
       "id": "dione-barbosa",
       "nombre": "Dione Barbosa",
       "division": "Women's Flyweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 4,
         "perdidas": 2,
         "empates": 0
       },
@@ -2601,7 +2920,7 @@
       "nombre": "Diyar Nurgozhay",
       "division": "Light Heavyweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 3,
         "perdidas": 2,
         "empates": 0
       },
@@ -2613,7 +2932,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 1,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "BR"
@@ -2623,8 +2942,8 @@
       "nombre": "Dom Mar Fan",
       "division": "Lightweight",
       "record": {
-        "ganadas": 1,
-        "perdidas": 0,
+        "ganadas": 2,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "AU"
@@ -2634,7 +2953,7 @@
       "nombre": "Dominick Reyes",
       "division": "Light Heavyweight",
       "record": {
-        "ganadas": 9,
+        "ganadas": 11,
         "perdidas": 5,
         "empates": 0
       },
@@ -2676,10 +2995,10 @@
     {
       "id": "donte-johnson",
       "nombre": "Donte Johnson",
-      "division": "Middleweight",
+      "division": "Catch Weight",
       "record": {
-        "ganadas": 2,
-        "perdidas": 0,
+        "ganadas": 3,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "US"
@@ -2689,8 +3008,8 @@
       "nombre": "Dooho Choi",
       "division": "Featherweight",
       "record": {
-        "ganadas": 5,
-        "perdidas": 3,
+        "ganadas": 6,
+        "perdidas": 4,
         "empates": 1
       },
       "pais": "KR"
@@ -2712,7 +3031,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 10,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "US"
@@ -2723,7 +3042,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 15,
-        "perdidas": 11,
+        "perdidas": 12,
         "empates": 0
       },
       "pais": "US"
@@ -2733,7 +3052,7 @@
       "nombre": "Dricus Du Plessis",
       "division": "Middleweight",
       "record": {
-        "ganadas": 9,
+        "ganadas": 10,
         "perdidas": 1,
         "empates": 0
       },
@@ -2745,7 +3064,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 6,
+        "perdidas": 7,
         "empates": 0
       },
       "pais": "RS"
@@ -2756,7 +3075,7 @@
       "division": "Light Heavyweight",
       "record": {
         "ganadas": 10,
-        "perdidas": 6,
+        "perdidas": 7,
         "empates": 1
       },
       "pais": "US"
@@ -2777,7 +3096,7 @@
       "nombre": "Dustin Stoltzfus",
       "division": "Middleweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 4,
         "perdidas": 7,
         "empates": 0
       },
@@ -2808,10 +3127,10 @@
     {
       "id": "edgar-chairez",
       "nombre": "Edgar Chairez",
-      "division": "Flyweight",
+      "division": "Catch Weight",
       "record": {
-        "ganadas": 3,
-        "perdidas": 2,
+        "ganadas": 4,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "MX"
@@ -2821,8 +3140,8 @@
       "nombre": "Edmen Shahbazyan",
       "division": "Middleweight",
       "record": {
-        "ganadas": 9,
-        "perdidas": 5,
+        "ganadas": 10,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "US"
@@ -2833,7 +3152,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 18,
-        "perdidas": 14,
+        "perdidas": 15,
         "empates": 0
       },
       "pais": "BR"
@@ -2841,10 +3160,21 @@
     {
       "id": "eduarda-moura",
       "nombre": "Eduarda Moura",
-      "division": "Catch Weight",
+      "division": "Women's Flyweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 2,
+        "perdidas": 3,
+        "empates": 0
+      },
+      "pais": "BR"
+    },
+    {
+      "id": "eduardo-chapolin",
+      "nombre": "Eduardo Chapolin",
+      "division": "Catch Weight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "BR"
@@ -2854,7 +3184,7 @@
       "nombre": "Elijah Smith",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 4,
         "perdidas": 0,
         "empates": 0
       },
@@ -2866,7 +3196,7 @@
       "division": "Women's Strawweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 5,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "US"
@@ -2877,7 +3207,7 @@
       "division": "Heavyweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "US"
@@ -2898,7 +3228,7 @@
       "nombre": "Elves Brener",
       "division": "Lightweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 5,
         "perdidas": 3,
         "empates": 0
       },
@@ -2920,8 +3250,8 @@
       "nombre": "Eric McConico",
       "division": "Middleweight",
       "record": {
-        "ganadas": 1,
-        "perdidas": 2,
+        "ganadas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "US"
@@ -2929,10 +3259,10 @@
     {
       "id": "eric-nolan",
       "nombre": "Eric Nolan",
-      "division": "Middleweight",
+      "division": "Welterweight",
       "record": {
-        "ganadas": 0,
-        "perdidas": 1,
+        "ganadas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "US"
@@ -2965,7 +3295,7 @@
       "division": "Women's Flyweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "US"
@@ -2973,11 +3303,11 @@
     {
       "id": "ernesta-kareckaite",
       "nombre": "Ernesta Kareckaite",
-      "division": "Catch Weight",
+      "division": "Women's Flyweight",
       "record": {
         "ganadas": 1,
         "perdidas": 2,
-        "empates": 0
+        "empates": 1
       },
       "pais": "LT"
     },
@@ -2997,8 +3327,8 @@
       "nombre": "Esteban Ribovics",
       "division": "Lightweight",
       "record": {
-        "ganadas": 4,
-        "perdidas": 2,
+        "ganadas": 6,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "AR"
@@ -3006,9 +3336,9 @@
     {
       "id": "ethyn-ewing",
       "nombre": "Ethyn Ewing",
-      "division": "Featherweight",
+      "division": "Bantamweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 3,
         "perdidas": 0,
         "empates": 0
       },
@@ -3019,11 +3349,33 @@
       "nombre": "Evan Elder",
       "division": "Lightweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 4,
         "perdidas": 2,
         "empates": 0
       },
       "pais": null
+    },
+    {
+      "id": "ezra-elliott",
+      "nombre": "Ezra Elliott",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": null
+    },
+    {
+      "id": "fabia-sintes",
+      "nombre": "Fabia Sintes",
+      "division": "Flyweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "ES"
     },
     {
       "id": "fares-ziam",
@@ -3031,7 +3383,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 2,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "FR"
@@ -3041,18 +3393,29 @@
       "nombre": "Farid Basharat",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 7,
         "perdidas": 0,
         "empates": 0
       },
       "pais": null
     },
     {
+      "id": "farman-hasanov",
+      "nombre": "Farman Hasanov",
+      "division": "Welterweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "AZ"
+    },
+    {
       "id": "fatima-kline",
       "nombre": "Fatima Kline",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 4,
         "perdidas": 1,
         "empates": 0
       },
@@ -3083,10 +3446,10 @@
     {
       "id": "felipe-franco",
       "nombre": "Felipe Franco",
-      "division": "Heavyweight",
+      "division": "Light Heavyweight",
       "record": {
-        "ganadas": 0,
-        "perdidas": 1,
+        "ganadas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "BR"
@@ -3094,9 +3457,9 @@
     {
       "id": "felipe-lima",
       "nombre": "Felipe Lima",
-      "division": "Bantamweight",
+      "division": "Featherweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 3,
         "perdidas": 1,
         "empates": 0
       },
@@ -3136,12 +3499,23 @@
       "pais": null
     },
     {
+      "id": "francesco-nuzzi",
+      "nombre": "Francesco Nuzzi",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "IT"
+    },
+    {
       "id": "francis-marshall",
       "nombre": "Francis Marshall",
       "division": "Featherweight",
       "record": {
-        "ganadas": 3,
-        "perdidas": 3,
+        "ganadas": 4,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "US"
@@ -3149,10 +3523,10 @@
     {
       "id": "francisco-prado",
       "nombre": "Francisco Prado",
-      "division": "Welterweight",
+      "division": "Lightweight",
       "record": {
-        "ganadas": 1,
-        "perdidas": 4,
+        "ganadas": 2,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "AR"
@@ -3167,6 +3541,17 @@
         "empates": 0
       },
       "pais": null
+    },
+    {
+      "id": "gable-steveson",
+      "nombre": "Gable Steveson",
+      "division": "Heavyweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "US"
     },
     {
       "id": "gabriel-benitez",
@@ -3184,7 +3569,18 @@
       "nombre": "Gabriel Bonfim",
       "division": "Welterweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 7,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "BR"
+    },
+    {
+      "id": "gabriel-lorenco",
+      "nombre": "Gabriel Lorenco",
+      "division": "Heavyweight",
+      "record": {
+        "ganadas": 0,
         "perdidas": 1,
         "empates": 0
       },
@@ -3207,7 +3603,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": null
@@ -3218,7 +3614,7 @@
       "division": "Women's Flyweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 2,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "BR"
@@ -3237,9 +3633,9 @@
     {
       "id": "gaston-bolanos",
       "nombre": "Gaston Bolanos",
-      "division": "Bantamweight",
+      "division": "Featherweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 3,
         "perdidas": 2,
         "empates": 0
       },
@@ -3250,8 +3646,8 @@
       "nombre": "Gauge Young",
       "division": "Lightweight",
       "record": {
-        "ganadas": 1,
-        "perdidas": 1,
+        "ganadas": 2,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "US"
@@ -3292,10 +3688,10 @@
     {
       "id": "gerald-meerschaert",
       "nombre": "Gerald Meerschaert",
-      "division": "Middleweight",
+      "division": "Light Heavyweight",
       "record": {
         "ganadas": 12,
-        "perdidas": 13,
+        "perdidas": 15,
         "empates": 0
       },
       "pais": "US"
@@ -3314,10 +3710,10 @@
     {
       "id": "gianni-vazquez",
       "nombre": "Gianni Vazquez",
-      "division": "Bantamweight",
+      "division": "Featherweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "MX"
@@ -3328,10 +3724,21 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 4,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "GE"
+    },
+    {
+      "id": "gigi-canuto",
+      "nombre": "Gigi Canuto",
+      "division": "Women's Strawweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "BR"
     },
     {
       "id": "gilbert-burns",
@@ -3339,7 +3746,7 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 15,
-        "perdidas": 9,
+        "perdidas": 10,
         "empates": 0
       },
       "pais": null
@@ -3347,9 +3754,9 @@
     {
       "id": "gilbert-urbina",
       "nombre": "Gilbert Urbina",
-      "division": "Welterweight",
+      "division": "Middleweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 2,
         "perdidas": 3,
         "empates": 0
       },
@@ -3361,7 +3768,7 @@
       "division": "Women's Strawweight",
       "record": {
         "ganadas": 14,
-        "perdidas": 6,
+        "perdidas": 7,
         "empates": 0
       },
       "pais": "CA"
@@ -3378,11 +3785,22 @@
       "pais": null
     },
     {
+      "id": "gokhan-saricam",
+      "nombre": "Gokhan Saricam",
+      "division": "Heavyweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "TR"
+    },
+    {
       "id": "grant-dawson",
       "nombre": "Grant Dawson",
       "division": "Lightweight",
       "record": {
-        "ganadas": 11,
+        "ganadas": 13,
         "perdidas": 2,
         "empates": 1
       },
@@ -3393,7 +3811,7 @@
       "nombre": "Gregory Rodrigues",
       "division": "Middleweight",
       "record": {
-        "ganadas": 10,
+        "ganadas": 11,
         "perdidas": 3,
         "empates": 0
       },
@@ -3416,7 +3834,7 @@
       "division": "Heavyweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 0,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "BR"
@@ -3449,7 +3867,7 @@
       "division": "Women's Bantamweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 2,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "US"
@@ -3504,10 +3922,21 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": null
+    },
+    {
+      "id": "hector-santiago",
+      "nombre": "Hector Santiago",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "BR"
     },
     {
       "id": "henry-cejudo",
@@ -3548,7 +3977,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "PH"
@@ -3569,8 +3998,8 @@
       "nombre": "Ian Machado Garry",
       "division": "Welterweight",
       "record": {
-        "ganadas": 10,
-        "perdidas": 1,
+        "ganadas": 11,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "IE"
@@ -3580,7 +4009,7 @@
       "nombre": "Iasmin Lucindo",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 5,
+        "ganadas": 6,
         "perdidas": 2,
         "empates": 0
       },
@@ -3600,10 +4029,10 @@
     {
       "id": "ignacio-bahamondes",
       "nombre": "Ignacio Bahamondes",
-      "division": "Lightweight",
+      "division": "Welterweight",
       "record": {
-        "ganadas": 6,
-        "perdidas": 3,
+        "ganadas": 7,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "CL"
@@ -3635,7 +4064,7 @@
       "nombre": "Ikram Aliskerov",
       "division": "Middleweight",
       "record": {
-        "ganadas": 4,
+        "ganadas": 6,
         "perdidas": 1,
         "empates": 0
       },
@@ -3647,10 +4076,21 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 9,
-        "perdidas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "GE"
+    },
+    {
+      "id": "ilimbek-akylbek",
+      "nombre": "Ilimbek Akylbek",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "KG"
     },
     {
       "id": "ilir-latifi",
@@ -3668,7 +4108,7 @@
       "nombre": "Imanol Rodriguez",
       "division": "Flyweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 2,
         "perdidas": 0,
         "empates": 0
       },
@@ -3680,7 +4120,7 @@
       "division": "Light Heavyweight",
       "record": {
         "ganadas": 9,
-        "perdidas": 10,
+        "perdidas": 12,
         "empates": 1
       },
       "pais": "MD"
@@ -3735,7 +4175,7 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": null
@@ -3745,7 +4185,7 @@
       "nombre": "Islam Makhachev",
       "division": "Welterweight",
       "record": {
-        "ganadas": 17,
+        "ganadas": 18,
         "perdidas": 1,
         "empates": 0
       },
@@ -3757,7 +4197,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 3,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "BR"
@@ -3767,7 +4207,7 @@
       "nombre": "Ismail Naurdiev",
       "division": "Middleweight",
       "record": {
-        "ganadas": 4,
+        "ganadas": 5,
         "perdidas": 3,
         "empates": 0
       },
@@ -3779,7 +4219,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 13,
-        "perdidas": 5,
+        "perdidas": 7,
         "empates": 0
       },
       "pais": "NG"
@@ -3800,11 +4240,22 @@
       "nombre": "Ivan Erslan",
       "division": "Light Heavyweight",
       "record": {
-        "ganadas": 0,
+        "ganadas": 1,
         "perdidas": 3,
         "empates": 0
       },
       "pais": "HR"
+    },
+    {
+      "id": "ivan-gnizditskiy",
+      "nombre": "Ivan Gnizditskiy",
+      "division": "Light Heavyweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": null
     },
     {
       "id": "ivana-petrovic",
@@ -3822,8 +4273,8 @@
       "nombre": "Iwo Baraniewski",
       "division": "Light Heavyweight",
       "record": {
-        "ganadas": 2,
-        "perdidas": 0,
+        "ganadas": 3,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "PL"
@@ -3834,7 +4285,7 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "AU"
@@ -3856,7 +4307,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "AU"
@@ -3875,9 +4326,9 @@
     {
       "id": "jackson-mcvey",
       "nombre": "Jackson McVey",
-      "division": "Catch Weight",
+      "division": "Middleweight",
       "record": {
-        "ganadas": 0,
+        "ganadas": 2,
         "perdidas": 2,
         "empates": 0
       },
@@ -3888,8 +4339,8 @@
       "nombre": "Jacob Malkoun",
       "division": "Middleweight",
       "record": {
-        "ganadas": 5,
-        "perdidas": 3,
+        "ganadas": 6,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "AU"
@@ -3899,7 +4350,7 @@
       "nombre": "Jacobe Smith",
       "division": "Welterweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 5,
         "perdidas": 0,
         "empates": 0
       },
@@ -3911,7 +4362,7 @@
       "division": "Women's Bantamweight",
       "record": {
         "ganadas": 5,
-        "perdidas": 0,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "PT"
@@ -3921,8 +4372,8 @@
       "nombre": "Jafel Filho",
       "division": "Flyweight",
       "record": {
-        "ganadas": 3,
-        "perdidas": 2,
+        "ganadas": 4,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "BR"
@@ -3932,7 +4383,7 @@
       "nombre": "Jai Herbert",
       "division": "Lightweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 5,
         "perdidas": 5,
         "empates": 1
       },
@@ -3987,8 +4438,8 @@
       "nombre": "Jake Matthews",
       "division": "Welterweight",
       "record": {
-        "ganadas": 15,
-        "perdidas": 8,
+        "ganadas": 16,
+        "perdidas": 9,
         "empates": 0
       },
       "pais": "AU"
@@ -4009,7 +4460,7 @@
       "nombre": "Jalin Turner",
       "division": "Lightweight",
       "record": {
-        "ganadas": 8,
+        "ganadas": 9,
         "perdidas": 6,
         "empates": 0
       },
@@ -4042,7 +4493,7 @@
       "nombre": "Jamall Emmers",
       "division": "Featherweight",
       "record": {
-        "ganadas": 5,
+        "ganadas": 6,
         "perdidas": 4,
         "empates": 0
       },
@@ -4065,7 +4516,7 @@
       "division": "Women's Flyweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "CA"
@@ -4093,12 +4544,23 @@
       "pais": null
     },
     {
+      "id": "jamie-siraj",
+      "nombre": "Jamie Siraj",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": null
+    },
+    {
       "id": "jan-blachowicz",
       "nombre": "Jan Blachowicz",
       "division": "Light Heavyweight",
       "record": {
         "ganadas": 12,
-        "perdidas": 8,
+        "perdidas": 9,
         "empates": 2
       },
       "pais": "PL"
@@ -4108,7 +4570,7 @@
       "nombre": "Jaqueline Amorim",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 4,
+        "ganadas": 5,
         "perdidas": 2,
         "empates": 0
       },
@@ -4120,7 +4582,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 11,
-        "perdidas": 9,
+        "perdidas": 11,
         "empates": 0
       },
       "pais": "US"
@@ -4139,10 +4601,10 @@
     {
       "id": "jared-gordon",
       "nombre": "Jared Gordon",
-      "division": "Lightweight",
+      "division": "Catch Weight",
       "record": {
-        "ganadas": 9,
-        "perdidas": 7,
+        "ganadas": 10,
+        "perdidas": 9,
         "empates": 0
       },
       "pais": "US"
@@ -4163,11 +4625,22 @@
       "nombre": "Jasmine Jasudavicius",
       "division": "Women's Flyweight",
       "record": {
-        "ganadas": 8,
+        "ganadas": 10,
         "perdidas": 3,
         "empates": 0
       },
       "pais": "CA"
+    },
+    {
+      "id": "javad-mahjoub",
+      "nombre": "Javad Mahjoub",
+      "division": "Heavyweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": null
     },
     {
       "id": "javid-basharat",
@@ -4186,7 +4659,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "CO"
@@ -4196,7 +4669,7 @@
       "nombre": "Jean Matsumoto",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 4,
         "perdidas": 2,
         "empates": 0
       },
@@ -4207,7 +4680,7 @@
       "nombre": "Jean Silva",
       "division": "Featherweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 7,
         "perdidas": 1,
         "empates": 0
       },
@@ -4218,11 +4691,33 @@
       "nombre": "Jean-Paul Lebosnoyani",
       "division": "Welterweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 3,
         "perdidas": 0,
         "empates": 0
       },
       "pais": "US"
+    },
+    {
+      "id": "jefferson-nascimento",
+      "nombre": "Jefferson Nascimento",
+      "division": "Welterweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "BR"
+    },
+    {
+      "id": "jeisla-chaves",
+      "nombre": "Jeisla Chaves",
+      "division": "Women's Flyweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "BR"
     },
     {
       "id": "jeka-saragih",
@@ -4252,7 +4747,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "KR"
@@ -4262,7 +4757,7 @@
       "nombre": "Jeremiah Wells",
       "division": "Welterweight",
       "record": {
-        "ganadas": 5,
+        "ganadas": 6,
         "perdidas": 2,
         "empates": 0
       },
@@ -4274,7 +4769,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 15,
-        "perdidas": 19,
+        "perdidas": 20,
         "empates": 0
       },
       "pais": "US"
@@ -4324,6 +4819,17 @@
       "pais": null
     },
     {
+      "id": "jessie-rosas",
+      "nombre": "Jessie Rosas",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "MX"
+    },
+    {
       "id": "jesus-aguilar",
       "nombre": "Jesus Aguilar",
       "division": "Flyweight",
@@ -4340,7 +4846,7 @@
       "division": "Heavyweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "BR"
@@ -4361,8 +4867,8 @@
       "nombre": "Jim Miller",
       "division": "Lightweight",
       "record": {
-        "ganadas": 27,
-        "perdidas": 18,
+        "ganadas": 28,
+        "perdidas": 19,
         "empates": 0
       },
       "pais": "US"
@@ -4376,7 +4882,7 @@
         "perdidas": 4,
         "empates": 2
       },
-      "pais": null
+      "pais": "AU"
     },
     {
       "id": "jimmy-flick",
@@ -4406,7 +4912,7 @@
       "division": "Light Heavyweight",
       "record": {
         "ganadas": 6,
-        "perdidas": 2,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "CZ"
@@ -4416,8 +4922,8 @@
       "nombre": "JJ Aldrich",
       "division": "Women's Flyweight",
       "record": {
-        "ganadas": 10,
-        "perdidas": 6,
+        "ganadas": 11,
+        "perdidas": 7,
         "empates": 0
       },
       "pais": "US"
@@ -4427,7 +4933,7 @@
       "nombre": "Joanderson Brito",
       "division": "Featherweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 8,
         "perdidas": 3,
         "empates": 0
       },
@@ -4461,7 +4967,7 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 11,
-        "perdidas": 5,
+        "perdidas": 7,
         "empates": 0
       },
       "pais": "US"
@@ -4471,7 +4977,7 @@
       "nombre": "Joe Pyfer",
       "division": "Middleweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 7,
         "perdidas": 1,
         "empates": 0
       },
@@ -4494,18 +5000,40 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 2,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "ES"
     },
     {
+      "id": "joel-faglier",
+      "nombre": "Joel Faglier",
+      "division": "Heavyweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": null
+    },
+    {
       "id": "john-castaneda",
       "nombre": "John Castaneda",
-      "division": "Featherweight",
+      "division": "Bantamweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 4,
+        "perdidas": 5,
+        "empates": 1
+      },
+      "pais": "US"
+    },
+    {
+      "id": "john-garza",
+      "nombre": "John Garza",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "US"
@@ -4522,12 +5050,23 @@
       "pais": null
     },
     {
+      "id": "john-mitchell",
+      "nombre": "John Mitchell",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": null
+    },
+    {
       "id": "john-yannis",
       "nombre": "John Yannis",
       "division": "Featherweight",
       "record": {
-        "ganadas": 0,
-        "perdidas": 1,
+        "ganadas": 2,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": null
@@ -4546,10 +5085,10 @@
     {
       "id": "johnny-walker",
       "nombre": "Johnny Walker",
-      "division": "Light Heavyweight",
+      "division": "Heavyweight",
       "record": {
-        "ganadas": 8,
-        "perdidas": 6,
+        "ganadas": 10,
+        "perdidas": 7,
         "empates": 0
       },
       "pais": "BR"
@@ -4581,7 +5120,7 @@
       "nombre": "Jonathan Micallef",
       "division": "Welterweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 3,
         "perdidas": 0,
         "empates": 0
       },
@@ -4604,7 +5143,7 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "US"
@@ -4612,10 +5151,10 @@
     {
       "id": "joosang-yoo",
       "nombre": "JooSang Yoo",
-      "division": "Catch Weight",
+      "division": "Featherweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "KR"
@@ -4626,7 +5165,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 6,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": null
@@ -4662,7 +5201,7 @@
         "perdidas": 10,
         "empates": 0
       },
-      "pais": null
+      "pais": "US"
     },
     {
       "id": "jose-aldo",
@@ -4687,12 +5226,23 @@
       "pais": null
     },
     {
+      "id": "jose-delano",
+      "nombre": "Jose Delano",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "BR"
+    },
+    {
       "id": "jose-delgado",
       "nombre": "Jose Delgado",
       "division": "Featherweight",
       "record": {
-        "ganadas": 3,
-        "perdidas": 1,
+        "ganadas": 4,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": null
@@ -4709,15 +5259,37 @@
       "pais": null
     },
     {
+      "id": "jose-montanha",
+      "nombre": "Jose Montanha",
+      "division": "Heavyweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "BR"
+    },
+    {
       "id": "jose-ochoa",
       "nombre": "Jose Ochoa",
       "division": "Flyweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 2,
         "perdidas": 2,
         "empates": 0
       },
       "pais": "PE"
+    },
+    {
+      "id": "jose-souza",
+      "nombre": "Jose Souza",
+      "division": "Welterweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "BR"
     },
     {
       "id": "josefine-knutsson",
@@ -4735,7 +5307,7 @@
       "nombre": "Joselyne Edwards",
       "division": "Women's Bantamweight",
       "record": {
-        "ganadas": 8,
+        "ganadas": 9,
         "perdidas": 4,
         "empates": 0
       },
@@ -4753,12 +5325,23 @@
       "pais": null
     },
     {
+      "id": "joseph-kropschot",
+      "nombre": "Joseph Kropschot",
+      "division": "Middleweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "US"
+    },
+    {
       "id": "joseph-morales",
       "nombre": "Joseph Morales",
       "division": "Flyweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "US"
@@ -4801,8 +5384,8 @@
       "nombre": "Josh Hokit",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 2,
-        "perdidas": 0,
+        "ganadas": 4,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "US"
@@ -4834,7 +5417,7 @@
       "nombre": "Joshua Van",
       "division": "Flyweight",
       "record": {
-        "ganadas": 9,
+        "ganadas": 11,
         "perdidas": 1,
         "empates": 0
       },
@@ -4843,10 +5426,10 @@
     {
       "id": "josiah-harrell",
       "nombre": "Josiah Harrell",
-      "division": "Welterweight",
+      "division": "Lightweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "US"
@@ -4860,7 +5443,7 @@
         "perdidas": 3,
         "empates": 0
       },
-      "pais": null
+      "pais": "BR"
     },
     {
       "id": "josias-musasa",
@@ -4885,6 +5468,17 @@
       "pais": null
     },
     {
+      "id": "jovan-leka",
+      "nombre": "Jovan Leka",
+      "division": "Heavyweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "RS"
+    },
+    {
       "id": "jp-buys",
       "nombre": "JP Buys",
       "division": "Bantamweight",
@@ -4894,6 +5488,17 @@
         "empates": 0
       },
       "pais": null
+    },
+    {
+      "id": "juan-diaz",
+      "nombre": "Juan Diaz",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "PE"
     },
     {
       "id": "juancamilo-ronderos",
@@ -4922,8 +5527,8 @@
       "nombre": "Julia Polastri",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 2,
-        "perdidas": 2,
+        "ganadas": 3,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "BR"
@@ -4933,8 +5538,8 @@
       "nombre": "Julian Erosa",
       "division": "Featherweight",
       "record": {
-        "ganadas": 9,
-        "perdidas": 8,
+        "ganadas": 10,
+        "perdidas": 9,
         "empates": 0
       },
       "pais": "US"
@@ -4955,7 +5560,7 @@
       "nombre": "Juliana Miller",
       "division": "Women's Flyweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 3,
         "perdidas": 3,
         "empates": 0
       },
@@ -4971,6 +5576,17 @@
         "empates": 0
       },
       "pais": "US"
+    },
+    {
+      "id": "julien-leblanc",
+      "nombre": "Julien Leblanc",
+      "division": "Middleweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 2,
+        "empates": 0
+      },
+      "pais": "CA"
     },
     {
       "id": "julija-stoliarenko",
@@ -4999,8 +5615,8 @@
       "nombre": "Julius Walker",
       "division": "Light Heavyweight",
       "record": {
-        "ganadas": 1,
-        "perdidas": 2,
+        "ganadas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "US"
@@ -5008,10 +5624,10 @@
     {
       "id": "junior-tafa",
       "nombre": "Junior Tafa",
-      "division": "Light Heavyweight",
+      "division": "Catch Weight",
       "record": {
-        "ganadas": 2,
-        "perdidas": 5,
+        "ganadas": 4,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "AU"
@@ -5021,7 +5637,7 @@
       "nombre": "JunYong Park",
       "division": "Middleweight",
       "record": {
-        "ganadas": 9,
+        "ganadas": 10,
         "perdidas": 4,
         "empates": 0
       },
@@ -5032,7 +5648,7 @@
       "nombre": "Justin Gaethje",
       "division": "Lightweight",
       "record": {
-        "ganadas": 10,
+        "ganadas": 11,
         "perdidas": 5,
         "empates": 0
       },
@@ -5054,7 +5670,7 @@
       "nombre": "Kaan Ofli",
       "division": "Featherweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 3,
         "perdidas": 2,
         "empates": 0
       },
@@ -5063,13 +5679,24 @@
     {
       "id": "kai-asakura",
       "nombre": "Kai Asakura",
-      "division": "Flyweight",
+      "division": "Bantamweight",
       "record": {
-        "ganadas": 0,
+        "ganadas": 2,
         "perdidas": 2,
         "empates": 0
       },
       "pais": "JP"
+    },
+    {
+      "id": "kai-kamaka-iii",
+      "nombre": "Kai Kamaka III",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 4,
+        "empates": 1
+      },
+      "pais": "US"
     },
     {
       "id": "kai-karafrance",
@@ -5085,10 +5712,10 @@
     {
       "id": "kamaru-usman",
       "nombre": "Kamaru Usman",
-      "division": "Welterweight",
+      "division": "Middleweight",
       "record": {
         "ganadas": 16,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "NG"
@@ -5120,8 +5747,8 @@
       "nombre": "Karine Silva",
       "division": "Women's Flyweight",
       "record": {
-        "ganadas": 5,
-        "perdidas": 2,
+        "ganadas": 6,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "BR"
@@ -5143,7 +5770,7 @@
       "division": "Women's Bantamweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 4,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "BR"
@@ -5157,14 +5784,14 @@
         "perdidas": 10,
         "empates": 0
       },
-      "pais": null
+      "pais": "PL"
     },
     {
       "id": "katlyn-cerminara",
       "nombre": "Katlyn Cerminara",
       "division": "Women's Flyweight",
       "record": {
-        "ganadas": 11,
+        "ganadas": 12,
         "perdidas": 6,
         "empates": 0
       },
@@ -5176,7 +5803,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "BR"
@@ -5186,7 +5813,7 @@
       "nombre": "Kayla Harrison",
       "division": "Women's Bantamweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 4,
         "perdidas": 0,
         "empates": 0
       },
@@ -5209,7 +5836,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "JP"
@@ -5220,7 +5847,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 14,
-        "perdidas": 10,
+        "perdidas": 11,
         "empates": 0
       },
       "pais": "US"
@@ -5231,7 +5858,7 @@
       "division": "Heavyweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 6,
+        "perdidas": 7,
         "empates": 1
       },
       "pais": "NG"
@@ -5241,8 +5868,8 @@
       "nombre": "Ketlen Souza",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 3,
-        "perdidas": 3,
+        "ganadas": 4,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "BR"
@@ -5252,7 +5879,7 @@
       "nombre": "Ketlen Vieira",
       "division": "Women's Bantamweight",
       "record": {
-        "ganadas": 9,
+        "ganadas": 10,
         "perdidas": 5,
         "empates": 0
       },
@@ -5263,8 +5890,8 @@
       "nombre": "Kevin Borjas",
       "division": "Flyweight",
       "record": {
-        "ganadas": 1,
-        "perdidas": 4,
+        "ganadas": 2,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "PE"
@@ -5275,7 +5902,7 @@
       "division": "Light Heavyweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "BR"
@@ -5285,9 +5912,9 @@
       "nombre": "Kevin Holland",
       "division": "Welterweight",
       "record": {
-        "ganadas": 15,
+        "ganadas": 16,
         "perdidas": 12,
-        "empates": 0
+        "empates": 1
       },
       "pais": "US"
     },
@@ -5318,7 +5945,7 @@
       "nombre": "Kevin Vallejos",
       "division": "Featherweight",
       "record": {
-        "ganadas": 4,
+        "ganadas": 5,
         "perdidas": 0,
         "empates": 0
       },
@@ -5341,7 +5968,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 9,
-        "perdidas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "AE"
@@ -5351,8 +5978,8 @@
       "nombre": "Khaos Williams",
       "division": "Welterweight",
       "record": {
-        "ganadas": 6,
-        "perdidas": 4,
+        "ganadas": 7,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "US"
@@ -5382,10 +6009,10 @@
     {
       "id": "king-green",
       "nombre": "King Green",
-      "division": "Lightweight",
+      "division": "Catch Weight",
       "record": {
-        "ganadas": 15,
-        "perdidas": 12,
+        "ganadas": 17,
+        "perdidas": 14,
         "empates": 1
       },
       "pais": "US"
@@ -5407,7 +6034,7 @@
       "division": "Women's Bantamweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "PL"
@@ -5428,7 +6055,7 @@
       "nombre": "Kody Steele",
       "division": "Lightweight",
       "record": {
-        "ganadas": 0,
+        "ganadas": 2,
         "perdidas": 1,
         "empates": 0
       },
@@ -5472,7 +6099,7 @@
       "nombre": "Kurtis Campbell",
       "division": "Featherweight",
       "record": {
-        "ganadas": 0,
+        "ganadas": 1,
         "perdidas": 1,
         "empates": 0
       },
@@ -5484,7 +6111,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 4,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "US"
@@ -5495,7 +6122,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 5,
-        "perdidas": 5,
+        "perdidas": 7,
         "empates": 1
       },
       "pais": "CA"
@@ -5506,7 +6133,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 4,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "CA"
@@ -5517,7 +6144,7 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 6,
-        "perdidas": 3,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": null
@@ -5527,8 +6154,8 @@
       "nombre": "Kyoji Horiguchi",
       "division": "Flyweight",
       "record": {
-        "ganadas": 9,
-        "perdidas": 1,
+        "ganadas": 10,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "JP"
@@ -5549,7 +6176,7 @@
       "nombre": "Lance Gibson Jr.",
       "division": "Lightweight",
       "record": {
-        "ganadas": 0,
+        "ganadas": 1,
         "perdidas": 1,
         "empates": 0
       },
@@ -5561,7 +6188,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 7,
+        "perdidas": 8,
         "empates": 2
       },
       "pais": null
@@ -5594,7 +6221,7 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "NZ"
@@ -5609,6 +6236,17 @@
         "empates": 0
       },
       "pais": "GB"
+    },
+    {
+      "id": "leon-shahbazyan",
+      "nombre": "Leon Shahbazyan",
+      "division": "Welterweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 2,
+        "empates": 0
+      },
+      "pais": "AM"
     },
     {
       "id": "lerone-murphy",
@@ -5626,8 +6264,30 @@
       "nombre": "Lerryan Douglas",
       "division": "Featherweight",
       "record": {
-        "ganadas": 0,
+        "ganadas": 1,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "BR"
+    },
+    {
+      "id": "levan-chokheli",
+      "nombre": "Levan Chokheli",
+      "division": "Welterweight",
+      "record": {
+        "ganadas": 2,
         "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "GE"
+    },
+    {
+      "id": "levi-rodrigues-jr",
+      "nombre": "Levi Rodrigues Jr.",
+      "division": "Light Heavyweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "BR"
@@ -5666,6 +6326,17 @@
       "pais": null
     },
     {
+      "id": "liu-ce",
+      "nombre": "Liu Ce",
+      "division": "Light Heavyweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "CN"
+    },
+    {
       "id": "loik-radzhabov",
       "nombre": "Loik Radzhabov",
       "division": "Lightweight",
@@ -5682,7 +6353,7 @@
       "division": "Women's Strawweight",
       "record": {
         "ganadas": 7,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "TH"
@@ -5692,8 +6363,8 @@
       "nombre": "Lone'er Kavanagh",
       "division": "Flyweight",
       "record": {
-        "ganadas": 3,
-        "perdidas": 1,
+        "ganadas": 4,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "GB"
@@ -5703,8 +6374,8 @@
       "nombre": "Loopy Godinez",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 9,
-        "perdidas": 5,
+        "ganadas": 10,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "MX"
@@ -5714,8 +6385,8 @@
       "nombre": "Losene Keita",
       "division": "Featherweight",
       "record": {
-        "ganadas": 0,
-        "perdidas": 1,
+        "ganadas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "BE"
@@ -5725,11 +6396,22 @@
       "nombre": "Louie Sutherland",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 0,
-        "perdidas": 2,
+        "ganadas": 1,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "GB"
+    },
+    {
+      "id": "louis-jourdain",
+      "nombre": "Louis Jourdain",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "CA"
     },
     {
       "id": "luan-lacerda",
@@ -5769,7 +6451,7 @@
       "nombre": "Luana Santos",
       "division": "Women's Bantamweight",
       "record": {
-        "ganadas": 5,
+        "ganadas": 7,
         "perdidas": 1,
         "empates": 0
       },
@@ -5798,6 +6480,39 @@
       "pais": null
     },
     {
+      "id": "lucas-armand",
+      "nombre": "Lucas Armand",
+      "division": "Heavyweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "US"
+    },
+    {
+      "id": "lucas-brennan",
+      "nombre": "Lucas Brennan",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "US"
+    },
+    {
+      "id": "lucas-fernando",
+      "nombre": "Lucas Fernando",
+      "division": "Light Heavyweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "BR"
+    },
+    {
       "id": "lucas-rocha",
       "nombre": "Lucas Rocha",
       "division": "Flyweight",
@@ -5807,6 +6522,17 @@
         "empates": 0
       },
       "pais": null
+    },
+    {
+      "id": "lucia-szabova",
+      "nombre": "Lucia Szabova",
+      "division": "Women's Flyweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "SK"
     },
     {
       "id": "lucie-pudilova",
@@ -5825,18 +6551,40 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 1
       },
       "pais": "SK"
+    },
+    {
+      "id": "luis-felipe-dias",
+      "nombre": "Luis Felipe Dias",
+      "division": "Middleweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "BR"
     },
     {
       "id": "luis-gurule",
       "nombre": "Luis Gurule",
       "division": "Flyweight",
       "record": {
-        "ganadas": 0,
-        "perdidas": 3,
+        "ganadas": 2,
+        "perdidas": 4,
+        "empates": 0
+      },
+      "pais": "US"
+    },
+    {
+      "id": "luis-hernandez",
+      "nombre": "Luis Hernandez",
+      "division": "Light Heavyweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
         "empates": 0
       },
       "pais": "US"
@@ -5879,7 +6627,7 @@
       "nombre": "Luke Riley",
       "division": "Featherweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 4,
         "perdidas": 0,
         "empates": 0
       },
@@ -5890,11 +6638,22 @@
       "nombre": "Mackenzie Dern",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 11,
+        "ganadas": 12,
         "perdidas": 5,
         "empates": 0
       },
       "pais": "BR"
+    },
+    {
+      "id": "mackenzie-stiller",
+      "nombre": "Mackenzie Stiller",
+      "division": "Women's Flyweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": null
     },
     {
       "id": "macy-chiasson",
@@ -5902,7 +6661,7 @@
       "division": "Women's Bantamweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 6,
+        "perdidas": 7,
         "empates": 0
       },
       "pais": "US"
@@ -5912,7 +6671,7 @@
       "nombre": "Magomed Ankalaev",
       "division": "Light Heavyweight",
       "record": {
-        "ganadas": 12,
+        "ganadas": 13,
         "perdidas": 2,
         "empates": 1
       },
@@ -5930,6 +6689,39 @@
       "pais": null
     },
     {
+      "id": "magomed-tuchalov",
+      "nombre": "Magomed Tuchalov",
+      "division": "Light Heavyweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "RU"
+    },
+    {
+      "id": "magomed-zaynukov",
+      "nombre": "Magomed Zaynukov",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "RU"
+    },
+    {
+      "id": "mahammadali-osmanli",
+      "nombre": "Mahammadali Osmanli",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 2,
+        "empates": 0
+      },
+      "pais": "AZ"
+    },
+    {
       "id": "maheshate",
       "nombre": "Maheshate",
       "division": "Lightweight",
@@ -5943,9 +6735,9 @@
     {
       "id": "mairon-santos",
       "nombre": "Mairon Santos",
-      "division": "Featherweight",
+      "division": "Lightweight",
       "record": {
-        "ganadas": 4,
+        "ganadas": 5,
         "perdidas": 0,
         "empates": 0
       },
@@ -5990,7 +6782,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 1,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "US"
@@ -6005,6 +6797,17 @@
         "empates": 0
       },
       "pais": null
+    },
+    {
+      "id": "mandel-nallo",
+      "nombre": "Mandel Nallo",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "CA"
     },
     {
       "id": "mandy-bohm",
@@ -6022,7 +6825,7 @@
       "nombre": "Manel Kape",
       "division": "Flyweight",
       "record": {
-        "ganadas": 7,
+        "ganadas": 8,
         "perdidas": 3,
         "empates": 0
       },
@@ -6033,7 +6836,7 @@
       "nombre": "Manoel Sousa",
       "division": "Lightweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 2,
         "perdidas": 0,
         "empates": 0
       },
@@ -6045,10 +6848,10 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
-      "pais": null
+      "pais": "IT"
     },
     {
       "id": "manon-fiorot",
@@ -6056,7 +6859,7 @@
       "division": "Women's Flyweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "FR"
@@ -6067,7 +6870,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 0,
+        "perdidas": 2,
         "empates": 1
       },
       "pais": "US"
@@ -6078,7 +6881,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "LT"
@@ -6089,7 +6892,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 5,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "MX"
@@ -6110,7 +6913,7 @@
       "nombre": "Marc-Andre Barriault",
       "division": "Middleweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 7,
         "perdidas": 10,
         "empates": 0
       },
@@ -6133,10 +6936,21 @@
       "division": "Heavyweight",
       "record": {
         "ganadas": 14,
-        "perdidas": 9,
+        "perdidas": 11,
         "empates": 0
       },
       "pais": "PL"
+    },
+    {
+      "id": "marcio-barbosa",
+      "nombre": "Marcio Barbosa",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "BR"
     },
     {
       "id": "marco-tulio",
@@ -6144,10 +6958,21 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 1,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "BR"
+    },
+    {
+      "id": "marcos-degli",
+      "nombre": "Marcos Degli",
+      "division": "Flyweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": null
     },
     {
       "id": "marcos-rogerio-de-lima",
@@ -6166,7 +6991,7 @@
       "division": "Heavyweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 1
       },
       "pais": "BR"
@@ -6174,9 +6999,9 @@
     {
       "id": "marcus-mcghee",
       "nombre": "Marcus McGhee",
-      "division": "Bantamweight",
+      "division": "Featherweight",
       "record": {
-        "ganadas": 4,
+        "ganadas": 6,
         "perdidas": 1,
         "empates": 0
       },
@@ -6216,11 +7041,22 @@
       "pais": "BR"
     },
     {
+      "id": "marina-spasic",
+      "nombre": "Marina Spasic",
+      "division": "Women's Strawweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "RS"
+    },
+    {
       "id": "mario-bautista",
       "nombre": "Mario Bautista",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 11,
+        "ganadas": 12,
         "perdidas": 3,
         "empates": 0
       },
@@ -6231,7 +7067,7 @@
       "nombre": "Mario Pinto",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 4,
         "perdidas": 0,
         "empates": 0
       },
@@ -6271,11 +7107,22 @@
       "pais": null
     },
     {
+      "id": "mark-vologdin",
+      "nombre": "Mark Vologdin",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 1
+      },
+      "pais": "RU"
+    },
+    {
       "id": "marlon-vera",
       "nombre": "Marlon Vera",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 15,
+        "ganadas": 16,
         "perdidas": 11,
         "empates": 0
       },
@@ -6297,9 +7144,9 @@
       "nombre": "MarQuel Mederos",
       "division": "Lightweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 4,
         "perdidas": 0,
-        "empates": 0
+        "empates": 1
       },
       "pais": "US"
     },
@@ -6320,7 +7167,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 9,
-        "perdidas": 8,
+        "perdidas": 9,
         "empates": 1
       },
       "pais": "IT"
@@ -6330,8 +7177,8 @@
       "nombre": "Marwan Rahiki",
       "division": "Featherweight",
       "record": {
-        "ganadas": 1,
-        "perdidas": 0,
+        "ganadas": 2,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "MA"
@@ -6353,7 +7200,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": null
@@ -6374,8 +7221,8 @@
       "nombre": "Mateusz Gamrot",
       "division": "Lightweight",
       "record": {
-        "ganadas": 8,
-        "perdidas": 4,
+        "ganadas": 9,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "PL"
@@ -6385,8 +7232,8 @@
       "nombre": "Mateusz Rebecki",
       "division": "Lightweight",
       "record": {
-        "ganadas": 4,
-        "perdidas": 3,
+        "ganadas": 5,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "PL"
@@ -6396,8 +7243,8 @@
       "nombre": "Matheus Camilo",
       "division": "Lightweight",
       "record": {
-        "ganadas": 1,
-        "perdidas": 1,
+        "ganadas": 2,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "BR"
@@ -6438,10 +7285,10 @@
     {
       "id": "matt-schnell",
       "nombre": "Matt Schnell",
-      "division": "Flyweight",
+      "division": "Catch Weight",
       "record": {
         "ganadas": 7,
-        "perdidas": 8,
+        "perdidas": 9,
         "empates": 0
       },
       "pais": null
@@ -6456,6 +7303,17 @@
         "empates": 0
       },
       "pais": null
+    },
+    {
+      "id": "matthieu-duclos",
+      "nombre": "Matthieu Duclos",
+      "division": "Middleweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "FR"
     },
     {
       "id": "mauricio-rua",
@@ -6473,8 +7331,8 @@
       "nombre": "Mauricio Ruffy",
       "division": "Lightweight",
       "record": {
-        "ganadas": 4,
-        "perdidas": 1,
+        "ganadas": 5,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "BR"
@@ -6496,7 +7354,7 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 10,
+        "perdidas": 11,
         "empates": 0
       },
       "pais": "US"
@@ -6504,9 +7362,9 @@
     {
       "id": "max-holloway",
       "nombre": "Max Holloway",
-      "division": "Lightweight",
+      "division": "Welterweight",
       "record": {
-        "ganadas": 23,
+        "ganadas": 24,
         "perdidas": 9,
         "empates": 0
       },
@@ -6529,7 +7387,7 @@
       "division": "Women's Flyweight",
       "record": {
         "ganadas": 10,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "US"
@@ -6540,18 +7398,29 @@
       "division": "Women's Bantamweight",
       "record": {
         "ganadas": 5,
-        "perdidas": 6,
+        "perdidas": 7,
         "empates": 1
       },
       "pais": "BR"
+    },
+    {
+      "id": "melissa-amaya",
+      "nombre": "Melissa Amaya",
+      "division": "Women's Strawweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "US"
     },
     {
       "id": "melissa-croden",
       "nombre": "Melissa Croden",
       "division": "Women's Bantamweight",
       "record": {
-        "ganadas": 1,
-        "perdidas": 1,
+        "ganadas": 2,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "CA"
@@ -6559,11 +7428,11 @@
     {
       "id": "melissa-gatto",
       "nombre": "Melissa Gatto",
-      "division": "Women's Bantamweight",
+      "division": "Women's Flyweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 2,
-        "empates": 0
+        "perdidas": 3,
+        "empates": 1
       },
       "pais": "BR"
     },
@@ -6584,7 +7453,7 @@
       "division": "Women's Bantamweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "GB"
@@ -6592,10 +7461,10 @@
     {
       "id": "melquizael-costa",
       "nombre": "Melquizael Costa",
-      "division": "Featherweight",
+      "division": "Lightweight",
       "record": {
-        "ganadas": 7,
-        "perdidas": 2,
+        "ganadas": 8,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "BR"
@@ -6606,7 +7475,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "AM"
@@ -6617,18 +7486,29 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 14,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "GE"
+    },
+    {
+      "id": "michael-aljarouj",
+      "nombre": "Michael Aljarouj",
+      "division": "Flyweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "FR"
     },
     {
       "id": "michael-aswell-jr",
       "nombre": "Michael Aswell Jr.",
       "division": "Featherweight",
       "record": {
-        "ganadas": 1,
-        "perdidas": 2,
+        "ganadas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "US"
@@ -6639,7 +7519,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 5,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "US"
@@ -6649,7 +7529,7 @@
       "nombre": "Michael Chiesa",
       "division": "Welterweight",
       "record": {
-        "ganadas": 14,
+        "ganadas": 15,
         "perdidas": 7,
         "empates": 0
       },
@@ -6678,11 +7558,22 @@
       "pais": "EC"
     },
     {
-      "id": "michael-page",
-      "nombre": "Michael Page",
+      "id": "michael-oliveira",
+      "nombre": "Michael Oliveira",
       "division": "Welterweight",
       "record": {
-        "ganadas": 4,
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "BR"
+    },
+    {
+      "id": "michael-page",
+      "nombre": "Michael Page",
+      "division": "Middleweight",
+      "record": {
+        "ganadas": 5,
         "perdidas": 1,
         "empates": 0
       },
@@ -6705,7 +7596,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 10,
-        "perdidas": 7,
+        "perdidas": 8,
         "empates": 0
       },
       "pais": "PL"
@@ -6716,7 +7607,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 10,
-        "perdidas": 5,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "BR"
@@ -6726,7 +7617,7 @@
       "nombre": "Michelle Montague",
       "division": "Women's Bantamweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 3,
         "perdidas": 0,
         "empates": 0
       },
@@ -6749,7 +7640,7 @@
       "division": "Heavyweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "GB"
@@ -6757,13 +7648,13 @@
     {
       "id": "mickey-gall",
       "nombre": "Mickey Gall",
-      "division": "Welterweight",
+      "division": "Middleweight",
       "record": {
         "ganadas": 6,
-        "perdidas": 7,
+        "perdidas": 8,
         "empates": 0
       },
-      "pais": null
+      "pais": "US"
     },
     {
       "id": "miesha-tate",
@@ -6804,7 +7695,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 5,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": null
@@ -6814,7 +7705,7 @@
       "nombre": "Mike Malott",
       "division": "Welterweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 8,
         "perdidas": 1,
         "empates": 0
       },
@@ -6823,13 +7714,24 @@
     {
       "id": "miles-johns",
       "nombre": "Miles Johns",
-      "division": "Bantamweight",
+      "division": "Featherweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 7,
         "perdidas": 5,
         "empates": 0
       },
       "pais": "US"
+    },
+    {
+      "id": "milos-janicic",
+      "nombre": "Milos Janicic",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "ME"
     },
     {
       "id": "miranda-maverick",
@@ -6848,7 +7750,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "US"
@@ -6858,7 +7760,7 @@
       "nombre": "Mitch Raposo",
       "division": "Flyweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 3,
         "perdidas": 2,
         "empates": 0
       },
@@ -6880,11 +7782,22 @@
       "nombre": "Modestas Bukauskas",
       "division": "Light Heavyweight",
       "record": {
-        "ganadas": 7,
+        "ganadas": 9,
         "perdidas": 5,
         "empates": 0
       },
       "pais": "LT"
+    },
+    {
+      "id": "modestino-rodrigues",
+      "nombre": "Modestino Rodrigues",
+      "division": "Middleweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": null
     },
     {
       "id": "mohammad-yahya",
@@ -6935,8 +7848,8 @@
       "nombre": "Montel Jackson",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 9,
-        "perdidas": 3,
+        "ganadas": 10,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "US"
@@ -6969,7 +7882,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "FR"
@@ -6991,7 +7904,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 10,
-        "perdidas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "RU"
@@ -7013,10 +7926,21 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 5,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "TJ"
+    },
+    {
+      "id": "muhammad-saidov",
+      "nombre": "Muhammad Saidov",
+      "division": "Light Heavyweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "RU"
     },
     {
       "id": "muin-gafurov",
@@ -7030,12 +7954,23 @@
       "pais": "TJ"
     },
     {
+      "id": "murtazali-magomedov",
+      "nombre": "Murtazali Magomedov",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "KG"
+    },
+    {
       "id": "muslim-salikhov",
       "nombre": "Muslim Salikhov",
       "division": "Welterweight",
       "record": {
         "ganadas": 9,
-        "perdidas": 5,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "RU"
@@ -7046,10 +7981,21 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 5,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "KG"
+    },
+    {
+      "id": "namsrai-batbayar",
+      "nombre": "Namsrai Batbayar",
+      "division": "Flyweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "MN"
     },
     {
       "id": "nasrat-haqparast",
@@ -7057,7 +8003,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 10,
-        "perdidas": 5,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "MA"
@@ -7078,7 +8024,7 @@
       "nombre": "Natalia Silva",
       "division": "Women's Flyweight",
       "record": {
-        "ganadas": 8,
+        "ganadas": 9,
         "perdidas": 0,
         "empates": 0
       },
@@ -7098,10 +8044,10 @@
     {
       "id": "nate-landwehr",
       "nombre": "Nate Landwehr",
-      "division": "Featherweight",
+      "division": "Lightweight",
       "record": {
         "ganadas": 5,
-        "perdidas": 5,
+        "perdidas": 7,
         "empates": 0
       },
       "pais": "US"
@@ -7134,7 +8080,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 11,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "GB"
@@ -7144,7 +8090,7 @@
       "nombre": "Navajo Stirling",
       "division": "Light Heavyweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 7,
         "perdidas": 0,
         "empates": 0
       },
@@ -7156,7 +8102,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 1
       },
       "pais": "AZ"
@@ -7166,11 +8112,22 @@
       "nombre": "Neil Magny",
       "division": "Welterweight",
       "record": {
-        "ganadas": 24,
+        "ganadas": 25,
         "perdidas": 13,
         "empates": 0
       },
       "pais": "US"
+    },
+    {
+      "id": "nicholas-galanti",
+      "nombre": "Nicholas Galanti",
+      "division": "Middleweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": null
     },
     {
       "id": "nick-aguirre",
@@ -7200,7 +8157,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "US"
@@ -7219,10 +8176,10 @@
     {
       "id": "nicolle-caliari",
       "nombre": "Nicolle Caliari",
-      "division": "Women's Flyweight",
+      "division": "Women's Strawweight",
       "record": {
-        "ganadas": 0,
-        "perdidas": 2,
+        "ganadas": 1,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "BR"
@@ -7233,7 +8190,7 @@
       "division": "Light Heavyweight",
       "record": {
         "ganadas": 12,
-        "perdidas": 9,
+        "perdidas": 11,
         "empates": 0
       },
       "pais": "RU"
@@ -7243,8 +8200,8 @@
       "nombre": "Niko Price",
       "division": "Welterweight",
       "record": {
-        "ganadas": 8,
-        "perdidas": 10,
+        "ganadas": 9,
+        "perdidas": 11,
         "empates": 0
       },
       "pais": "US"
@@ -7255,7 +8212,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "US"
@@ -7266,17 +8223,50 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "KZ"
+    },
+    {
+      "id": "nilson-rojas",
+      "nombre": "Nilson Rojas",
+      "division": "Flyweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 2,
+        "empates": 0
+      },
+      "pais": "PE"
+    },
+    {
+      "id": "nina-milosevic",
+      "nombre": "Nina Milosevic",
+      "division": "Women's Bantamweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "RS"
+    },
+    {
+      "id": "noah-gugnon",
+      "nombre": "Noah Gugnon",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "FR"
     },
     {
       "id": "nora-cornolle",
       "nombre": "Nora Cornolle",
       "division": "Women's Bantamweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 4,
         "perdidas": 3,
         "empates": 0
       },
@@ -7288,7 +8278,7 @@
       "division": "Women's Bantamweight",
       "record": {
         "ganadas": 9,
-        "perdidas": 2,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "BR"
@@ -7298,8 +8288,8 @@
       "nombre": "Nursulton Ruziboev",
       "division": "Middleweight",
       "record": {
-        "ganadas": 4,
-        "perdidas": 1,
+        "ganadas": 5,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "UZ"
@@ -7309,8 +8299,8 @@
       "nombre": "Nurullo Aliev",
       "division": "Lightweight",
       "record": {
-        "ganadas": 3,
-        "perdidas": 0,
+        "ganadas": 4,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "TJ"
@@ -7332,7 +8322,7 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": null
@@ -7343,10 +8333,21 @@
       "division": "Flyweight",
       "record": {
         "ganadas": 5,
-        "perdidas": 7,
+        "perdidas": 8,
         "empates": 0
       },
       "pais": null
+    },
+    {
+      "id": "ollie-schmid",
+      "nombre": "Ollie Schmid",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "HU"
     },
     {
       "id": "omar-morales",
@@ -7371,6 +8372,17 @@
       "pais": null
     },
     {
+      "id": "otari-tanzilovi",
+      "nombre": "Otari Tanzilovi",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "GE"
+    },
+    {
       "id": "ottman-azaitar",
       "nombre": "Ottman Azaitar",
       "division": "Lightweight",
@@ -7387,7 +8399,7 @@
       "division": "Light Heavyweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "FR"
@@ -7409,7 +8421,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 1,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "US"
@@ -7419,7 +8431,7 @@
       "nombre": "Paddy Pimblett",
       "division": "Lightweight",
       "record": {
-        "ganadas": 7,
+        "ganadas": 8,
         "perdidas": 1,
         "empates": 0
       },
@@ -7452,7 +8464,7 @@
       "nombre": "Pat Sabatini",
       "division": "Featherweight",
       "record": {
-        "ganadas": 8,
+        "ganadas": 9,
         "perdidas": 2,
         "empates": 0
       },
@@ -7474,8 +8486,8 @@
       "nombre": "Patricio Pitbull",
       "division": "Featherweight",
       "record": {
-        "ganadas": 1,
-        "perdidas": 1,
+        "ganadas": 2,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "BR"
@@ -7494,20 +8506,31 @@
     {
       "id": "paulo-costa",
       "nombre": "Paulo Costa",
-      "division": "Middleweight",
+      "division": "Light Heavyweight",
       "record": {
-        "ganadas": 7,
+        "ganadas": 8,
         "perdidas": 4,
         "empates": 0
       },
       "pais": "BR"
     },
     {
+      "id": "pavel-andrusca",
+      "nombre": "Pavel Andrusca",
+      "division": "Bantamweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "MD"
+    },
+    {
       "id": "payton-talbott",
       "nombre": "Payton Talbott",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 5,
+        "ganadas": 6,
         "perdidas": 1,
         "empates": 0
       },
@@ -7551,7 +8574,7 @@
       "nombre": "Petr Yan",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 12,
+        "ganadas": 13,
         "perdidas": 4,
         "empates": 0
       },
@@ -7595,7 +8618,7 @@
       "nombre": "Piera Rodriguez",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 5,
+        "ganadas": 6,
         "perdidas": 2,
         "empates": 0
       },
@@ -7607,7 +8630,7 @@
       "division": "Women's Strawweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 7,
+        "perdidas": 8,
         "empates": 0
       },
       "pais": "BR"
@@ -7629,7 +8652,7 @@
       "division": "Women's Bantamweight",
       "record": {
         "ganadas": 5,
-        "perdidas": 8,
+        "perdidas": 10,
         "empates": 0
       },
       "pais": "BR"
@@ -7651,7 +8674,7 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 7,
-        "perdidas": 4,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "US"
@@ -7668,11 +8691,22 @@
       "pais": "VN"
     },
     {
+      "id": "quentin-pasley",
+      "nombre": "Quentin Pasley",
+      "division": "Catch Weight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": null
+    },
+    {
       "id": "quillan-salkilld",
       "nombre": "Quillan Salkilld",
       "division": "Lightweight",
       "record": {
-        "ganadas": 4,
+        "ganadas": 6,
         "perdidas": 0,
         "empates": 0
       },
@@ -7683,8 +8717,8 @@
       "nombre": "Rafa Garcia",
       "division": "Lightweight",
       "record": {
-        "ganadas": 6,
-        "perdidas": 4,
+        "ganadas": 7,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "MX"
@@ -7714,10 +8748,10 @@
     {
       "id": "rafael-dos-anjos",
       "nombre": "Rafael Dos Anjos",
-      "division": "Welterweight",
+      "division": "Lightweight",
       "record": {
         "ganadas": 21,
-        "perdidas": 15,
+        "perdidas": 16,
         "empates": 0
       },
       "pais": "BR"
@@ -7725,10 +8759,10 @@
     {
       "id": "rafael-estevam",
       "nombre": "Rafael Estevam",
-      "division": "Flyweight",
+      "division": "Bantamweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": null
@@ -7738,7 +8772,7 @@
       "nombre": "Rafael Fiziev",
       "division": "Lightweight",
       "record": {
-        "ganadas": 7,
+        "ganadas": 8,
         "perdidas": 5,
         "empates": 0
       },
@@ -7750,7 +8784,7 @@
       "division": "Light Heavyweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "BR"
@@ -7760,8 +8794,8 @@
       "nombre": "Ramazan Temirov",
       "division": "Flyweight",
       "record": {
-        "ganadas": 2,
-        "perdidas": 0,
+        "ganadas": 3,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "UZ"
@@ -7772,7 +8806,7 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 5,
-        "perdidas": 4,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "US"
@@ -7786,7 +8820,7 @@
         "perdidas": 2,
         "empates": 0
       },
-      "pais": null
+      "pais": "US"
     },
     {
       "id": "randy-brown",
@@ -7794,7 +8828,7 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 14,
-        "perdidas": 7,
+        "perdidas": 9,
         "empates": 0
       },
       "pais": "JM"
@@ -7815,8 +8849,8 @@
       "nombre": "Raoni Barcelos",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 10,
-        "perdidas": 4,
+        "ganadas": 11,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "BR"
@@ -7848,7 +8882,7 @@
       "nombre": "Raul Rosas Jr.",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 7,
         "perdidas": 1,
         "empates": 0
       },
@@ -7857,10 +8891,10 @@
     {
       "id": "ravena-oliveira",
       "nombre": "Ravena Oliveira",
-      "division": "Women's Strawweight",
+      "division": "Women's Flyweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "BR"
@@ -7879,9 +8913,9 @@
     {
       "id": "regina-tarin",
       "nombre": "Regina Tarin",
-      "division": "Catch Weight",
+      "division": "Women's Flyweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 2,
         "perdidas": 0,
         "empates": 0
       },
@@ -7892,7 +8926,7 @@
       "nombre": "Rei Tsuruya",
       "division": "Flyweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 3,
         "perdidas": 1,
         "empates": 0
       },
@@ -7901,9 +8935,9 @@
     {
       "id": "reinier-de-ridder",
       "nombre": "Reinier de Ridder",
-      "division": "Middleweight",
+      "division": "Light Heavyweight",
       "record": {
-        "ganadas": 4,
+        "ganadas": 5,
         "perdidas": 2,
         "empates": 0
       },
@@ -7914,8 +8948,8 @@
       "nombre": "Renato Moicano",
       "division": "Lightweight",
       "record": {
-        "ganadas": 12,
-        "perdidas": 7,
+        "ganadas": 13,
+        "perdidas": 8,
         "empates": 0
       },
       "pais": "BR"
@@ -7943,6 +8977,17 @@
       "pais": null
     },
     {
+      "id": "richie-miranda",
+      "nombre": "Richie Miranda",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "US"
+    },
+    {
       "id": "ricky-glenn",
       "nombre": "Ricky Glenn",
       "division": "Welterweight",
@@ -7959,8 +9004,8 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 10,
-        "perdidas": 6,
-        "empates": 0
+        "perdidas": 7,
+        "empates": 1
       },
       "pais": "US"
     },
@@ -7992,7 +9037,7 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "JP"
@@ -8002,11 +9047,22 @@
       "nombre": "Rizvan Kuniev",
       "division": "Heavyweight",
       "record": {
+        "ganadas": 2,
+        "perdidas": 2,
+        "empates": 0
+      },
+      "pais": "RU"
+    },
+    {
+      "id": "rj-harris",
+      "nombre": "RJ Harris",
+      "division": "Heavyweight",
+      "record": {
         "ganadas": 1,
         "perdidas": 1,
         "empates": 0
       },
-      "pais": "RU"
+      "pais": "US"
     },
     {
       "id": "rob-font",
@@ -8035,7 +9091,7 @@
       "nombre": "Robelis Despaigne",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 2,
         "perdidas": 2,
         "empates": 0
       },
@@ -8047,7 +9103,7 @@
       "division": "Middleweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 1,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "PL"
@@ -8058,7 +9114,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "PL"
@@ -8068,7 +9124,7 @@
       "nombre": "Robert Valentin",
       "division": "Middleweight",
       "record": {
-        "ganadas": 0,
+        "ganadas": 2,
         "perdidas": 3,
         "empates": 0
       },
@@ -8077,9 +9133,9 @@
     {
       "id": "robert-whittaker",
       "nombre": "Robert Whittaker",
-      "division": "Middleweight",
+      "division": "Light Heavyweight",
       "record": {
-        "ganadas": 17,
+        "ganadas": 18,
         "perdidas": 7,
         "empates": 0
       },
@@ -8097,12 +9153,23 @@
       "pais": null
     },
     {
+      "id": "roberto-soldic",
+      "nombre": "Roberto Soldic",
+      "division": "Welterweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "HR"
+    },
+    {
       "id": "rodolfo-bellato",
       "nombre": "Rodolfo Bellato",
       "division": "Light Heavyweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 1
       },
       "pais": "BR"
@@ -8112,8 +9179,8 @@
       "nombre": "Rodolfo Vieira",
       "division": "Middleweight",
       "record": {
-        "ganadas": 6,
-        "perdidas": 4,
+        "ganadas": 7,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "BR"
@@ -8134,11 +9201,22 @@
       "nombre": "Rodrigo Sezinando",
       "division": "Welterweight",
       "record": {
-        "ganadas": 0,
+        "ganadas": 1,
         "perdidas": 1,
         "empates": 0
       },
       "pais": "BR"
+    },
+    {
+      "id": "rodrigo-vera",
+      "nombre": "Rodrigo Vera",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "PE"
     },
     {
       "id": "rolando-bedoya",
@@ -8154,10 +9232,10 @@
     {
       "id": "roman-dolidze",
       "nombre": "Roman Dolidze",
-      "division": "Middleweight",
+      "division": "Light Heavyweight",
       "record": {
         "ganadas": 9,
-        "perdidas": 5,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "GE"
@@ -8167,7 +9245,7 @@
       "nombre": "Roman Kopylov",
       "division": "Middleweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 9,
         "perdidas": 5,
         "empates": 0
       },
@@ -8189,7 +9267,7 @@
       "nombre": "Rongzhu",
       "division": "Lightweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 4,
         "perdidas": 3,
         "empates": 0
       },
@@ -8218,6 +9296,17 @@
       "pais": null
     },
     {
+      "id": "roque-conceicao",
+      "nombre": "Roque Conceicao",
+      "division": "Flyweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": null
+    },
+    {
       "id": "rose-namajunas",
       "nombre": "Rose Namajunas",
       "division": "Women's Flyweight",
@@ -8233,11 +9322,22 @@
       "nombre": "Ryan Gandra",
       "division": "Middleweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 3,
         "perdidas": 0,
         "empates": 0
       },
       "pais": "BR"
+    },
+    {
+      "id": "ryan-kuse",
+      "nombre": "Ryan Kuse",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "US"
     },
     {
       "id": "ryan-loder",
@@ -8255,8 +9355,8 @@
       "nombre": "Ryan Spann",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 9,
-        "perdidas": 6,
+        "ganadas": 10,
+        "perdidas": 7,
         "empates": 0
       },
       "pais": "US"
@@ -8284,6 +9384,17 @@
       "pais": null
     },
     {
+      "id": "salahdine-parnasse",
+      "nombre": "Salahdine Parnasse",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "FR"
+    },
+    {
       "id": "sam-hughes",
       "nombre": "Sam Hughes",
       "division": "Women's Strawweight",
@@ -8299,11 +9410,22 @@
       "nombre": "Sam Patterson",
       "division": "Welterweight",
       "record": {
-        "ganadas": 4,
+        "ganadas": 5,
         "perdidas": 2,
         "empates": 0
       },
       "pais": "GB"
+    },
+    {
+      "id": "samuel-sanches",
+      "nombre": "Samuel Sanches",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": null
     },
     {
       "id": "sangwook-kim",
@@ -8321,8 +9443,8 @@
       "nombre": "Santiago Luna",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 2,
-        "perdidas": 0,
+        "ganadas": 3,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "MX"
@@ -8333,7 +9455,7 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 12,
-        "perdidas": 8,
+        "perdidas": 9,
         "empates": 0
       },
       "pais": "AR"
@@ -8344,7 +9466,7 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "RU"
@@ -8354,8 +9476,19 @@
       "nombre": "Sean Brady",
       "division": "Welterweight",
       "record": {
-        "ganadas": 8,
+        "ganadas": 9,
         "perdidas": 2,
+        "empates": 0
+      },
+      "pais": "US"
+    },
+    {
+      "id": "sean-king-iii",
+      "nombre": "Sean King III",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
         "empates": 0
       },
       "pais": "US"
@@ -8365,7 +9498,7 @@
       "nombre": "Sean O'Malley",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 11,
+        "ganadas": 12,
         "perdidas": 3,
         "empates": 0
       },
@@ -8376,7 +9509,7 @@
       "nombre": "Sean Sharaf",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 0,
+        "ganadas": 1,
         "perdidas": 2,
         "empates": 0
       },
@@ -8387,7 +9520,7 @@
       "nombre": "Sean Strickland",
       "division": "Middleweight",
       "record": {
-        "ganadas": 17,
+        "ganadas": 18,
         "perdidas": 7,
         "empates": 0
       },
@@ -8398,7 +9531,7 @@
       "nombre": "Sean Woodson",
       "division": "Featherweight",
       "record": {
-        "ganadas": 7,
+        "ganadas": 8,
         "perdidas": 2,
         "empates": 1
       },
@@ -8418,10 +9551,10 @@
     {
       "id": "sedriques-dumas",
       "nombre": "Sedriques Dumas",
-      "division": "Middleweight",
+      "division": "Light Heavyweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 4,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "US"
@@ -8431,8 +9564,8 @@
       "nombre": "Seokhyeon Ko",
       "division": "Welterweight",
       "record": {
-        "ganadas": 2,
-        "perdidas": 0,
+        "ganadas": 3,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "KR"
@@ -8442,8 +9575,8 @@
       "nombre": "Sergei Pavlovich",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 8,
-        "perdidas": 3,
+        "ganadas": 9,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "RU"
@@ -8454,7 +9587,7 @@
       "division": "Heavyweight",
       "record": {
         "ganadas": 9,
-        "perdidas": 6,
+        "perdidas": 7,
         "empates": 0
       },
       "pais": "MD"
@@ -8508,11 +9641,22 @@
       "nombre": "Shamil Gaziev",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 3,
-        "perdidas": 2,
+        "ganadas": 4,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "BH"
+    },
+    {
+      "id": "shane-collins",
+      "nombre": "Shane Collins",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "US"
     },
     {
       "id": "shane-young",
@@ -8530,8 +9674,8 @@
       "nombre": "Shanelle Dyer",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 1,
-        "perdidas": 0,
+        "ganadas": 2,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "GB"
@@ -8552,7 +9696,7 @@
       "nombre": "Shara Magomedov",
       "division": "Middleweight",
       "record": {
-        "ganadas": 5,
+        "ganadas": 6,
         "perdidas": 1,
         "empates": 0
       },
@@ -8564,7 +9708,7 @@
       "division": "Women's Strawweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "IE"
@@ -8614,6 +9758,17 @@
       "pais": null
     },
     {
+      "id": "shoaib-yousaf",
+      "nombre": "Shoaib Yousaf",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": null
+    },
+    {
       "id": "sodiq-yusuff",
       "nombre": "Sodiq Yusuff",
       "division": "Lightweight",
@@ -8623,6 +9778,17 @@
         "empates": 0
       },
       "pais": null
+    },
+    {
+      "id": "sofia-montenegro",
+      "nombre": "Sofia Montenegro",
+      "division": "Women's Strawweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "AR"
     },
     {
       "id": "song-kenan",
@@ -8640,11 +9806,22 @@
       "nombre": "Song Yadong",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 11,
+        "ganadas": 13,
         "perdidas": 4,
         "empates": 1
       },
       "pais": "CN"
+    },
+    {
+      "id": "stan-dorsainvil",
+      "nombre": "Stan Dorsainvil",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "HT"
     },
     {
       "id": "stephanie-egger",
@@ -8662,7 +9839,7 @@
       "nombre": "Stephanie Luciano",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 3,
         "perdidas": 1,
         "empates": 0
       },
@@ -8673,7 +9850,7 @@
       "nombre": "Stephen Thompson",
       "division": "Welterweight",
       "record": {
-        "ganadas": 12,
+        "ganadas": 13,
         "perdidas": 9,
         "empates": 1
       },
@@ -8682,10 +9859,10 @@
     {
       "id": "steve-erceg",
       "nombre": "Steve Erceg",
-      "division": "Bantamweight",
+      "division": "Flyweight",
       "record": {
-        "ganadas": 4,
-        "perdidas": 3,
+        "ganadas": 5,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "AU"
@@ -8696,7 +9873,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "US"
@@ -8705,6 +9882,17 @@
       "id": "steven-asplund",
       "nombre": "Steven Asplund",
       "division": "Heavyweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "US"
+    },
+    {
+      "id": "steven-koslow",
+      "nombre": "Steven Koslow",
+      "division": "Bantamweight",
       "record": {
         "ganadas": 1,
         "perdidas": 1,
@@ -8740,7 +9928,7 @@
       "division": "Flyweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 2,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "AU"
@@ -8772,7 +9960,7 @@
       "nombre": "Sumudaerji",
       "division": "Flyweight",
       "record": {
-        "ganadas": 6,
+        "ganadas": 7,
         "perdidas": 4,
         "empates": 0
       },
@@ -8783,7 +9971,7 @@
       "nombre": "SuYoung You",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 4,
         "perdidas": 1,
         "empates": 0
       },
@@ -8795,7 +9983,7 @@
       "division": "Women's Strawweight",
       "record": {
         "ganadas": 7,
-        "perdidas": 3,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "BR"
@@ -8823,12 +10011,23 @@
       "pais": "RU"
     },
     {
+      "id": "tahir-abdullayev",
+      "nombre": "Tahir Abdullayev",
+      "division": "Welterweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "AZ"
+    },
+    {
       "id": "tai-tuivasa",
       "nombre": "Tai Tuivasa",
       "division": "Heavyweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 9,
+        "perdidas": 11,
         "empates": 0
       },
       "pais": "AU"
@@ -8847,10 +10046,10 @@
     {
       "id": "tainara-lisboa",
       "nombre": "Tainara Lisboa",
-      "division": "Women's Bantamweight",
+      "division": "Women's Flyweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "BR"
@@ -8882,8 +10081,8 @@
       "nombre": "Talita Alencar",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 3,
-        "perdidas": 1,
+        "ganadas": 4,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "BR"
@@ -8893,8 +10092,8 @@
       "nombre": "Tallison Teixeira",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 2,
-        "perdidas": 1,
+        "ganadas": 3,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "BR"
@@ -8913,10 +10112,10 @@
     {
       "id": "tanner-boser",
       "nombre": "Tanner Boser",
-      "division": "Light Heavyweight",
+      "division": "Heavyweight",
       "record": {
-        "ganadas": 5,
-        "perdidas": 5,
+        "ganadas": 6,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "CA"
@@ -8926,7 +10125,7 @@
       "nombre": "Tatiana Suarez",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 8,
+        "ganadas": 10,
         "perdidas": 1,
         "empates": 0
       },
@@ -8938,7 +10137,7 @@
       "division": "Flyweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "JP"
@@ -8977,12 +10176,23 @@
       "pais": null
     },
     {
+      "id": "terrance-chatman",
+      "nombre": "Terrance Chatman",
+      "division": "Heavyweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "US"
+    },
+    {
       "id": "terrance-mckinney",
       "nombre": "Terrance McKinney",
       "division": "Lightweight",
       "record": {
-        "ganadas": 7,
-        "perdidas": 5,
+        "ganadas": 9,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "US"
@@ -9004,10 +10214,21 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 4,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": null
+    },
+    {
+      "id": "theodor-berggren",
+      "nombre": "Theodor Berggren",
+      "division": "Welterweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 2,
+        "empates": 0
+      },
+      "pais": "SE"
     },
     {
       "id": "thiago-moises",
@@ -9015,7 +10236,7 @@
       "division": "Lightweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 7,
+        "perdidas": 8,
         "empates": 0
       },
       "pais": null
@@ -9025,8 +10246,8 @@
       "nombre": "Thomas Petersen",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 2,
-        "perdidas": 3,
+        "ganadas": 4,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "US"
@@ -9034,10 +10255,10 @@
     {
       "id": "tim-elliott",
       "nombre": "Tim Elliott",
-      "division": "Flyweight",
+      "division": "Catch Weight",
       "record": {
-        "ganadas": 10,
-        "perdidas": 11,
+        "ganadas": 11,
+        "perdidas": 12,
         "empates": 0
       },
       "pais": "US"
@@ -9058,11 +10279,22 @@
       "nombre": "Timmy Cuamba",
       "division": "Bantamweight",
       "record": {
-        "ganadas": 2,
-        "perdidas": 2,
+        "ganadas": 3,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "US"
+    },
+    {
+      "id": "tina-black",
+      "nombre": "Tina Black",
+      "division": "Women's Strawweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "BR"
     },
     {
       "id": "tj-brown",
@@ -9080,7 +10312,7 @@
       "nombre": "Tofiq Musayev",
       "division": "Lightweight",
       "record": {
-        "ganadas": 0,
+        "ganadas": 2,
         "perdidas": 1,
         "empates": 0
       },
@@ -9102,11 +10334,33 @@
       "nombre": "Tom Nolan",
       "division": "Lightweight",
       "record": {
-        "ganadas": 4,
+        "ganadas": 6,
         "perdidas": 1,
         "empates": 0
       },
       "pais": "AU"
+    },
+    {
+      "id": "tommy-gantt",
+      "nombre": "Tommy Gantt",
+      "division": "Lightweight",
+      "record": {
+        "ganadas": 2,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "US"
+    },
+    {
+      "id": "tommy-mcmillen",
+      "nombre": "Tommy McMillen",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 3,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": "US"
     },
     {
       "id": "tony-ferguson",
@@ -9150,7 +10404,7 @@
         "perdidas": 3,
         "empates": 0
       },
-      "pais": null
+      "pais": "JP"
     },
     {
       "id": "tracy-cortez",
@@ -9158,7 +10412,7 @@
       "division": "Women's Flyweight",
       "record": {
         "ganadas": 6,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "US"
@@ -9168,7 +10422,7 @@
       "nombre": "Tresean Gore",
       "division": "Middleweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 4,
         "perdidas": 4,
         "empates": 0
       },
@@ -9210,10 +10464,10 @@
     {
       "id": "trevor-peek",
       "nombre": "Trevor Peek",
-      "division": "Lightweight",
+      "division": "Featherweight",
       "record": {
         "ganadas": 2,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "US"
@@ -9257,7 +10511,7 @@
       "division": "Light Heavyweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 2,
+        "perdidas": 3,
         "empates": 0
       },
       "pais": "GB"
@@ -9267,7 +10521,7 @@
       "nombre": "Ty Miller",
       "division": "Welterweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 2,
         "perdidas": 0,
         "empates": 0
       },
@@ -9278,8 +10532,8 @@
       "nombre": "Tyrell Fortune",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 0,
-        "perdidas": 0,
+        "ganadas": 1,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "US"
@@ -9312,7 +10566,7 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "RU"
@@ -9322,7 +10576,7 @@
       "nombre": "Uran Satybaldiev",
       "division": "Light Heavyweight",
       "record": {
-        "ganadas": 1,
+        "ganadas": 2,
         "perdidas": 1,
         "empates": 0
       },
@@ -9333,9 +10587,9 @@
       "nombre": "Uros Medic",
       "division": "Welterweight",
       "record": {
-        "ganadas": 7,
+        "ganadas": 8,
         "perdidas": 3,
-        "empates": 0
+        "empates": 1
       },
       "pais": "RS"
     },
@@ -9366,7 +10620,7 @@
       "nombre": "Valter Walker",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 4,
+        "ganadas": 5,
         "perdidas": 1,
         "empates": 0
       },
@@ -9375,10 +10629,10 @@
     {
       "id": "vanessa-demopoulos",
       "nombre": "Vanessa Demopoulos",
-      "division": "Women's Flyweight",
+      "division": "Women's Strawweight",
       "record": {
         "ganadas": 5,
-        "perdidas": 5,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "US"
@@ -9408,10 +10662,10 @@
     {
       "id": "vicente-luque",
       "nombre": "Vicente Luque",
-      "division": "Welterweight",
+      "division": "Middleweight",
       "record": {
-        "ganadas": 16,
-        "perdidas": 8,
+        "ganadas": 17,
+        "perdidas": 9,
         "empates": 0
       },
       "pais": "BR"
@@ -9461,6 +10715,17 @@
       "pais": null
     },
     {
+      "id": "victor-valenzuela",
+      "nombre": "Victor Valenzuela",
+      "division": "Welterweight",
+      "record": {
+        "ganadas": 1,
+        "perdidas": 0,
+        "empates": 0
+      },
+      "pais": null
+    },
+    {
       "id": "victoria-leonardo",
       "nombre": "Victoria Leonardo",
       "division": "Women's Flyweight",
@@ -9499,7 +10764,7 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 8,
+        "perdidas": 9,
         "empates": 0
       },
       "pais": "US"
@@ -9507,9 +10772,9 @@
     {
       "id": "vinicius-oliveira",
       "nombre": "Vinicius Oliveira",
-      "division": "Bantamweight",
+      "division": "Featherweight",
       "record": {
-        "ganadas": 4,
+        "ganadas": 5,
         "perdidas": 1,
         "empates": 0
       },
@@ -9531,8 +10796,8 @@
       "nombre": "Virna Jandiroba",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 8,
-        "perdidas": 4,
+        "ganadas": 9,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "BR"
@@ -9542,7 +10807,7 @@
       "nombre": "Vitor Petrino",
       "division": "Heavyweight",
       "record": {
-        "ganadas": 7,
+        "ganadas": 8,
         "perdidas": 2,
         "empates": 0
       },
@@ -9558,6 +10823,17 @@
         "empates": 0
       },
       "pais": null
+    },
+    {
+      "id": "vlasto-cepo",
+      "nombre": "Vlasto Cepo",
+      "division": "Middleweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "SK"
     },
     {
       "id": "volkan-oezdemir",
@@ -9576,7 +10852,7 @@
       "division": "Heavyweight",
       "record": {
         "ganadas": 10,
-        "perdidas": 2,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "DO"
@@ -9584,10 +10860,10 @@
     {
       "id": "wang-cong",
       "nombre": "Wang Cong",
-      "division": "Catch Weight",
+      "division": "Women's Flyweight",
       "record": {
-        "ganadas": 4,
-        "perdidas": 1,
+        "ganadas": 5,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "CN"
@@ -9609,7 +10885,7 @@
       "division": "Welterweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 6,
+        "perdidas": 7,
         "empates": 0
       },
       "pais": "BR"
@@ -9619,8 +10895,8 @@
       "nombre": "Wes Schultz",
       "division": "Middleweight",
       "record": {
-        "ganadas": 0,
-        "perdidas": 1,
+        "ganadas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "US"
@@ -9642,7 +10918,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 5,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "FR"
@@ -9664,7 +10940,18 @@
       "division": "Bantamweight",
       "record": {
         "ganadas": 1,
-        "perdidas": 3,
+        "perdidas": 4,
+        "empates": 0
+      },
+      "pais": "CN"
+    },
+    {
+      "id": "xiong-jingnan",
+      "nombre": "Xiong Jingnan",
+      "division": "Women's Strawweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "CN"
@@ -9674,7 +10961,7 @@
       "nombre": "Yadier del Valle",
       "division": "Featherweight",
       "record": {
-        "ganadas": 2,
+        "ganadas": 3,
         "perdidas": 1,
         "empates": 0
       },
@@ -9697,7 +10984,7 @@
       "division": "Women's Strawweight",
       "record": {
         "ganadas": 9,
-        "perdidas": 4,
+        "perdidas": 5,
         "empates": 0
       },
       "pais": "CN"
@@ -9708,7 +10995,7 @@
       "division": "Women's Bantamweight",
       "record": {
         "ganadas": 7,
-        "perdidas": 5,
+        "perdidas": 6,
         "empates": 0
       },
       "pais": "RU"
@@ -9740,8 +11027,8 @@
       "nombre": "Yaroslav Amosov",
       "division": "Welterweight",
       "record": {
-        "ganadas": 1,
-        "perdidas": 0,
+        "ganadas": 2,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "UA"
@@ -9751,11 +11038,22 @@
       "nombre": "Yazmin Jauregui",
       "division": "Women's Strawweight",
       "record": {
-        "ganadas": 3,
+        "ganadas": 4,
         "perdidas": 2,
         "empates": 0
       },
       "pais": "MX"
+    },
+    {
+      "id": "yisak-lee",
+      "nombre": "YiSak Lee",
+      "division": "Middleweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
+        "empates": 0
+      },
+      "pais": "KR"
     },
     {
       "id": "yizha",
@@ -9784,8 +11082,8 @@
       "nombre": "Yousri Belgaroui",
       "division": "Middleweight",
       "record": {
-        "ganadas": 1,
-        "perdidas": 0,
+        "ganadas": 3,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "NL"
@@ -9796,7 +11094,7 @@
       "division": "Featherweight",
       "record": {
         "ganadas": 8,
-        "perdidas": 3,
+        "perdidas": 4,
         "empates": 1
       },
       "pais": "MA"
@@ -9807,7 +11105,7 @@
       "division": "Women's Flyweight",
       "record": {
         "ganadas": 0,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": null
@@ -9839,8 +11137,8 @@
       "nombre": "Zach Reese",
       "division": "Middleweight",
       "record": {
-        "ganadas": 4,
-        "perdidas": 3,
+        "ganadas": 5,
+        "perdidas": 4,
         "empates": 0
       },
       "pais": "US"
@@ -9895,7 +11193,7 @@
       "division": "Light Heavyweight",
       "record": {
         "ganadas": 3,
-        "perdidas": 1,
+        "perdidas": 2,
         "empates": 0
       },
       "pais": "CN"
@@ -9907,6 +11205,17 @@
       "record": {
         "ganadas": 10,
         "perdidas": 3,
+        "empates": 0
+      },
+      "pais": "CN"
+    },
+    {
+      "id": "zhu-kangjie",
+      "nombre": "Zhu Kangjie",
+      "division": "Featherweight",
+      "record": {
+        "ganadas": 0,
+        "perdidas": 1,
         "empates": 0
       },
       "pais": "CN"
