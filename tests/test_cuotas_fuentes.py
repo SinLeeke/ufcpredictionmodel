@@ -136,9 +136,7 @@ class PolymarketPrueba(BaseCuotas):
                     "spreads": _Resp(datos={"ta": "0.02", "tb": "0.02"}),
                     "prices-history": _Resp(datos={"history": [{"t": 1790474425, "p": 0.6}]})}[ruta]
         llamadas = []
-        with self._rutas(resp, llamadas), mock.patch("src.cuotas.fuentes.polymarket.PAUSA", 0), \
-                mock.patch("src.cuotas.fuentes.polymarket.time.time",
-                           return_value=1791400000.0):     # 2026-10-08: la pelea está cerca
+        with self._rutas(resp, llamadas), mock.patch("src.cuotas.fuentes.polymarket.PAUSA", 0):
             crudas = Polymarket().obtener()
         self.assertEqual(len(crudas), 1)
         c = crudas[0]

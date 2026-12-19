@@ -1,0 +1,391 @@
+/* ==========================================================================
+   CAPA 4 — "PROGRAMA DE MANO" (W19, docs/direccion-visual.md)
+   Una sola familia (Archivo variable) estirada a los dos extremos: nombres ultracondensados
+   (wdth 62, 900) contra rótulos expandidos (wdth 112). Lo destacado va en hoja de papel
+   hueso con tinta negra; el resto sigue en tinta de noche. Banderas planas 3:2 sin sombra.
+   Se carga al final: solo pisa tokens y piezas, no reescribe las capas anteriores.
+   ========================================================================== */
+
+:root {
+  --fondo: #0b0a09;
+  --superficie: #141210;
+  --superficie-2: #1d1a17;
+  --regla: #34302b;
+  --regla-fuerte: #57504a;
+  --acento: #d20a11;
+  --acento-vivo: #ec1c24;
+  --papel: #eee7da; /* hoja del programa: solo bloques destacados */
+  --papel-2: #e2d9c8;
+  --tinta: #13110f; /* 15,6:1 sobre --papel */
+  --tinta-2: #4a4239; /* 8,1:1 sobre --papel */
+  --roja-noche: #3b100c;
+  --azul-noche: #0d1d3f;
+  --velo: 11 10 9; /* canales del velo: el tema claro lo cambia a papel */
+  --luz: 242 236 225;
+  --f-titular: 'Archivo Variable', 'Arial Narrow', sans-serif;
+  --ancho-cartel: 62%;
+  --ancho-rotulo: 112%;
+}
+
+/* ---------- Tipografía: condensado para nombres, expandido para rótulos ---------- */
+h1, h2, h3, h4, .marca, .ev-titulo, .lat-nav a, .ahora-estelar, .ahora-cuenta, .lat-cuenta, .ctx-esq, .ctx-fav b,
+.lb-dato, .lb-comp-par b, .iniciales, .mc-fav, .mc-que b, .fp-seccion-titulo, .fp-nombre, .fp-rango, .fp-division,
+.fp-vs, .fila-frente .valor, .fila-sola .valor, .portada-dato b, .esquina-nombre, .bloque > h2, .bloque > h3, .par b,
+.cara-cifra, .falta-titulo, .cara-vs, .cifra b, .historial-fila .r, .cart-cabeza h3, .cart-peleas li > span:first-child,
+.tp-puesto, .tp-ini, .puesto, .hist-resumen b, .hist-nombre b, .hist-cifra b, .hist-frase, .hist-peleador, .hist-vs,
+.cuota-ref-par b, .parlay-opcion b, .parlay-monto input, .parlay-cifras dd {
+  font-stretch: var(--ancho-cartel);
+  font-variation-settings: normal;
+  letter-spacing: 0;
+}
+h1, h2, .seccion-titulo, .esquina-nombre, .plano-titular { font-weight: 900; }
+
+.etiqueta, .lb-titulo, .boton .rotulo, .chip, .fp-seccion-titulo, .tp-subtitulo, .cinturon, .sello-debut,
+.portada-sello, .que-significa summary {
+  font-stretch: var(--ancho-rotulo);
+  font-variation-settings: normal;
+}
+
+/* ---------- Bandera estilo transmisión: plana, 3:2, a la línea media del nombre ---------- */
+.bandera {
+  display: inline-block;
+  height: 0.8em;
+  min-height: 11px;
+  max-height: 24px;
+  width: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  vertical-align: middle;
+  margin: 0 0 0 0.45em;
+  position: relative;
+  top: -0.05em;
+  border-radius: 0;
+  box-shadow: none;
+  flex: none;
+}
+.letras + .bandera { margin-left: 0.32em; }
+.esquina-nombre .bandera { height: 0.62em; }
+
+/* ---------- Ficha de peleador sin foto (Perfil y cada esquina del cara a cara) ---------- */
+.ficha {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  container-type: inline-size;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 20px clamp(20px, 3vw, 44px);
+  min-height: clamp(240px, 28vw, 340px);
+  padding: clamp(18px, 2.6vw, 34px);
+  background: var(--superficie);
+  border-top: 5px solid var(--hueso);
+  text-align: left;
+}
+.ficha[data-lado='roja'] { border-top-color: var(--roja); }
+.ficha[data-lado='azul'] { border-top-color: var(--azul); }
+.ficha[data-oro] { border-top-color: var(--oro); }
+.ficha[data-con-pais='false'][data-lado='roja'] { background: var(--roja-noche); }
+.ficha[data-con-pais='false'][data-lado='azul'] { background: var(--azul-noche); }
+.ficha-fondo {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.5;
+  filter: saturate(0.7);
+}
+/* el velo deja ver la bandera arriba y se apaga hacia el texto y hacia abajo */
+.ficha[data-con-pais='true']::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, rgb(var(--velo) / 0.25) 0%, rgb(var(--velo) / 0.78) 52%, var(--fondo) 100%),
+    linear-gradient(90deg, rgb(var(--velo) / 0.55) 0%, rgb(var(--velo) / 0.2) 70%);
+}
+.ficha-id { flex: 1 1 300px; min-width: 0; }
+.ficha-nombre {
+  display: block;
+  margin: 0;
+  color: var(--hueso);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: var(--f-titular);
+  line-height: 0.86;
+  overflow-wrap: anywhere;
+}
+a.ficha-nombre:hover .ficha-apellido { text-decoration: underline; text-decoration-thickness: 0.06em; text-underline-offset: 0.08em; }
+.ficha-pila {
+  display: block;
+  margin-bottom: 0.18em;
+  font-size: clamp(1rem, 4.2cqi, 1.5rem);
+  font-weight: 600;
+  font-stretch: var(--ancho-rotulo);
+  letter-spacing: 0.04em;
+  color: var(--texto-2);
+}
+.ficha-apellido {
+  display: block;
+  font-size: clamp(2.6rem, 13cqi, 6.75rem);
+  font-weight: 900;
+  font-stretch: var(--ancho-cartel);
+}
+.ficha-linea {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 0;
+  margin: 14px 0 0;
+  font-size: var(--t-xs);
+  font-weight: 700;
+  font-stretch: var(--ancho-rotulo);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+.ficha-linea .bandera { height: 14px; margin: 0 10px 0 0; top: 0; }
+.ficha .perfil-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.ficha-datos {
+  flex: 0 1 auto;
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding-left: 20px;
+  border-left: 2px solid var(--regla-fuerte);
+}
+.ficha-datos > div { display: grid; gap: 3px; }
+.ficha-datos dt {
+  font-size: var(--t-2xs);
+  font-weight: 700;
+  font-stretch: var(--ancho-rotulo);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--apagado);
+}
+.ficha-datos dd {
+  margin: 0;
+  font-family: var(--f-titular);
+  font-size: 1.375rem;
+  font-weight: 800;
+  font-stretch: 75%;
+  line-height: 1;
+  color: var(--hueso);
+  font-variant-numeric: tabular-nums;
+}
+/* angosto (móvil, o una esquina del cara a cara): los datos bajan en grilla de 2 */
+@container (max-width: 560px) {
+  .ficha-datos {
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 16px;
+    padding: 14px 0 0;
+    border-left: 0;
+    border-top: 2px solid var(--regla-fuerte);
+  }
+}
+
+/* Perfil: la ficha ocupa toda la cabecera */
+.perfil-cabeza { display: block; padding: 0; border: 0; background: none; }
+.perfil-cabeza .perfil-titulo { margin-top: 16px; }
+.perfil-cabeza .perfil-titulo:empty { display: none; }
+
+/* Cara a cara: cada esquina es una ficha con el filo de su color; la azul se lee en espejo */
+.cara { align-items: stretch; }
+.cara > .esquina { display: block; padding: 0; min-width: 0; width: 100%; align-self: stretch; justify-self: stretch; justify-items: stretch; }
+.cara .ficha { height: 100%; min-height: 0; padding: clamp(16px, 2vw, 26px); }
+.cara .ficha-apellido { font-size: clamp(2.2rem, 15cqi, 4.75rem); }
+.cara .ficha[data-lado='azul'] { flex-direction: row-reverse; text-align: right; }
+.cara .ficha[data-lado='azul'] .ficha-linea,
+.cara .ficha[data-lado='azul'] .perfil-meta { justify-content: flex-end; }
+.cara .ficha[data-lado='azul'] .ficha-datos { padding: 0 20px 0 0; border-left: 0; border-right: 2px solid var(--regla-fuerte); }
+.cara .ficha[data-lado='azul'][data-con-pais='true']::before {
+  background:
+    linear-gradient(180deg, rgb(var(--velo) / 0.25) 0%, rgb(var(--velo) / 0.78) 52%, var(--fondo) 100%),
+    linear-gradient(270deg, rgb(var(--velo) / 0.55) 0%, rgb(var(--velo) / 0.2) 70%);
+}
+@container (max-width: 560px) {
+  .cara .ficha[data-lado='azul'] .ficha-datos { padding: 14px 0 0; border-right: 0; }
+}
+
+/* ---------- Destacado: campeón o #1, en hoja de papel ---------- */
+.destacado {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: 'rot rot' 'nom rec';
+  align-items: end;
+  gap: 10px 16px;
+  margin: 0 0 14px;
+  padding: 16px 18px 18px;
+  background: var(--papel);
+  color: var(--tinta);
+  border-top: 6px solid var(--tinta);
+  text-decoration: none;
+  transition: background-color var(--dur-rapida) var(--salida), transform var(--dur-rapida) var(--salida);
+}
+.destacado[data-oro='campeon'] { border-top-color: var(--oro); }
+.destacado[data-oro='interino'] { border-top: 6px double var(--oro); }
+a.destacado:hover { background: var(--papel-luz, #f8f3ea); transform: translateY(-2px); }
+a.destacado:active { transform: translateY(0) scale(0.995); }
+a.destacado:focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; }
+.dest-rotulo {
+  grid-area: rot;
+  justify-self: start;
+  padding: 3px 8px 2px;
+  background: var(--tinta);
+  color: var(--papel);
+  font-size: var(--t-2xs);
+  font-weight: 800;
+  font-stretch: var(--ancho-rotulo);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.destacado[data-oro] .dest-rotulo { background: var(--oro); color: var(--oro-tinta); }
+.dest-nombre { grid-area: nom; min-width: 0; text-transform: uppercase; line-height: 0.86; font-family: var(--f-titular); }
+.dest-nombre .ficha-pila { color: var(--tinta-2); font-size: clamp(0.8125rem, 4.5cqi, 1.125rem); }
+.dest-nombre .ficha-apellido { font-size: clamp(1.75rem, 11cqi, 4rem); overflow-wrap: anywhere; }
+.dest-record {
+  grid-area: rec;
+  display: grid;
+  justify-items: end;
+  font-family: var(--f-titular);
+  font-size: clamp(1.375rem, 7cqi, 2.25rem);
+  font-weight: 800;
+  font-stretch: 75%;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.dest-record small {
+  font-family: var(--f-texto);
+  font-size: var(--t-2xs);
+  font-weight: 700;
+  font-stretch: var(--ancho-rotulo);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--tinta-2);
+}
+
+/* ---------- Héroe con video: rojo a la izquierda, azul a la derecha, titular en el centro oscuro ---------- */
+.heroe-fondo {
+  position: sticky;
+  top: 0;
+  z-index: 0;
+  height: 100vh;
+  height: 100svh;
+  margin-bottom: -100vh;
+  margin-bottom: -100svh;
+  overflow: hidden;
+  background: var(--fondo);
+  transition: opacity 420ms var(--salida), visibility 0s linear 0s;
+}
+.heroe-fondo video,
+.heroe-fondo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* velo para AA: el titular y el pie van abajo a la izquierda, donde el velo es más denso */
+.heroe-fondo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgb(var(--velo) / 0.5) 0%, rgb(var(--velo) / 0.18) 30%, rgb(var(--velo) / 0.72) 62%, rgb(var(--velo) / 0.96) 100%),
+    linear-gradient(90deg, rgb(var(--velo) / 0.55) 0%, rgb(var(--velo) / 0) 60%);
+}
+.portada[data-heroe='false'] .heroe-fondo { opacity: 0; visibility: hidden; transition: opacity 420ms var(--salida), visibility 0s linear 420ms; }
+.lienzo[data-pausada] { visibility: hidden; }
+
+.portada-duelo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 720px;
+  margin: 18px 0 20px;
+}
+.portada-duelo > div { min-width: 0; padding: 10px 16px 0 0; border-top: 3px solid var(--roja); }
+.portada-duelo > div[data-lado='azul'] { padding: 10px 0 0 16px; border-top-color: var(--azul); }
+.portada-duelo dt {
+  font-family: var(--f-titular);
+  font-size: clamp(1.125rem, 1.8vw, 1.5rem);
+  font-weight: 900;
+  font-stretch: var(--ancho-cartel);
+  text-transform: uppercase;
+  line-height: 1;
+  color: var(--hueso);
+}
+.portada-duelo dd {
+  margin: 6px 0 0;
+  font-size: var(--t-xs);
+  font-weight: 700;
+  font-stretch: var(--ancho-rotulo);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+.portada h1 { line-height: 0.84; }
+
+/* ---------- Listas: la bandera nunca empuja ni corta ---------- */
+.fp-nombre, .tp-nombre, .res-nombre, .ranking a, .lb-apiladas a, .ahora-estelar { overflow-wrap: anywhere; }
+.ranking a .bandera, .lateral .bandera, .res-nombre .bandera { height: 12px; }
+.fp-lado { grid-template-columns: minmax(0, 1fr) !important; }
+.marcador-barra { overflow-x: clip; overflow-clip-margin: 0; }
+
+/* ---------- Parlay: lo común es "sin cuota aún", y se ve como un estado, no como un error ---------- */
+.parlay-peleas { padding: 0; margin: 0; gap: 12px; }
+.bloque > .parlay-sin-titulo {
+  margin: 26px 0 8px;
+  font-family: var(--f-texto);
+  font-size: var(--t-xs);
+  font-weight: 700;
+  font-stretch: var(--ancho-rotulo);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--apagado);
+}
+.parlay-sincuota { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.parlay-sincuota li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 8px 0;
+  border-top: 1px solid var(--regla);
+  color: var(--texto-2);
+  font-size: var(--t-s);
+}
+.parlay-sincuota li > span:last-child { text-align: right; }
+.parlay-sincuota .vs { color: var(--apagado); font-size: var(--t-xs); text-transform: uppercase; }
+.parlay-sincuota .c-roja, .parlay-sincuota .c-azul { border: 0; padding: 0; color: var(--texto-2); }
+.parlay-cuerpo[data-vacio] .parlay-resumen { align-self: start; }
+.parlay-opcion .parlay-nombre { overflow-wrap: anywhere; }
+
+/* ---------- Móvil (375 px primero) ---------- */
+@media (max-width: 760px) {
+  .portada h1 { max-width: none; }
+  .portada-duelo { margin: 14px 0 16px; }
+  .ficha { min-height: 0; padding: 18px 16px 20px; }
+  .ficha-apellido { font-size: clamp(2.6rem, 15cqi, 4rem); }
+  .cara { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'r' 'm' 'a'; padding: 0; gap: 0; }
+  .cara .ficha[data-lado='azul'] { flex-direction: row; text-align: left; }
+  .cara .ficha[data-lado='azul'] .ficha-linea,
+  .cara .ficha[data-lado='azul'] .perfil-meta { justify-content: flex-start; }
+  .cara-medidor { width: auto; padding: 18px 16px; }
+  .cara-columna { display: none; }
+  .destacado { padding: 14px 14px 16px; }
+  /* el par de una pelea queda lado a lado, al alcance del pulgar: nombre arriba, cuota grande abajo */
+  .parlay-peleas > li { grid-template-columns: 1fr 1fr; }
+  .parlay-opcion,
+  .parlay-opcion[data-lado='azul'] { min-height: 76px; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 6px; text-align: left; }
+  .parlay-opcion[data-lado='azul'] { align-items: flex-end; text-align: right; }
+  .parlay-opcion b { font-size: 1.75rem; }
+  .cara-medidor { grid-template-columns: minmax(0, 1fr); justify-items: start; }
+  .parlay-sincuota li { grid-template-columns: minmax(0, 1fr); gap: 2px; padding: 10px 0; }
+  .parlay-sincuota li > span:last-child { text-align: left; }
+  /* la barra inferior no tapa el final de la página */
+  main { padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heroe-fondo, .destacado { transition: none; }
+}

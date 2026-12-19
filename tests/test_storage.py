@@ -41,6 +41,15 @@ class SQLite(unittest.TestCase):
             count = con.execute(f'SELECT COUNT(*) FROM "{DB._table_name(self.csv)}" WHERE fighter=?', ("Mike Davis",)).fetchone()[0]
         self.assertEqual(count, 2)  # BINARY: nada de homónimos ni NOCASE.
 
+    def test_texto_vacio_con_esquema_str_de_pandas3_sigue_vacio(self):
+        DB.to_csv(pd.DataFrame({"winner": ["Grasso", None]}), self.csv, index=False)
+        with DB.connect() as con:
+            con.execute("UPDATE _resources SET schema_json=? WHERE path=?",
+                        (json.dumps([["winner", "str"]]), DB.key(self.csv)))
+        winner = DB.read_csv(self.csv).winner
+        self.assertEqual(winner[0], "Grasso")
+        self.assertTrue(pd.isna(winner[1]))  # no el texto "None"
+
     def test_nunca_lee_el_csv_original_ni_lo_sobrescribe(self):
         self.csv.write_bytes(b"x\r\n7\r\n")
         DB.write_csv_bytes(self.csv, self.csv.read_bytes())

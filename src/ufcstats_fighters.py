@@ -79,6 +79,11 @@ def build() -> pd.DataFrame:
         fetch_many(pendientes, guardar, label="fichas")
         DB.write_text(FIGHTERS_CACHE, json.dumps(cache, ensure_ascii=False), encoding="utf-8")
 
+    return escribir_csv(cache)
+
+
+def escribir_csv(cache: dict) -> pd.DataFrame:
+    """Arma ufcstats_bio.csv desde el caché de fichas (sin red)."""
     df = pd.DataFrame(list(cache.values()))
     df = df[df["name"].astype(str).str.len() > 0].copy()
     df["dob"] = pd.to_datetime(df["dob"], format="mixed", errors="coerce")

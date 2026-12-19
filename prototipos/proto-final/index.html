@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arena · estimaciones de la noche</title>
+    <meta name="description" content="Estimaciones de cada pelea de la cartelera: el modelo mezclado con el mercado. Acierta cerca de dos de cada tres y no le gana al mercado." />
+    <meta name="theme-color" content="#0b0a09" />
+    <script>
+      // Preferencias de accesibilidad antes del primer pintado (sin parpadeo). null = lo que diga el sistema.
+      ;(function () {
+        var sis = window.matchMedia.bind(window)
+        var p = {}
+        try { p = JSON.parse(localStorage.getItem('arena:a11y') || '{}') || {} } catch (e) {}
+        // La preferencia de movimiento del usuario manda sobre la del sistema para todo el código que
+        // consulta prefers-reduced-motion (GSAP, Lenis, la jaula, el video): se reescribe la consulta.
+        window.matchMedia = function (q) {
+          var m = p.movimiento
+          if (m === true || m === false) {
+            q = String(q)
+              .replace(/\(\s*prefers-reduced-motion\s*:\s*reduce\s*\)/g, m ? '(min-width: 0px)' : '(max-width: 0px)')
+              .replace(/\(\s*prefers-reduced-motion\s*:\s*no-preference\s*\)/g, m ? '(max-width: 0px)' : '(min-width: 0px)')
+          }
+          return sis(q)
+        }
+        window.aplicarPreferencias = function (n) {
+          p = n || {}
+          var h = document.documentElement
+          var claro = p.tema === 'claro' || (p.tema !== 'oscuro' && sis('(prefers-color-scheme: light)').matches)
+          var alto = p.contraste == null ? sis('(prefers-contrast: more)').matches : !!p.contraste
+          var quieto = p.movimiento == null ? sis('(prefers-reduced-motion: reduce)').matches : !!p.movimiento
+          h.dataset.tema = claro ? 'claro' : 'oscuro'
+          h.style.colorScheme = claro ? 'light' : 'dark'
+          h.dataset.contraste = alto ? 'alto' : 'normal'
+          h.dataset.movimiento = quieto ? 'reducido' : 'normal'
+          h.dataset.subrayar = p.subrayar ? 'si' : 'no'
+          h.style.fontSize = (p.texto === 115 || p.texto === 130 ? p.texto : 100) + '%'
+          var meta = document.querySelector('meta[name="theme-color"]')
+          if (meta) meta.setAttribute('content', claro ? '#efe8dc' : '#0b0a09')
+          return p
+        }
+        window.aplicarPreferencias(p)
+        sis('(prefers-color-scheme: light)').addEventListener('change', function () { window.aplicarPreferencias(p) })
+        sis('(prefers-contrast: more)').addEventListener('change', function () { window.aplicarPreferencias(p) })
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

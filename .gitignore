@@ -80,3 +80,10 @@ CLAUDE.md
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Orquestación de agentes: worktrees, traspasos, logs y mediciones son locales.
+# El cerebro (.orquestar/cerebro.md) y las reglas sí se versionan.
+.orquestar/tareas/
+.orquestar/logs/
+.orquestar/ola/
+.orquestar/medicion/

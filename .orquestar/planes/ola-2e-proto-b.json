@@ -1,0 +1,53 @@
+{
+  "compartir": [
+    "prototipos/proto-b/node_modules"
+  ],
+  "pasos": [
+    {
+      "id": "proto-b-carbon",
+      "rol": "builder",
+      "dificultad": "diseno",
+      "modelo": "antigravity:gemini-4-carbon-high",
+      "archivos": [
+        "prototipos/proto-b/.gitignore",
+        "prototipos/proto-b/.oxlintrc.json",
+        "prototipos/proto-b/TRASPASO.md",
+        "prototipos/proto-b/capturas/buscador-1440.png",
+        "prototipos/proto-b/capturas/buscador-375.png",
+        "prototipos/proto-b/capturas/cara-a-cara-1440.png",
+        "prototipos/proto-b/capturas/cara-a-cara-375.png",
+        "prototipos/proto-b/capturas/cartelera-1440.png",
+        "prototipos/proto-b/capturas/cartelera-375.png",
+        "prototipos/proto-b/capturas/perfil-1440.png",
+        "prototipos/proto-b/capturas/perfil-375.png",
+        "prototipos/proto-b/capturas/portada-1440.png",
+        "prototipos/proto-b/capturas/portada-375.png",
+        "prototipos/proto-b/capturas/recorrido.webm",
+        "prototipos/proto-b/ficha.md",
+        "prototipos/proto-b/index.html",
+        "prototipos/proto-b/package.json",
+        "prototipos/proto-b/public/datos/buscador.json",
+        "prototipos/proto-b/public/datos/evento.json",
+        "prototipos/proto-b/public/datos/peleadores.json",
+        "prototipos/proto-b/public/favicon.svg",
+        "prototipos/proto-b/src/App.tsx",
+        "prototipos/proto-b/src/componentes/Buscador.tsx",
+        "prototipos/proto-b/src/componentes/CaraACara.tsx",
+        "prototipos/proto-b/src/componentes/Perfil.tsx",
+        "prototipos/proto-b/src/componentes/Portada.tsx",
+        "prototipos/proto-b/src/componentes/Tinta.tsx",
+        "prototipos/proto-b/src/componentes/piezas.tsx",
+        "prototipos/proto-b/src/datos.ts",
+        "prototipos/proto-b/src/estilos.css",
+        "prototipos/proto-b/src/main.tsx",
+        "prototipos/proto-b/src/movimiento.ts",
+        "prototipos/proto-b/tsconfig.app.json",
+        "prototipos/proto-b/tsconfig.json",
+        "prototipos/proto-b/tsconfig.node.json",
+        "prototipos/proto-b/vite.config.ts"
+      ],
+      "verificar": "npm --prefix prototipos/proto-b run build",
+      "encargo": "ESTADO AL RETOMAR: el prototipo está entero y compila. FALTA: las 10 capturas a 1440 y 375 px, el video recorrido.webm, anotar en ficha.md las pasadas 2 y 3 de revision-web y el resultado final de impeccable detect.\nSi el sandbox te deniega un comando, no insistas: anótalo en TRASPASO.md y sigue con lo demás.\n\nTAREA proto-b-cont: CONTINÚAS un prototipo que empezó Claude Opus y que se cortó por cuota. Tu id es proto-b, tu carpeta prototipos/proto-b/ y tu puerto 5172.\nPRIMERO lee prototipos/proto-b/TRASPASO.md (qué está hecho, qué falta y las decisiones tomadas) y prototipos/proto-b/ficha.md. Respeta la dirección y las decisiones de diseño: no la rediseñes ni la simplifiques; termina lo que falta al mismo nivel de calidad.\nnode_modules ya está instalado y enlazado: NO corras npm install, no borres ni muevas node_modules. Los datos reales están en prototipos/datos/.\nSi en tu entorno hay skills instaladas (playwright-cli, revision-web, impeccable, ux-interaccion, animation-performance, gsap-*), úsalas como dice la ENTREGA; si alguna no está, haz el mismo trabajo a mano y anótalo en ficha.md.\nAl terminar, actualiza prototipos/proto-b/TRASPASO.md con lo hecho y lo que quede.\n\nINSTRUCCIONES COMUNES (la ENTREGA es tu lista de pendientes; lo ya hecho según el traspaso no se rehace):\nROL: disenador — reglas en .orquestar/reglas/reglas-disenador.md\nCEREBRO: .orquestar/cerebro.md (lee todo, es corto)\n\nCONTEXTO: predictor de peleas de UFC que se va a publicar como web. Hoy es una herramienta local en webui/; NO la tomes como base visual y NO leas DESIGN.md ni PRODUCT.md para la estética: el dueño quiere una web nueva, alucinante, al nivel de los sitios premiados (Awwwards, FWA), con WebGL, scroll animado, transiciones continuas, botones que responden y esqueletos de carga que se ven bien. Estás haciendo UNO de tres prototipos; los otros dos siguen direcciones distintas, así que empuja la tuya al extremo en vez de ir a lo seguro.\n\nDATOS REALES: los exporta otro agente a C:/Users/Juan/Downloads/ufc_predictor/prototipos/datos/ (evento.json, peleadores.json, buscador.json, LEEME.md). Si todavía no están, avanza con la dirección y el andamiaje y cópialos a tu prototipo cuando aparezcan (revisa cada tanto, sin dormir en bucle). No inventes cifras: si un campo viene null, el diseño lo muestra como \"sin dato\".\n\nENTREGA (todo dentro de prototipos/<tu-id>/ en tu worktree, y haz commit al terminar):\n1. ficha.md con la dirección visual (skill direccion-visual, con datos de ui-ux-pro-max): 3 referencias reales de nivel premiado con URL y la técnica que usa cada una (inspecciónalas con las herramientas rea de captura e inspección de páginas o con WebFetch si no hay), paleta 60/30/10 con hex, tipografías (libres, servidas localmente), UN solo tratamiento de fondo, la idea de movimiento y qué la hace memorable.\n2. App React + Vite + TypeScript con su propio package.json, que corre con `npm run dev -- --port <tu-puerto>`. Construye con impeccable y design-taste-frontend como guía de oficio. 3D con React Three Fiber + drei (y ShaderGradient, React Bits, Lenis o View Transitions si la ficha los pide). Movimiento con ux-interaccion al mando, más animate, choreograph, emil-design-eng y las skills gsap-core, gsap-timeline, gsap-scrolltrigger y gsap-plugins.\n3. Debe funcionar todo esto:\n   - Portada con el efecto principal (3D, shader o tipografía animada) que reacciona al cursor y al scroll.\n   - Buscador que abre con Ctrl+K (y botón visible en móvil) con resultados animados, sobre buscador.json.\n   - La cartelera completa del evento de evento.json, con la probabilidad de cada lado, el método más probable y la incertidumbre.\n   - Un perfil de peleador y la vista cara a cara de dos peleadores de esa cartelera.\n   - Transiciones entre vistas donde la tarjeta se expande hasta el detalle (shared element / View Transitions o Flip), no un corte.\n   - Botones con todos sus estados: reposo, encima, presionado (se hunde un poco), foco visible, cargando y listo.\n   - Esqueletos con la misma forma que el contenido final, que pasan al contenido sin saltos de layout (simula 1 a 2 s de espera).\n   - Números que cuentan hasta su valor, barras que se llenan y gráficos que se dibujan al aparecer.\n   - Móvil igual de cuidado (375 px), con versión liviana del 3D; y prefers-reduced-motion que lo suaviza todo.\n   - Sin logos ni fotos oficiales de UFC: siluetas, iniciales o retratos generados por estilo. Textos en español de Chile, honestos: son estimaciones, el modelo no le gana al mercado; nada de lenguaje de casa de apuestas.\n4. Revisión de rendimiento con animation-performance y gsap-performance (que vaya fluido en móvil).\n5. Capturas con playwright-cli a 1440 y 375 px de cada vista (portada, buscador abierto, cartelera, perfil, cara a cara) en prototipos/<tu-id>/capturas/, y un video corto navegándolo (playwright-cli video-start / video-stop) en prototipos/<tu-id>/capturas/recorrido.webm. Mira tus capturas antes de darlas por buenas.\n6. Pásalo por revision-web y por `npx impeccable detect`; corrige hasta que no quede ningún hallazgo de \"rompe\". Anota el resultado final de ambos en ficha.md, junto con el peso del bundle (npm run build) y cualquier límite conocido.\n\nNO toques nada fuera de prototipos/<tu-id>/. No borres ni enlaces data/, models/ ni outputs/. No uses git worktree remove.\nRESPONDE SOLO: DONE|BLOCKED, ruta de tu worktree y rama, comando para correrlo, dirección en 2 líneas, resultado de revision-web e impeccable detect, peso del build, ≤150 palabras.\n"
+    }
+  ]
+}

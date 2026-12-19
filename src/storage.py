@@ -312,8 +312,10 @@ def read_csv(path, **kwargs):
             cache_key = _memo_key("frame", path, r[2])
             df = pd.read_sql_query(f"SELECT {','.join(map(_quote, columns))} FROM {_quote(r[4])} ORDER BY _row_order", con)
             # SQLite devuelve bool como int y columnas object vacías como None.
+            # Una base escrita con pandas 3 guarda el texto como "str"; en pandas 2,
+            # astype("str") convierte el vacío en el texto "None" y un empate pasa a tener ganador.
             for c, dtype in schema:
-                if dtype == "object":
+                if dtype in ("object", "str"):
                     df[c] = df[c].where(df[c].notna(), np.nan).astype(object)
                 else:
                     df[c] = df[c].astype(dtype)

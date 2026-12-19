@@ -147,7 +147,8 @@ def build(limit: int | None = None) -> pd.DataFrame:
     for fights in eventos.values():
         for f in fights:
             u = f.get("fight_url")
-            if u:
+            # Las peleas de ESPN traen sus stats desde src/espn.py, no de acá.
+            if u and not str(u).startswith("espn:"):
                 urls.append(u)
                 meta[u] = f
     urls = list(dict.fromkeys(urls))
@@ -175,8 +176,21 @@ def build(limit: int | None = None) -> pd.DataFrame:
         fetch_many(pendientes, guardar, label="peleas")
         DB.write_text(STATS_CACHE, json.dumps(cache, ensure_ascii=False), encoding="utf-8")
 
+    return escribir_csv(eventos, cache)
+
+
+def escribir_csv(eventos: dict, cache: dict) -> pd.DataFrame:
+    """Arma ufcstats_fight_stats.csv desde los cachés de eventos y stats (sin red)."""
+    from src.ufcstats_events import claves_vigentes
+
+    meta = {f["fight_url"]: f for k in claves_vigentes(eventos) for f in eventos[k]
+            if f.get("fight_url")}
     filas = []
     for u, fs in cache.items():
+        # Una pelea de ESPN cuyo día ya cubre UFCStats queda fuera (ver
+        # claves_vigentes): sin esto entraría dos veces con otra URL.
+        if str(u).startswith("espn:") and u not in meta:
+            continue
         info = meta.get(u, {})
         for f in fs:
             filas.append({**f, "date": info.get("date", ""), "event": info.get("event", ""),
