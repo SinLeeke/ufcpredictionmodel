@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
 import {
-  cinturon, desacuerdo, division, esperar, ESTADISTICAS, fechaLarga, decimal, fmtDecimal, guardia, idPorNombre, METODO, metodoHist, mismaRama, pais, pct, probA, radar, record, tieneEstadisticas,
+  cinturon, desacuerdo, division, esperar, ESTADISTICAS, fechaLarga, guardia, idPorNombre, METODO, metodoHist, mismaRama, pais, pct, probA, radar, record, tieneEstadisticas,
   type Buscador, type Evento, type Extra, type Metodos, type Peleador,
 } from './datos'
 import { mostrarPelea } from './escena'
@@ -296,35 +296,6 @@ export function CaraACara({ base, extra, indice, ruta }: { base: Base; extra: Ex
       ? 'Las tasas por minuto y porcentajes frente a su división se calculan después de su primer combate oficial en UFC.'
       : 'Este perfil todavía no incluye desglose de golpeo, derribo ni defensa por minuto.'
 
-  const recA = ra?.record ?? cortoA?.record ?? null
-  const recB = rb?.record ?? cortoB?.record ?? null
-  const paisCodA = ra?.pais ?? cortoA?.pais ?? pp?.pais_a ?? null
-  const paisCodB = rb?.pais ?? cortoB?.pais ?? pp?.pais_b ?? null
-  const filasFisicas = ([
-    ['Edad', ra?.edad != null ? `${ra.edad} años` : null, rb?.edad != null ? `${rb.edad} años` : null],
-    ['Estatura', ra?.estatura_cm != null ? `${Math.round(ra.estatura_cm)} cm` : null, rb?.estatura_cm != null ? `${Math.round(rb.estatura_cm)} cm` : null],
-    ['Alcance', ra?.alcance_cm != null ? `${Math.round(ra.alcance_cm)} cm` : null, rb?.alcance_cm != null ? `${Math.round(rb.alcance_cm)} cm` : null],
-    ['Guardia', ra?.guardia ? guardia(ra.guardia) : null, rb?.guardia ? guardia(rb.guardia) : null],
-  ] as const).filter(([, va, vb]) => va != null || vb != null)
-  const filasContexto = ([
-    ['Récord', recA ? record(recA) : null, recB ? record(recB) : null],
-    ['País', paisCodA ? pais(paisCodA) : null, paisCodB ? pais(paisCodB) : null],
-    ['Ranking', pp?.rango_a ?? null, pp?.rango_b ?? null],
-    [
-      pPasada ? 'Cuota de cierre' : 'Cuota de referencia',
-      p?.cuotas_americanas ? fmtDecimal(decimal(p.cuotas_americanas.a)) : null,
-      p?.cuotas_americanas ? fmtDecimal(decimal(p.cuotas_americanas.b)) : null,
-    ],
-  ] as const).filter(([, va, vb]) => va != null || vb != null)
-  const filasFicha = [...filasFisicas, ...filasContexto]
-  const tieneFisA = filasFisicas.some(([, va]) => va != null)
-  const tieneFisB = filasFisicas.some(([, , vb]) => vb != null)
-  const faltaFisicaDe =
-    tieneFisA && !tieneFisB
-      ? { lado: 'azul' as const, nombre: nB, debut: !!(rb?.debutante || cortoB?.debutante) }
-      : !tieneFisA && tieneFisB
-        ? { lado: 'roja' as const, nombre: nA, debut: !!(ra?.debutante || cortoA?.debutante) }
-        : null
 
   const metodos = (['ko_tko', 'sumision', 'decision'] as (keyof Metodos)[])
   const pm = p?.probabilidades_metodo
@@ -456,30 +427,9 @@ export function CaraACara({ base, extra, indice, ruta }: { base: Base; extra: Ex
                   <p className="nota">
                     {debutaEnTexto
                       ? 'Al menos una esquina hace su estreno en el octágono y los perfiles detallados todavía no registran tasas por minuto.'
-                      : 'Los perfiles disponibles de este combate aún no incluyen tasas por minuto en UFC. Abajo se muestra la ficha registrada.'}
+                      : 'Los perfiles disponibles de este combate aún no incluyen tasas por minuto en UFC. Arriba, en cada esquina, está la ficha registrada.'}
                   </p>
                 </div>
-              )}
-            </Bloque>
-            <Bloque titulo="Ficha">
-              {faltaFisicaDe && (
-                <p className="ficha-aviso" data-lado={faltaFisicaDe.lado}>
-                  Faltan los datos físicos de <b>{faltaFisicaDe.nombre}</b>
-                  {faltaFisicaDe.debut ? ' (debuta en UFC)' : ''}.
-                </p>
-              )}
-              {filasFicha.length > 0 ? (
-                <div className="tabla-frente">
-                  {filasFicha.map(([n, va, vb]) => (
-                    <div className="fila-frente fila-texto" key={n}>
-                      <span className="valor-r">{va ?? <VacioCelda />}</span>
-                      <span className="etiqueta nombre-fila">{n}</span>
-                      <span>{vb ?? <VacioCelda />}</span>
-                    </div>
-                  ))}
-                </div>
-              ) : (
-                <p className="nota">Aún no hay datos físicos ni récord publicados para este cruce.</p>
               )}
             </Bloque>
             {pPasada && (

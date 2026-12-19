@@ -19,6 +19,7 @@ const ICONOS: Record<string, string> = {
   rankings: 'M2 18V11h5v7M7.5 18V4h5v14M13 18V8h5v10',
   pelea: 'M10 2v16M2 6h5v8H2M13 6h5v8h-5',
   historial: 'M2 18h16M4 18v-6M8 18V6M12 18v-9M16 18V3',
+  parlay: 'M2 5h16v3.5a1.5 1.5 0 0 0 0 3V15H2v-3.5a1.5 1.5 0 0 0 0-3zM12 5v2M12 9v2M12 13v2', // boleto con línea de corte
   mas: 'M3 5h14M3 10h14M3 15h14',
   evento: 'M3 4h14v13H3zM3 8h14M7 2v4M13 2v4',
   mercado: 'M2 15l5-5 4 3 7-8M13 5h5v5',
@@ -345,6 +346,7 @@ export function Lateral({ base, extra, indice, ruta, buscar, elegir }: Props) {
         </Bloque>
         <Bloque
           titulo="Movimiento de cuotas"
+          ayuda="pp = puntos porcentuales: la resta entre dos probabilidades. Si las casas daban a un peleador 40 % al abrir las apuestas y hoy le dan 53,5 %, se movió +13,5 pp a su favor. Se mide sin el margen de la casa. Un movimiento grande suele indicar dinero entrando o una noticia (lesión, cambio de peso), no una certeza."
           dato={mov[0] ? `${mov[0].cambio_pp >= 0 ? '+' : '−'}${Math.abs(mov[0].cambio_pp).toLocaleString('es-CL', { maximumFractionDigits: 1 })} pp` : undefined}
           sub={mov.length > 0 ? 'Cuánto cambió la probabilidad de las casas desde que abrieron las apuestas.' : 'Sin movimientos de cuota registrados en este corte.'}
           filas={mov.map((m, k) => (

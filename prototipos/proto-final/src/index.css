@@ -1057,6 +1057,13 @@ a.ahora:hover {
 }
 .lat-select:hover { border-color: var(--hueso); }
 
+.lb-titulo .ayuda {
+  margin-left: auto; /* arriba a la derecha de la tarjeta */
+}
+.lb-titulo .ayuda::after {
+  left: auto;
+  right: 0; /* abre hacia adentro de la barra, no hacia el contenido */
+}
 .ayuda {
   position: relative;
   display: inline-grid;
@@ -1070,12 +1077,12 @@ a.ahora:hover {
   color: var(--texto-2);
   cursor: help;
 }
-.ayuda:hover, .ayuda:focus-visible {
+.ayuda:hover, .ayuda:focus {
   color: var(--fondo);
   background: var(--hueso);
   border-color: var(--hueso);
 }
-.ayuda:hover::after, .ayuda:focus-visible::after {
+.ayuda:hover::after, .ayuda:focus::after {
   content: attr(data-texto);
   position: absolute;
   top: 24px;
