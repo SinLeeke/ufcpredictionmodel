@@ -220,6 +220,116 @@ def cuotas_de(fighter_a: str, fighter_b: str, fecha) -> tuple[float, float] | No
     return None
 
 
+# --------------------------------------------------------------------------- #
+# Archivo por EVENTO: una página por cartelera, con la última cuota de cada casa
+# --------------------------------------------------------------------------- #
+# Lo usa modelado/walkforward_reciente.py. La ficha por peleador trae el "closing
+# range", cuya última cifra es la MEJOR cuota entre casas: los dos lados suman
+# ~1,00 y casi nada pasa el filtro de mercado real. La página del evento trae la
+# cuota de cierre de cada casa por separado.
+EVENTOS_CACHE = C.DATA_RAW / "bfo_eventos.json"
+# Los intercambios (Polymarket, Kalshi...) no son casas: cotizan sin margen y la
+# página de un evento pasado muestra su precio DESPUÉS de la pelea (Ulberg -5285
+# en UFC 327): eso es el resultado, no una cuota de cierre.
+_INTERCAMBIOS = re.compile(r"polymarket|kalshi|novig|prophet|sporttrade|betfair|exchange", re.I)
+
+
+def eventos_ufc(desde, hasta) -> list[tuple[str, str]]:
+    """[(fecha, url)] de las carteleras UFC (sin las de jiu-jitsu) entre dos fechas,
+    según el sitemap de eventos de BFO: una sola petición."""
+    soup = _get(f"{BASE}/sitemap-events.xml")
+    if soup is None:
+        return []
+    d, h = str(pd.Timestamp(desde).date()), str(pd.Timestamp(hasta).date())
+    out = []
+    for u in soup.find_all("url"):
+        loc, fecha = u.find("loc"), u.find("lastmod")
+        if loc is None or fecha is None:
+            continue
+        slug = loc.get_text(strip=True).rsplit("/", 1)[-1]
+        f = fecha.get_text(strip=True)[:10]
+        if slug.startswith("ufc-") and not slug.startswith("ufc-bjj") and d <= f <= h:
+            out.append((f, loc.get_text(strip=True)))
+    return sorted(out)
+
+
+def _americana(texto: str) -> float | None:
+    m = re.search(r"[+-]\d{2,5}", texto)
+    return float(m.group()) if m else None
+
+
+def peleas_evento(url: str) -> list[dict] | None:
+    """[{a, b, casas: {casa: [cuota_a, cuota_b]}}] de la página del evento, o None
+    si BFO no respondió (para no guardar un vacío falso en el caché)."""
+    soup = _get(url)
+    if soup is None:
+        return None
+    tablas = [t for t in soup.find_all("table") if t.get("class") == ["odds-table"]]
+    if not tablas:
+        return []
+    filas = tablas[0].find_all("tr")
+    casas = [th.get_text(" ", strip=True) for th in filas[0].find_all("th")[1:]]
+    # Filas de peleador = las que no son props ("pr"); van de a dos, A y B.
+    lados = [tr for tr in filas[1:] if "pr" not in (tr.get("class") or []) and tr.find("th")]
+    out = []
+    for fa, fb in zip(lados[::2], lados[1::2]):
+        ca = [_americana(td.get_text(" ", strip=True)) for td in fa.find_all("td")]
+        cb = [_americana(td.get_text(" ", strip=True)) for td in fb.find_all("td")]
+        por_casa = {casa: [x, y] for casa, x, y in zip(casas, ca, cb)
+                    if x is not None and y is not None and not _INTERCAMBIOS.search(casa)}
+        out.append({"a": fa.find("th").get_text(" ", strip=True),
+                    "b": fb.find("th").get_text(" ", strip=True), "casas": por_casa})
+    return out
+
+
+def prob_implicita(am: float) -> float:
+    return 100.0 / (am + 100.0) if am > 0 else -am / (-am + 100.0)
+
+
+def _a_americana(p: float) -> float:
+    return round(-100.0 * p / (1 - p) if p >= 0.5 else 100.0 * (1 - p) / p)
+
+
+def cierre_consenso(casas: dict) -> tuple[float, float] | None:
+    """
+    (cuota_a, cuota_b) americanas: la mediana de cada lado entre casas, sacada
+    sobre la probabilidad implícita (la mediana de -110 y +105 en americano daría
+    -3). Una casa con la línea vieja o al revés no la mueve como a un promedio.
+    """
+    if not casas:
+        return None
+    def med(xs):
+        xs = sorted(xs)
+        return (xs[(len(xs) - 1) // 2] + xs[len(xs) // 2]) / 2
+    return (_a_americana(med(prob_implicita(v[0]) for v in casas.values())),
+            _a_americana(med(prob_implicita(v[1]) for v in casas.values())))
+
+
+def archivo_eventos(desde, hasta, cerrado_hasta=None) -> dict:
+    """
+    {url: {fecha, peleas}} de las carteleras UFC entre dos fechas, con caché en
+    disco: solo se pide la página de los eventos que faltan. Solo se guardan los
+    ya cerrados (hasta `cerrado_hasta`): las cuotas de uno por venir todavía se mueven.
+    """
+    cache = DB.read_json(EVENTOS_CACHE) if DB.exists(EVENTOS_CACHE) else {}
+    tope = str(pd.Timestamp(cerrado_hasta or hasta).date())
+    eventos = eventos_ufc(desde, hasta)
+    nuevos = [(f, u) for f, u in eventos if u not in cache and f <= tope]
+    for i, (fecha, url) in enumerate(nuevos, 1):
+        peleas = peleas_evento(url)
+        time.sleep(PAUSA)
+        if peleas is None:
+            print(f"    [bfo] sin respuesta: {url}")
+            continue
+        cache[url] = {"fecha": fecha, "peleas": peleas}
+        if i % 10 == 0:
+            DB.write_text(EVENTOS_CACHE, json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+    if nuevos:
+        DB.write_text(EVENTOS_CACHE, json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+    d, h = str(pd.Timestamp(desde).date()), str(pd.Timestamp(hasta).date())
+    return {u: e for u, e in cache.items() if d <= e["fecha"] <= h}
+
+
 def revisar() -> None:
     """Cuántas peleas del hueco quedaron con cuota."""
     gap = _hueco()

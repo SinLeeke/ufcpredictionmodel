@@ -129,7 +129,9 @@ def paso_cuotas(log: Registrador) -> None:
 
 
 def paso_exportar_y_copiar(log: Registrador) -> None:
-    log.escribir("[5/6] Exportando JSON del prototipo y copiando a public/datos/...")
+    log.escribir("[5/6] Prediciendo las carteleras recién terminadas, exportando JSON y copiando a public/datos/...")
+    # Agrega al historial las carteleras nuevas (sin fugas); sale con error si el acierto delata una.
+    ejecutar_modulo("modelado.walkforward_reciente", log)
     ejecutar_modulo("src.exportar_prototipo", log, ["--verificar"])
     DESTINO_DATOS.mkdir(parents=True, exist_ok=True)
     archivos = sorted(ORIGEN_DATOS.glob("*.json"))

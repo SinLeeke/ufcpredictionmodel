@@ -104,9 +104,25 @@ def leer_peleas():
     return list(peleas.sort_values("date", kind="stable").itertuples(index=False))
 
 
+def leer_walkforward(*nombres):
+    """
+    Concatena tablas walk-forward sin repetir peleas (gana la primera). La de
+    Kaggle termina en su corte; walkforward_reciente.csv sigue con las carteleras
+    posteriores (modelado/walkforward_reciente.py), con la misma orientación A/B.
+    """
+    tablas = [DB.read_csv(C.DATA_PROCESSED / n) for n in nombres if DB.exists(C.DATA_PROCESSED / n)]
+    v = pd.concat(tablas, ignore_index=True)
+    repetida = pd.Series([clave_pelea(d, a, b) for d, a, b in
+                          zip(v.date, v.fighter_a, v.fighter_b)]).duplicated()
+    return v[~repetida.values].reset_index(drop=True)
+
+
+WALKFORWARD = ("walkforward_valor.csv", "walkforward_reciente.csv")
+
+
 def construir_evento(peleas, kaggle, carteleras):
     por_pelea = {clave_pelea(p.date, p.fighter_a, p.fighter_b): p for p in peleas}
-    valor = DB.read_csv(C.DATA_PROCESSED / "walkforward_valor.csv")
+    valor = leer_walkforward(*WALKFORWARD)
     grupos = defaultdict(dict)
     for p in valor[valor.p_modelo.notna()].itertuples(index=False):
         clave = clave_pelea(p.date, p.fighter_a, p.fighter_b)
@@ -123,7 +139,7 @@ def construir_evento(peleas, kaggle, carteleras):
     }
     metodos = {
         clave_pelea(p.date, p.fighter_a, p.fighter_b): p
-        for p in DB.read_csv(C.DATA_PROCESSED / "walkforward_metodo.csv").itertuples(index=False)
+        for p in leer_walkforward("walkforward_metodo.csv", WALKFORWARD[1]).itertuples(index=False)
         if p.date == fecha
     }
     grupo = grupos[fecha, nombre]
@@ -149,7 +165,9 @@ def construir_evento(peleas, kaggle, carteleras):
                    for etiqueta, columna in METODOS.items()}
             for lado, origen in zip(("a", "b"), lados)
         }
-        cuotas = cuotas_de(a, b, fecha)
+        # Las mismas cuotas con que se calculó el mercado de la fila; si no, BFO por peleador.
+        cuotas = ((p.odds_a, p.odds_b) if pd.notna(p.odds_a) and pd.notna(p.odds_b)
+                  else cuotas_de(a, b, fecha))
         ganador = disponible(real.winner)
         filas.append(armar_pelea(
             id_a=id_peleador(a, division),
@@ -774,7 +792,10 @@ def leer_cuotas_y_recursos():
     try:
         cuotas = con.execute(
             "SELECT h.pelea_id, p.a, p.b, h.casa, h.timestamp, h.a_prob FROM cuotas_historial h "
-            "JOIN cuotas_peleas p USING (pelea_id) ORDER BY h.pelea_id, h.casa, h.timestamp").fetchall()
+            "JOIN cuotas_peleas p USING (pelea_id) "
+            # Solo casas de apuestas: Betano no va a la web y los mercados de predicción no son casas.
+            "WHERE h.fuente IN ('bfo', 'odds_api') "
+            "ORDER BY h.pelea_id, h.casa, h.timestamp").fetchall()
         recursos = con.execute(
             "SELECT path, mtime_ns FROM _resources WHERE path LIKE 'data/raw/%'").fetchall()
     finally:
@@ -855,7 +876,7 @@ def exportar_barra(
     for pelea, a, b, casa, _, prob in cuotas:
         grupos[pelea, a, b, casa].append(prob)
     movimientos = sorted(
-        ({"pelea": pelea, "a": a, "b": b, "casa": casa, "apertura_a": p[0], "ultima_a": p[-1],
+        ({"pelea": pelea, "a": a, "b": b, "apertura_a": p[0], "ultima_a": p[-1],
           "cambio_pp": round((p[-1] - p[0]) * 100, 2)}
          for (pelea, a, b, casa), p in grupos.items() if len(p) > 1),
         key=lambda m: -abs(m["cambio_pp"]))[:8]
@@ -1100,7 +1121,7 @@ def main():
         perfiles, oficial, peleas, kaggle, emparejadas=emparejadas,
         nombres_en_peleas=indice_peleas,
     )
-    valor = DB.read_csv(C.DATA_PROCESSED / "walkforward_valor.csv")
+    valor = leer_walkforward(*WALKFORWARD)
     ctx_pred = cargar_contexto_prediccion()
     inicio = exportar_inicio(
         oficial,

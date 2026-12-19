@@ -162,7 +162,7 @@ export type Barra = {
   rankings: { division: string; peleadores: { puesto: number | string; nombre: string; interino?: boolean }[] }[]
   en_racha: { id: string; nombre: string; division: string; racha: number; elo_subida: number | null }[]
   reemplazos: { evento: string; peleador: string }[]
-  movimiento_cuotas: { pelea: string; a: string; b: string; casa: string; apertura_a: number; ultima_a: number; cambio_pp: number }[]
+  movimiento_cuotas: { pelea: string; a: string; b: string; apertura_a: number; ultima_a: number; cambio_pp: number }[]
   evidencia: { nivel: 'A' | 'B' | 'C' | 'D'; nombre: string; resumen: string; detalle: string }[]
   estado_datos: { fuente: string; actualizado: string }[]
   modelo: { accuracy: number; auc: number; brier: number; nota: string }

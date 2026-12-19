@@ -1,19 +1,19 @@
 {
-  "corte": "2026-03-28",
+  "corte": "2026-12-12",
   "rendimiento": {
     "ultimo_evento": {
-      "nombre": "UFC Fight Night: Adesanya vs. Pyfer",
-      "fecha": "2026-03-28",
+      "nombre": "UFC 335: Oliveira vs. Lopes",
+      "fecha": "2026-12-12",
       "n": 12,
-      "acierto_modelo": 0.5833,
+      "acierto_modelo": 0.6667,
       "acierto_mercado": 0.5
     },
     "acumulado": {
       "desde": "2016-01-02",
-      "hasta": "2026-03-28",
-      "n": 4744,
-      "acierto_modelo": 0.6071,
-      "acierto_mercado": 0.6615
+      "hasta": "2026-12-12",
+      "n": 5130,
+      "acierto_modelo": 0.6074,
+      "acierto_mercado": 0.6651
     }
   },
   "campeones": [
@@ -1245,98 +1245,22 @@
   ],
   "reemplazos": [
     {
-      "evento": "UFC Fight Night: Adesanya vs. Pyfer",
-      "peleador": "alexia thainara according"
+      "evento": "UFC 335: Oliveira vs. Lopes",
+      "peleador": "christopher ewert"
     },
     {
-      "evento": "UFC Fight Night: Adesanya vs. Pyfer",
-      "peleador": "bruna brasil"
-    },
-    {
-      "evento": "UFC Fight Night: Adesanya vs. Pyfer",
-      "peleador": "niko price"
-    },
-    {
-      "evento": "UFC Fight Night: Adesanya vs. Pyfer",
-      "peleador": "stephanie luciano foro"
-    },
-    {
-      "evento": "UFC Fight Night: Adesanya vs. Pyfer",
-      "peleador": "tyrell fortune"
+      "evento": "UFC 335: Oliveira vs. Lopes",
+      "peleador": "damian pinas"
     }
   ],
   "movimiento_cuotas": [
     {
-      "pelea": "natalia silva|wang cong",
-      "a": "Natalia Silva",
-      "b": "Wang Cong",
-      "casa": "Polymarket",
-      "apertura_a": 0.65,
-      "ultima_a": 0.785,
-      "cambio_pp": 13.5
-    },
-    {
-      "pelea": "francisco prado|ismael bonfim",
-      "a": "Francisco Prado",
-      "b": "Ismael Bonfim",
-      "casa": "Polymarket",
-      "apertura_a": 0.5,
-      "ultima_a": 0.42,
-      "cambio_pp": -8.0
-    },
-    {
-      "pelea": "brendan allen|christian leroy duncan",
-      "a": "Brendan Allen",
-      "b": "Christian Leroy Duncan",
-      "casa": "Polymarket",
-      "apertura_a": 0.5,
-      "ultima_a": 0.565,
-      "cambio_pp": 6.5
-    },
-    {
-      "pelea": "andre fili|kai kamaka iii",
-      "a": "Andre Fili",
-      "b": "Kai Kamaka III",
-      "casa": "Polymarket",
-      "apertura_a": 0.52,
-      "ultima_a": 0.57,
-      "cambio_pp": 5.0
-    },
-    {
-      "pelea": "leon shahbazyan|niko price",
-      "a": "Leon Shahbazyan",
-      "b": "Niko Price",
-      "casa": "Polymarket",
-      "apertura_a": 0.57,
-      "ultima_a": 0.605,
-      "cambio_pp": 3.5
-    },
-    {
-      "pelea": "alice pereira|daria zhelezniakova",
-      "a": "Alice Pereira",
-      "b": "Daria Zhelezniakova",
-      "casa": "Polymarket",
-      "apertura_a": 0.55,
-      "ultima_a": 0.575,
-      "cambio_pp": 2.5
-    },
-    {
       "pelea": "allen frye jr|rj harris",
       "a": "Allen Frye Jr.",
       "b": "RJ Harris",
-      "casa": "Polymarket",
-      "apertura_a": 0.33,
-      "ultima_a": 0.305,
-      "cambio_pp": -2.5
-    },
-    {
-      "pelea": "ernesta kareckaite|melissa gatto",
-      "a": "Ernesta Kareckaite",
-      "b": "Melissa Gatto",
-      "casa": "Polymarket",
-      "apertura_a": 0.395,
-      "ultima_a": 0.42,
-      "cambio_pp": 2.5
+      "apertura_a": 0.3333,
+      "ultima_a": 0.3279,
+      "cambio_pp": -0.54
     }
   ],
   "evidencia": [

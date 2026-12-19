@@ -1,263 +1,558 @@
 [
   {
-    "id": "adrian-yanez",
-    "nombre": "Adrian Yanez",
-    "division": "Bantamweight",
+    "id": "alex-pereira",
+    "nombre": "Alex Pereira",
+    "division": "Heavyweight",
     "record": {
-      "ganadas": 6,
+      "ganadas": 10,
       "perdidas": 3,
+      "empates": 0
+    },
+    "pais": "BR",
+    "apodo": null,
+    "edad": 39,
+    "estatura_cm": 193.0,
+    "alcance_cm": 200.7,
+    "guardia": "Orthodox",
+    "elo": [
+      {
+        "fecha": "2021-11-06",
+        "valor": 1518.37,
+        "division": "Middleweight"
+      },
+      {
+        "fecha": "2022-03-12",
+        "valor": 1535.79,
+        "division": "Middleweight"
+      },
+      {
+        "fecha": "2022-07-02",
+        "valor": 1556.54,
+        "division": "Middleweight"
+      },
+      {
+        "fecha": "2022-11-12",
+        "valor": 1580.82,
+        "division": "Middleweight"
+      },
+      {
+        "fecha": "2023-04-08",
+        "valor": 1567.7,
+        "division": "Middleweight"
+      },
+      {
+        "fecha": "2023-07-29",
+        "valor": 1520.91,
+        "division": "Light Heavyweight"
+      },
+      {
+        "fecha": "2023-11-11",
+        "valor": 1540.67,
+        "division": "Light Heavyweight"
+      },
+      {
+        "fecha": "2024-04-13",
+        "valor": 1560.7,
+        "division": "Light Heavyweight"
+      },
+      {
+        "fecha": "2024-06-29",
+        "valor": 1578.4,
+        "division": "Light Heavyweight"
+      },
+      {
+        "fecha": "2024-10-05",
+        "valor": 1595.6,
+        "division": "Light Heavyweight"
+      },
+      {
+        "fecha": "2025-03-08",
+        "valor": 1582.12,
+        "division": "Light Heavyweight"
+      },
+      {
+        "fecha": "2025-10-04",
+        "valor": 1603.81,
+        "division": "Light Heavyweight"
+      },
+      {
+        "fecha": "2026-06-14",
+        "valor": 1488.87,
+        "division": "Heavyweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-06-14",
+        "rival": "Ciryl Gane",
+        "rival_id": "ciryl-gane",
+        "resultado": "P",
+        "metodo": "KO/TKO",
+        "asalto": 2
+      },
+      {
+        "fecha": "2025-10-04",
+        "rival": "Magomed Ankalaev",
+        "rival_id": "magomed-ankalaev",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      },
+      {
+        "fecha": "2025-03-08",
+        "rival": "Magomed Ankalaev",
+        "rival_id": "magomed-ankalaev",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 5
+      },
+      {
+        "fecha": "2024-10-05",
+        "rival": "Khalil Rountree Jr.",
+        "rival_id": "khalil-rountree-jr",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 4
+      },
+      {
+        "fecha": "2024-06-29",
+        "rival": "Jiri Prochazka",
+        "rival_id": "jiri-prochazka",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 2
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 1.8605,
+        "promedio_division": 3.366
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 8.3721,
+        "promedio_division": 3.366
+      },
+      "precision_golpeo_pct": {
+        "peleador": 36.3636,
+        "promedio_division": 48.8867
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 37.2093,
+        "promedio_division": 51.1133
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.0827
+      },
+      "precision_derribos_pct": {
+        "peleador": null,
+        "promedio_division": 38.9693
+      },
+      "defensa_derribos_pct": {
+        "peleador": 100.0,
+        "promedio_division": 61.0307
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.0275
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "angela-hill",
+    "nombre": "Angela Hill",
+    "division": "Women's Strawweight",
+    "record": {
+      "ganadas": 14,
+      "perdidas": 16,
       "empates": 0
     },
     "pais": "US",
     "apodo": null,
-    "edad": 32,
+    "edad": 41,
+    "estatura_cm": 160.0,
+    "alcance_cm": 162.6,
+    "guardia": "Orthodox",
+    "elo": [
+      {
+        "fecha": "2014-12-12",
+        "valor": 1516.0,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2015-06-13",
+        "valor": 1500.0,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2015-10-03",
+        "valor": 1481.51,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2017-02-04",
+        "valor": 1467.95,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2017-07-07",
+        "valor": 1484.72,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2017-11-11",
+        "valor": 1468.77,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2018-02-24",
+        "valor": 1486.92,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2018-08-25",
+        "valor": 1470.38,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2019-03-23",
+        "valor": 1453.54,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2019-04-27",
+        "valor": 1470.2,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2019-06-08",
+        "valor": 1457.54,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2019-09-21",
+        "valor": 1477.28,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2020-01-25",
+        "valor": 1496.69,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2020-02-22",
+        "valor": 1513.61,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2020-05-16",
+        "valor": 1498.64,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2020-09-12",
+        "valor": 1483.71,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2021-03-13",
+        "valor": 1499.28,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2021-08-07",
+        "valor": 1485.23,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2021-12-18",
+        "valor": 1472.89,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2022-05-14",
+        "valor": 1458.54,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2022-08-13",
+        "valor": 1516.0,
+        "division": "Catch Weight"
+      },
+      {
+        "fecha": "2022-12-03",
+        "valor": 1477.17,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2023-05-20",
+        "valor": 1464.82,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2023-11-04",
+        "valor": 1483.43,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2024-05-18",
+        "valor": 1503.18,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2024-08-24",
+        "valor": 1489.87,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2025-02-15",
+        "valor": 1507.87,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2025-08-09",
+        "valor": 1492.58,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2025-11-15",
+        "valor": 1478.52,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2026-05-30",
+        "valor": 1495.51,
+        "division": "Women's Strawweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-05-30",
+        "rival": "Xiong Jingnan",
+        "rival_id": "xiong-jingnan",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2025-11-15",
+        "rival": "Fatima Kline",
+        "rival_id": "fatima-kline",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2025-08-09",
+        "rival": "Iasmin Lucindo",
+        "rival_id": "iasmin-lucindo",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2025-02-15",
+        "rival": "Ketlen Souza",
+        "rival_id": "ketlen-souza",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2024-08-24",
+        "rival": "Tabatha Ricci",
+        "rival_id": "tabatha-ricci",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 3
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 5.4554,
+        "promedio_division": 4.031
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 4.9599,
+        "promedio_division": 4.031
+      },
+      "precision_golpeo_pct": {
+        "peleador": 51.2711,
+        "promedio_division": 44.6166
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 60.3976,
+        "promedio_division": 55.3834
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.0503,
+        "promedio_division": 0.0905
+      },
+      "precision_derribos_pct": {
+        "peleador": 31.3433,
+        "promedio_division": 36.4579
+      },
+      "defensa_derribos_pct": {
+        "peleador": 72.7941,
+        "promedio_division": 63.5421
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.012,
+        "promedio_division": 0.0286
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "brandon-moreno",
+    "nombre": "Brandon Moreno",
+    "division": "Flyweight",
+    "record": {
+      "ganadas": 12,
+      "perdidas": 7,
+      "empates": 2
+    },
+    "pais": "MX",
+    "apodo": null,
+    "edad": 33,
     "estatura_cm": 170.2,
     "alcance_cm": 177.8,
     "guardia": "Orthodox",
     "elo": [
       {
-        "fecha": "2020-10-31",
-        "valor": 1517.6,
-        "division": "Bantamweight"
+        "fecha": "2016-10-01",
+        "valor": 1521.01,
+        "division": "Flyweight"
       },
       {
-        "fecha": "2021-03-20",
-        "valor": 1535.2,
-        "division": "Bantamweight"
+        "fecha": "2016-12-03",
+        "valor": 1536.16,
+        "division": "Flyweight"
       },
       {
-        "fecha": "2021-07-24",
-        "valor": 1551.87,
-        "division": "Bantamweight"
+        "fecha": "2017-04-22",
+        "valor": 1552.85,
+        "division": "Flyweight"
       },
       {
-        "fecha": "2021-11-20",
-        "valor": 1565.75,
-        "division": "Bantamweight"
+        "fecha": "2017-08-05",
+        "valor": 1535.85,
+        "division": "Flyweight"
       },
       {
-        "fecha": "2022-06-18",
-        "valor": 1581.65,
-        "division": "Bantamweight"
+        "fecha": "2018-05-19",
+        "valor": 1518.95,
+        "division": "Flyweight"
       },
       {
-        "fecha": "2023-04-08",
-        "valor": 1563.27,
-        "division": "Bantamweight"
+        "fecha": "2019-12-14",
+        "valor": 1536.19,
+        "division": "Flyweight"
       },
       {
-        "fecha": "2023-10-14",
-        "valor": 1545.8,
-        "division": "Bantamweight"
+        "fecha": "2020-03-14",
+        "valor": 1553.8,
+        "division": "Flyweight"
       },
       {
-        "fecha": "2024-05-18",
-        "valor": 1561.1,
-        "division": "Bantamweight"
+        "fecha": "2020-11-21",
+        "valor": 1570.38,
+        "division": "Flyweight"
       },
       {
-        "fecha": "2024-12-14",
-        "valor": 1544.57,
-        "division": "Bantamweight"
+        "fecha": "2021-06-12",
+        "valor": 1591.21,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2022-01-22",
+        "valor": 1576.26,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2022-07-30",
+        "valor": 1593.65,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2023-01-21",
+        "valor": 1613.03,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2023-07-08",
+        "valor": 1596.12,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2024-02-24",
+        "valor": 1577.65,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2024-11-02",
+        "valor": 1593.07,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2025-03-29",
+        "valor": 1605.69,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2025-12-06",
+        "valor": 1586.81,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2026-02-28",
+        "valor": 1567.47,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2026-09-12",
+        "valor": 1581.3,
+        "division": "Flyweight"
       }
     ],
     "ultimas_peleas": [
       {
-        "fecha": "2024-12-14",
-        "rival": "Daniel Marcos",
-        "rival_id": "daniel-marcos",
-        "resultado": "P",
+        "fecha": "2026-09-12",
+        "rival": "Joseph Morales",
+        "rival_id": "joseph-morales",
+        "resultado": "G",
         "metodo": "Decision",
         "asalto": 3
       },
       {
-        "fecha": "2024-05-18",
-        "rival": "Vinicius Salvador",
-        "rival_id": "vinicius-salvador",
-        "resultado": "G",
-        "metodo": "KO/TKO",
-        "asalto": 1
+        "fecha": "2026-02-28",
+        "rival": "Lone'er Kavanagh",
+        "rival_id": "loneer-kavanagh",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 5
       },
       {
-        "fecha": "2023-10-14",
-        "rival": "Jonathan Martinez",
-        "rival_id": "jonathan-martinez",
+        "fecha": "2025-12-06",
+        "rival": "Tatsuro Taira",
+        "rival_id": "tatsuro-taira",
         "resultado": "P",
         "metodo": "KO/TKO",
         "asalto": 2
       },
       {
-        "fecha": "2023-04-08",
-        "rival": "Rob Font",
-        "rival_id": "rob-font",
-        "resultado": "P",
-        "metodo": "KO/TKO",
-        "asalto": 1
-      },
-      {
-        "fecha": "2022-06-18",
-        "rival": "Tony Kelley",
-        "rival_id": "tony-kelley",
+        "fecha": "2025-03-29",
+        "rival": "Steve Erceg",
+        "rival_id": "steve-erceg",
         "resultado": "G",
-        "metodo": "KO/TKO",
-        "asalto": 1
-      }
-    ],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": 6.1885,
-        "promedio_division": 3.6726
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": 5.7581,
-        "promedio_division": 3.6726
-      },
-      "precision_golpeo_pct": {
-        "peleador": 41.369,
-        "promedio_division": 43.6691
-      },
-      "defensa_golpeo_pct": {
-        "peleador": 54.5135,
-        "promedio_division": 56.3309
-      },
-      "derribos_por_minuto": {
-        "peleador": 0.0,
-        "promedio_division": 0.1023
-      },
-      "precision_derribos_pct": {
-        "peleador": 0.0,
-        "promedio_division": 35.3496
-      },
-      "defensa_derribos_pct": {
-        "peleador": 80.0,
-        "promedio_division": 64.6504
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": 0.0,
-        "promedio_division": 0.0318
-      }
-    },
-    "debutante": false
-  },
-  {
-    "id": "alexa-grasso",
-    "nombre": "Alexa Grasso",
-    "division": "Women's Flyweight",
-    "record": {
-      "ganadas": 8,
-      "perdidas": 5,
-      "empates": 1
-    },
-    "pais": "MX",
-    "apodo": null,
-    "edad": 32,
-    "estatura_cm": 165.1,
-    "alcance_cm": 167.6,
-    "guardia": "Orthodox",
-    "elo": [
-      {
-        "fecha": "2016-11-05",
-        "valor": 1516.0,
-        "division": "Women's Strawweight"
-      },
-      {
-        "fecha": "2017-02-04",
-        "valor": 1500.11,
-        "division": "Women's Strawweight"
-      },
-      {
-        "fecha": "2017-08-05",
-        "valor": 1516.13,
-        "division": "Women's Strawweight"
-      },
-      {
-        "fecha": "2018-05-19",
-        "valor": 1499.45,
-        "division": "Women's Strawweight"
-      },
-      {
-        "fecha": "2019-06-08",
-        "valor": 1516.23,
-        "division": "Women's Strawweight"
-      },
-      {
-        "fecha": "2019-09-21",
-        "valor": 1500.32,
-        "division": "Women's Strawweight"
-      },
-      {
-        "fecha": "2020-08-29",
-        "valor": 1517.37,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2021-02-13",
-        "valor": 1533.42,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2022-03-26",
-        "valor": 1549.87,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2022-10-15",
-        "valor": 1565.17,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2023-03-04",
-        "valor": 1586.42,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2024-09-14",
-        "valor": 1571.82,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2025-05-10",
-        "valor": 1556.66,
-        "division": "Women's Flyweight"
-      }
-    ],
-    "ultimas_peleas": [
-      {
-        "fecha": "2025-05-10",
-        "rival": "Natalia Silva",
-        "rival_id": "natalia-silva",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2024-09-14",
-        "rival": "Valentina Shevchenko",
-        "rival_id": "valentina-shevchenko",
-        "resultado": "P",
         "metodo": "Decision",
         "asalto": 5
       },
       {
-        "fecha": "2023-09-16",
-        "rival": "Valentina Shevchenko",
-        "rival_id": "valentina-shevchenko",
-        "resultado": "E",
-        "metodo": "Decision",
-        "asalto": 5
-      },
-      {
-        "fecha": "2023-03-04",
-        "rival": "Valentina Shevchenko",
-        "rival_id": "valentina-shevchenko",
-        "resultado": "G",
-        "metodo": "Submission",
-        "asalto": 4
-      },
-      {
-        "fecha": "2022-10-15",
-        "rival": "Viviane Araujo",
-        "rival_id": "viviane-araujo",
+        "fecha": "2024-11-02",
+        "rival": "Amir Albazi",
+        "rival_id": "amir-albazi",
         "resultado": "G",
         "metodo": "Decision",
         "asalto": 5
@@ -265,453 +560,486 @@
     ],
     "estadisticas": {
       "golpes_significativos_por_minuto": {
-        "peleador": 3.4909,
-        "promedio_division": 4.0188
+        "peleador": 3.8638,
+        "promedio_division": 3.388
       },
       "golpes_recibidos_por_minuto": {
-        "peleador": 3.7975,
-        "promedio_division": 4.0188
+        "peleador": 3.6896,
+        "promedio_division": 3.388
       },
       "precision_golpeo_pct": {
-        "peleador": 40.898,
-        "promedio_division": 43.2466
+        "peleador": 43.9859,
+        "promedio_division": 43.6608
       },
       "defensa_golpeo_pct": {
-        "peleador": 55.3645,
-        "promedio_division": 56.7534
+        "peleador": 59.9329,
+        "promedio_division": 56.3392
       },
       "derribos_por_minuto": {
-        "peleador": 0.0348,
-        "promedio_division": 0.0867
+        "peleador": 0.0927,
+        "promedio_division": 0.1205
       },
       "precision_derribos_pct": {
-        "peleador": 35.7143,
-        "promedio_division": 39.3899
+        "peleador": 41.25,
+        "promedio_division": 37.4582
       },
       "defensa_derribos_pct": {
-        "peleador": 47.5,
-        "promedio_division": 60.6101
+        "peleador": 67.4699,
+        "promedio_division": 62.5418
       },
       "intentos_sumision_por_minuto": {
-        "peleador": 0.0418,
-        "promedio_division": 0.0273
+        "peleador": 0.0253,
+        "promedio_division": 0.0417
       }
     },
     "debutante": false
   },
   {
-    "id": "alexia-thainara",
-    "nombre": "Alexia Thainara",
-    "division": "Women's Strawweight",
+    "id": "charles-johnson",
+    "nombre": "Charles Johnson",
+    "division": "Flyweight",
     "record": {
-      "ganadas": 2,
-      "perdidas": 0,
+      "ganadas": 9,
+      "perdidas": 7,
       "empates": 0
     },
-    "pais": "BR",
+    "pais": "US",
     "apodo": null,
-    "edad": 30,
-    "estatura_cm": 162.6,
-    "alcance_cm": 170.2,
-    "guardia": "Orthodox",
+    "edad": 35,
+    "estatura_cm": 175.3,
+    "alcance_cm": 177.8,
+    "guardia": "Switch",
     "elo": [
       {
-        "fecha": "2025-03-22",
-        "valor": 1517.6,
-        "division": "Women's Strawweight"
+        "fecha": "2022-07-23",
+        "valor": 1484.81,
+        "division": "Flyweight"
       },
       {
-        "fecha": "2025-09-27",
-        "valor": 1535.94,
-        "division": "Women's Strawweight"
+        "fecha": "2022-11-19",
+        "valor": 1499.49,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2023-01-14",
+        "valor": 1518.0,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2023-02-25",
+        "valor": 1484.0,
+        "division": "Catch Weight"
+      },
+      {
+        "fecha": "2023-04-29",
+        "valor": 1501.85,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2023-11-18",
+        "valor": 1485.76,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2024-02-03",
+        "valor": 1503.07,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2024-05-11",
+        "valor": 1519.07,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2024-07-13",
+        "valor": 1537.98,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2024-10-19",
+        "valor": 1552.88,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2025-03-01",
+        "valor": 1535.26,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2025-08-23",
+        "valor": 1552.63,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2026-01-24",
+        "valor": 1532.33,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2026-03-14",
+        "valor": 1548.02,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2026-06-27",
+        "valor": 1531.74,
+        "division": "Flyweight"
+      },
+      {
+        "fecha": "2026-08-15",
+        "valor": 1502.41,
+        "division": "Catch Weight"
       }
     ],
     "ultimas_peleas": [
       {
-        "fecha": "2025-09-27",
-        "rival": "Loma Lookboonmee",
-        "rival_id": "loma-lookboonmee",
+        "fecha": "2026-08-15",
+        "rival": "Eduardo Chapolin",
+        "rival_id": "eduardo-chapolin",
+        "resultado": "G",
+        "metodo": "Submission",
+        "asalto": 3
+      },
+      {
+        "fecha": "2026-06-27",
+        "rival": "Asu Almabayev",
+        "rival_id": "asu-almabayev",
+        "resultado": "P",
+        "metodo": "Submission",
+        "asalto": 3
+      },
+      {
+        "fecha": "2026-03-14",
+        "rival": "Bruno Silva",
+        "rival_id": "bruno-silva-flyweight",
         "resultado": "G",
         "metodo": "Decision",
         "asalto": 3
       },
       {
-        "fecha": "2025-03-22",
-        "rival": "Molly McCann",
-        "rival_id": "molly-mccann",
-        "resultado": "G",
-        "metodo": "Submission",
+        "fecha": "2026-01-24",
+        "rival": "Alex Perez",
+        "rival_id": "alex-perez",
+        "resultado": "P",
+        "metodo": "KO/TKO",
         "asalto": 1
+      },
+      {
+        "fecha": "2025-08-23",
+        "rival": "Lone'er Kavanagh",
+        "rival_id": "loneer-kavanagh",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 2
       }
     ],
     "estadisticas": {
       "golpes_significativos_por_minuto": {
-        "peleador": 2.8157,
-        "promedio_division": 4.0282
+        "peleador": 4.5835,
+        "promedio_division": 3.388
       },
       "golpes_recibidos_por_minuto": {
-        "peleador": 1.9966,
-        "promedio_division": 4.0282
+        "peleador": 3.9368,
+        "promedio_division": 3.388
       },
       "precision_golpeo_pct": {
-        "peleador": 42.9688,
-        "promedio_division": 44.4273
-      },
-      "defensa_golpeo_pct": {
-        "peleador": 52.439,
-        "promedio_division": 55.5727
-      },
-      "derribos_por_minuto": {
-        "peleador": 0.3072,
-        "promedio_division": 0.0893
-      },
-      "precision_derribos_pct": {
         "peleador": 50.0,
-        "promedio_division": 36.1111
-      },
-      "defensa_derribos_pct": {
-        "peleador": 100.0,
-        "promedio_division": 63.8889
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": 0.1536,
-        "promedio_division": 0.0287
-      }
-    },
-    "debutante": false
-  },
-  {
-    "id": "bruna-brasil",
-    "nombre": "Bruna Brasil",
-    "division": "Women's Strawweight",
-    "record": {
-      "ganadas": 2,
-      "perdidas": 4,
-      "empates": 0
-    },
-    "pais": "BR",
-    "apodo": null,
-    "edad": 32,
-    "estatura_cm": 167.6,
-    "alcance_cm": 165.1,
-    "guardia": "Orthodox",
-    "elo": [
-      {
-        "fecha": "2023-04-15",
-        "valor": 1481.62,
-        "division": "Women's Strawweight"
-      },
-      {
-        "fecha": "2023-07-22",
-        "valor": 1498.46,
-        "division": "Women's Strawweight"
-      },
-      {
-        "fecha": "2024-02-10",
-        "valor": 1484.57,
-        "division": "Women's Strawweight"
-      },
-      {
-        "fecha": "2024-07-27",
-        "valor": 1502.08,
-        "division": "Women's Strawweight"
-      },
-      {
-        "fecha": "2025-02-08",
-        "valor": 1483.85,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2026-02-07",
-        "valor": 1485.95,
-        "division": "Women's Strawweight"
-      }
-    ],
-    "ultimas_peleas": [
-      {
-        "fecha": "2026-02-07",
-        "rival": "Ketlen Souza",
-        "rival_id": "ketlen-souza",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2025-02-08",
-        "rival": "Wang Cong",
-        "rival_id": "wang-cong",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2024-07-27",
-        "rival": "Molly McCann",
-        "rival_id": "molly-mccann",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2024-02-10",
-        "rival": "Loma Lookboonmee",
-        "rival_id": "loma-lookboonmee",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2023-07-22",
-        "rival": "Shauna Bannon",
-        "rival_id": "shauna-bannon",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      }
-    ],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": 2.5702,
-        "promedio_division": 4.0282
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": 3.4121,
-        "promedio_division": 4.0282
-      },
-      "precision_golpeo_pct": {
-        "peleador": 56.3107,
-        "promedio_division": 44.4273
+        "promedio_division": 43.6608
       },
       "defensa_golpeo_pct": {
-        "peleador": 51.2658,
-        "promedio_division": 55.5727
+        "peleador": 53.9482,
+        "promedio_division": 56.3392
       },
       "derribos_por_minuto": {
-        "peleador": 0.1034,
-        "promedio_division": 0.0893
+        "peleador": 0.0284,
+        "promedio_division": 0.1205
       },
       "precision_derribos_pct": {
-        "peleador": 53.8462,
-        "promedio_division": 36.1111
+        "peleador": 16.129,
+        "promedio_division": 37.4582
       },
       "defensa_derribos_pct": {
-        "peleador": 68.1818,
-        "promedio_division": 63.8889
+        "peleador": 66.3793,
+        "promedio_division": 62.5418
       },
       "intentos_sumision_por_minuto": {
-        "peleador": 0.0,
-        "promedio_division": 0.0287
+        "peleador": 0.0284,
+        "promedio_division": 0.0417
       }
     },
     "debutante": false
   },
   {
-    "id": "bruno-lopes",
-    "nombre": "Bruno Lopes",
-    "division": "Light Heavyweight",
+    "id": "charles-oliveira",
+    "nombre": "Charles Oliveira",
+    "division": "Lightweight",
     "record": {
-      "ganadas": 1,
-      "perdidas": 1,
+      "ganadas": 25,
+      "perdidas": 11,
       "empates": 0
     },
     "pais": "BR",
     "apodo": null,
-    "edad": 32,
-    "estatura_cm": 188.0,
+    "edad": 37,
+    "estatura_cm": 177.8,
     "alcance_cm": 188.0,
     "guardia": "Orthodox",
     "elo": [
       {
-        "fecha": "2025-01-11",
-        "valor": 1516.7,
-        "division": "Light Heavyweight"
+        "fecha": "2010-08-01",
+        "valor": 1518.49,
+        "division": "Lightweight"
       },
       {
-        "fecha": "2025-05-31",
-        "valor": 1501.01,
-        "division": "Light Heavyweight"
+        "fecha": "2010-09-15",
+        "valor": 1536.74,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2010-12-11",
+        "valor": 1522.11,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2011-08-14",
+        "valor": 1505.1,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2012-01-28",
+        "valor": 1517.6,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2012-06-01",
+        "valor": 1534.47,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2012-09-22",
+        "valor": 1516.1,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2013-07-06",
+        "valor": 1498.73,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2014-02-15",
+        "valor": 1515.45,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2014-06-28",
+        "valor": 1532.41,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2014-12-12",
+        "valor": 1548.65,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2015-05-30",
+        "valor": 1566.26,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2015-08-23",
+        "valor": 1549.56,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2015-12-19",
+        "valor": 1564.66,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2016-08-27",
+        "valor": 1543.82,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2016-11-05",
+        "valor": 1527.3,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2017-04-08",
+        "valor": 1522.45,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2017-12-02",
+        "valor": 1506.74,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2018-06-09",
+        "valor": 1527.72,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2018-09-22",
+        "valor": 1543.24,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2018-12-15",
+        "valor": 1560.96,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2019-02-02",
+        "valor": 1579.54,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2019-05-18",
+        "valor": 1597.3,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2019-11-16",
+        "valor": 1610.0,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2020-03-14",
+        "valor": 1627.99,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2020-12-12",
+        "valor": 1646.32,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2021-05-15",
+        "valor": 1657.88,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2021-12-11",
+        "valor": 1674.96,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2022-05-07",
+        "valor": 1688.07,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2022-10-22",
+        "valor": 1668.39,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2023-06-10",
+        "valor": 1686.5,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2024-04-13",
+        "valor": 1667.01,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2024-11-16",
+        "valor": 1676.23,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2025-06-28",
+        "valor": 1651.09,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2025-10-11",
+        "valor": 1666.15,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2026-03-07",
+        "valor": 1676.32,
+        "division": "Lightweight"
       }
     ],
     "ultimas_peleas": [
       {
-        "fecha": "2025-05-31",
-        "rival": "Dustin Jacoby",
-        "rival_id": "dustin-jacoby",
+        "fecha": "2026-03-07",
+        "rival": "Max Holloway",
+        "rival_id": "max-holloway",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 5
+      },
+      {
+        "fecha": "2025-10-11",
+        "rival": "Mateusz Gamrot",
+        "rival_id": "mateusz-gamrot",
+        "resultado": "G",
+        "metodo": "Submission",
+        "asalto": 2
+      },
+      {
+        "fecha": "2025-06-28",
+        "rival": "Ilia Topuria",
+        "rival_id": "ilia-topuria",
         "resultado": "P",
         "metodo": "KO/TKO",
         "asalto": 1
       },
       {
-        "fecha": "2025-01-11",
-        "rival": "Magomed Gadzhiyasulov",
-        "rival_id": "magomed-gadzhiyasulov",
+        "fecha": "2024-11-16",
+        "rival": "Michael Chandler",
+        "rival_id": "michael-chandler",
         "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 5
+      },
+      {
+        "fecha": "2024-04-13",
+        "rival": "Arman Tsarukyan",
+        "rival_id": "arman-tsarukyan",
+        "resultado": "P",
         "metodo": "Decision",
         "asalto": 3
       }
     ],
     "estadisticas": {
       "golpes_significativos_por_minuto": {
-        "peleador": 2.1386,
-        "promedio_division": 3.4264
+        "peleador": 3.2888,
+        "promedio_division": 3.4523
       },
       "golpes_recibidos_por_minuto": {
-        "peleador": 2.8515,
-        "promedio_division": 3.4264
+        "peleador": 2.9671,
+        "promedio_division": 3.4523
       },
       "precision_golpeo_pct": {
-        "peleador": 45.5696,
-        "promedio_division": 46.9367
+        "peleador": 57.4487,
+        "promedio_division": 43.4896
       },
       "defensa_golpeo_pct": {
-        "peleador": 50.0,
-        "promedio_division": 53.0633
+        "peleador": 49.1243,
+        "promedio_division": 56.5104
       },
       "derribos_por_minuto": {
-        "peleador": 0.297,
-        "promedio_division": 0.0941
+        "peleador": 0.1328,
+        "promedio_division": 0.1082
       },
       "precision_derribos_pct": {
-        "peleador": 35.7143,
-        "promedio_division": 37.3265
+        "peleador": 38.806,
+        "promedio_division": 37.1485
       },
       "defensa_derribos_pct": {
-        "peleador": 100.0,
-        "promedio_division": 62.6735
+        "peleador": 51.8519,
+        "promedio_division": 62.8515
       },
       "intentos_sumision_por_minuto": {
-        "peleador": 0.0,
-        "promedio_division": 0.028
-      }
-    },
-    "debutante": false
-  },
-  {
-    "id": "casey-oneill",
-    "nombre": "Casey O'Neill",
-    "division": "Women's Flyweight",
-    "record": {
-      "ganadas": 5,
-      "perdidas": 2,
-      "empates": 0
-    },
-    "pais": "AU",
-    "apodo": null,
-    "edad": 28,
-    "estatura_cm": 167.6,
-    "alcance_cm": 175.3,
-    "guardia": "Orthodox",
-    "elo": [
-      {
-        "fecha": "2021-02-20",
-        "valor": 1516.84,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2021-06-19",
-        "valor": 1534.43,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2021-10-02",
-        "valor": 1550.33,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2022-02-12",
-        "valor": 1563.04,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2023-03-18",
-        "valor": 1544.79,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2023-12-16",
-        "valor": 1526.14,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2024-08-17",
-        "valor": 1542.47,
-        "division": "Women's Flyweight"
-      }
-    ],
-    "ultimas_peleas": [
-      {
-        "fecha": "2024-08-17",
-        "rival": "Luana Santos",
-        "rival_id": "luana-santos",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2023-12-16",
-        "rival": "Ariane da Silva",
-        "rival_id": "ariane-da-silva",
-        "resultado": "P",
-        "metodo": "Submission",
-        "asalto": 2
-      },
-      {
-        "fecha": "2023-03-18",
-        "rival": "Jennifer Maia",
-        "rival_id": "jennifer-maia",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2022-02-12",
-        "rival": "Roxanne Modafferi",
-        "rival_id": "roxanne-modafferi",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2021-10-02",
-        "rival": "Antonina Shevchenko",
-        "rival_id": "antonina-shevchenko",
-        "resultado": "G",
-        "metodo": "KO/TKO",
-        "asalto": 2
-      }
-    ],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": 7.8871,
-        "promedio_division": 4.0188
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": 5.6492,
-        "promedio_division": 4.0188
-      },
-      "precision_golpeo_pct": {
-        "peleador": 52.9651,
-        "promedio_division": 43.2466
-      },
-      "defensa_golpeo_pct": {
-        "peleador": 57.0377,
-        "promedio_division": 56.7534
-      },
-      "derribos_por_minuto": {
-        "peleador": 0.0968,
-        "promedio_division": 0.0867
-      },
-      "precision_derribos_pct": {
-        "peleador": 34.7826,
-        "promedio_division": 39.3899
-      },
-      "defensa_derribos_pct": {
-        "peleador": 70.0,
-        "promedio_division": 60.6101
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": 0.0484,
-        "promedio_division": 0.0273
+        "peleador": 0.1787,
+        "promedio_division": 0.0414
       }
     },
     "debutante": false
@@ -721,13 +1049,13 @@
     "nombre": "Chase Hooper",
     "division": "Lightweight",
     "record": {
-      "ganadas": 8,
-      "perdidas": 4,
+      "ganadas": 9,
+      "perdidas": 5,
       "empates": 0
     },
     "pais": "US",
     "apodo": null,
-    "edad": 26,
+    "edad": 27,
     "estatura_cm": 185.4,
     "alcance_cm": 188.0,
     "guardia": "Southpaw",
@@ -791,9 +1119,35 @@
         "fecha": "2025-08-16",
         "valor": 1563.36,
         "division": "Lightweight"
+      },
+      {
+        "fecha": "2026-03-28",
+        "valor": 1542.59,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2026-07-18",
+        "valor": 1556.5,
+        "division": "Lightweight"
       }
     ],
     "ultimas_peleas": [
+      {
+        "fecha": "2026-07-18",
+        "rival": "Mitch Ramirez",
+        "rival_id": "mitch-ramirez",
+        "resultado": "G",
+        "metodo": "Submission",
+        "asalto": 1
+      },
+      {
+        "fecha": "2026-03-28",
+        "rival": "Lance Gibson Jr.",
+        "rival_id": "lance-gibson-jr",
+        "resultado": "P",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      },
       {
         "fecha": "2025-08-16",
         "rival": "Alexander Hernandez",
@@ -817,740 +1171,1018 @@
         "resultado": "G",
         "metodo": "Submission",
         "asalto": 1
-      },
-      {
-        "fecha": "2024-05-11",
-        "rival": "Viacheslav Borshchev",
-        "rival_id": "viacheslav-borshchev",
-        "resultado": "G",
-        "metodo": "Submission",
-        "asalto": 2
-      },
-      {
-        "fecha": "2023-11-18",
-        "rival": "Jordan Leavitt",
-        "rival_id": "jordan-leavitt",
-        "resultado": "G",
-        "metodo": "Submission",
-        "asalto": 1
       }
     ],
     "estadisticas": {
       "golpes_significativos_por_minuto": {
-        "peleador": 5.2402,
-        "promedio_division": 3.4168
+        "peleador": 5.0,
+        "promedio_division": 3.4523
       },
       "golpes_recibidos_por_minuto": {
-        "peleador": 1.8341,
-        "promedio_division": 3.4168
+        "peleador": 1.9161,
+        "promedio_division": 3.4523
       },
       "precision_golpeo_pct": {
-        "peleador": 52.2088,
-        "promedio_division": 43.2541
+        "peleador": 51.0242,
+        "promedio_division": 43.4896
       },
       "defensa_golpeo_pct": {
-        "peleador": 51.0753,
-        "promedio_division": 56.7459
+        "peleador": 49.7608,
+        "promedio_division": 56.5104
       },
       "derribos_por_minuto": {
-        "peleador": 0.262,
+        "peleador": 0.2555,
         "promedio_division": 0.1082
       },
       "precision_derribos_pct": {
-        "peleador": 39.3939,
-        "promedio_division": 37.2227
+        "peleador": 37.8378,
+        "promedio_division": 37.1485
       },
       "defensa_derribos_pct": {
         "peleador": 58.3333,
-        "promedio_division": 62.7773
+        "promedio_division": 62.8515
       },
       "intentos_sumision_por_minuto": {
-        "peleador": 0.1209,
-        "promedio_division": 0.0417
+        "peleador": 0.1277,
+        "promedio_division": 0.0414
       }
     },
     "debutante": false
   },
   {
-    "id": "gabriella-fernandes",
-    "nombre": "Gabriella Fernandes",
-    "division": "Women's Flyweight",
+    "id": "chris-ewert",
+    "nombre": "Chris Ewert",
+    "division": "Light Heavyweight",
+    "record": {
+      "ganadas": 0,
+      "perdidas": 0,
+      "empates": 0
+    },
+    "pais": null,
+    "apodo": null,
+    "edad": 33,
+    "estatura_cm": 182.9,
+    "alcance_cm": 190.5,
+    "guardia": "Orthodox",
+    "elo": [],
+    "ultimas_peleas": [],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": null,
+        "promedio_division": 3.4371
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": null,
+        "promedio_division": 3.4371
+      },
+      "precision_golpeo_pct": {
+        "peleador": null,
+        "promedio_division": 47.12
+      },
+      "defensa_golpeo_pct": {
+        "peleador": null,
+        "promedio_division": 52.88
+      },
+      "derribos_por_minuto": {
+        "peleador": null,
+        "promedio_division": 0.0939
+      },
+      "precision_derribos_pct": {
+        "peleador": null,
+        "promedio_division": 37.4213
+      },
+      "defensa_derribos_pct": {
+        "peleador": null,
+        "promedio_division": 62.5787
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": null,
+        "promedio_division": 0.0281
+      }
+    },
+    "debutante": true
+  },
+  {
+    "id": "chris-gutierrez",
+    "nombre": "Chris Gutierrez",
+    "division": "Bantamweight",
+    "record": {
+      "ganadas": 10,
+      "perdidas": 4,
+      "empates": 1
+    },
+    "pais": "US",
+    "apodo": null,
+    "edad": 35,
+    "estatura_cm": 175.3,
+    "alcance_cm": 170.2,
+    "guardia": "Orthodox",
+    "elo": [
+      {
+        "fecha": "2018-11-30",
+        "valor": 1482.4,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2019-03-23",
+        "valor": 1499.21,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2019-08-10",
+        "valor": 1515.25,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2020-05-30",
+        "valor": 1517.6,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2021-02-13",
+        "valor": 1516.0,
+        "division": "Catch Weight"
+      },
+      {
+        "fecha": "2021-10-09",
+        "valor": 1530.55,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2022-03-26",
+        "valor": 1548.37,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2022-11-12",
+        "valor": 1563.06,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2023-04-15",
+        "valor": 1545.83,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2023-10-14",
+        "valor": 1561.87,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2023-12-09",
+        "valor": 1546.82,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2024-08-10",
+        "valor": 1560.67,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2025-04-26",
+        "valor": 1532.79,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2025-10-04",
+        "valor": 1544.13,
+        "division": "Bantamweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2025-10-04",
+        "rival": "Farid Basharat",
+        "rival_id": "farid-basharat",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2025-04-26",
+        "rival": "John Castaneda",
+        "rival_id": "john-castaneda",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2024-08-10",
+        "rival": "Quang Le",
+        "rival_id": "quang-le",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2023-12-09",
+        "rival": "Song Yadong",
+        "rival_id": "song-yadong",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 5
+      },
+      {
+        "fecha": "2023-10-14",
+        "rival": "Alatengheili",
+        "rival_id": "alatengheili",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 4.3961,
+        "promedio_division": 3.6912
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 2.6315,
+        "promedio_division": 3.6912
+      },
+      "precision_golpeo_pct": {
+        "peleador": 57.6,
+        "promedio_division": 43.789
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 65.4924,
+        "promedio_division": 56.211
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.0183,
+        "promedio_division": 0.1036
+      },
+      "precision_derribos_pct": {
+        "peleador": 30.0,
+        "promedio_division": 35.1194
+      },
+      "defensa_derribos_pct": {
+        "peleador": 70.3704,
+        "promedio_division": 64.8806
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0061,
+        "promedio_division": 0.0325
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "chris-padilla",
+    "nombre": "Chris Padilla",
+    "division": "Lightweight",
+    "record": {
+      "ganadas": 5,
+      "perdidas": 0,
+      "empates": 1
+    },
+    "pais": "US",
+    "apodo": null,
+    "edad": 31,
+    "estatura_cm": 175.3,
+    "alcance_cm": 188.0,
+    "guardia": "Orthodox",
+    "elo": [
+      {
+        "fecha": "2024-04-27",
+        "valor": 1517.6,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2024-09-07",
+        "valor": 1533.49,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2025-03-22",
+        "valor": 1547.58,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2025-11-08",
+        "valor": 1562.99,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2026-08-22",
+        "valor": 1580.98,
+        "division": "Lightweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-08-22",
+        "rival": "Nasrat Haqparast",
+        "rival_id": "nasrat-haqparast",
+        "resultado": "G",
+        "metodo": "Submission",
+        "asalto": 3
+      },
+      {
+        "fecha": "2026-04-11",
+        "rival": "MarQuel Mederos",
+        "rival_id": "marquel-mederos",
+        "resultado": "E",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2025-11-08",
+        "rival": "Ismael Bonfim",
+        "rival_id": "ismael-bonfim",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 2
+      },
+      {
+        "fecha": "2025-03-22",
+        "rival": "Jai Herbert",
+        "rival_id": "jai-herbert",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2024-09-07",
+        "rival": "Rongzhu",
+        "rival_id": "rongzhu",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 2
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 6.665,
+        "promedio_division": 3.4523
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 4.8486,
+        "promedio_division": 3.4523
+      },
+      "precision_golpeo_pct": {
+        "peleador": 54.4258,
+        "promedio_division": 43.4896
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 51.4663,
+        "promedio_division": 56.5104
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.0732,
+        "promedio_division": 0.1082
+      },
+      "precision_derribos_pct": {
+        "peleador": 29.4118,
+        "promedio_division": 37.1485
+      },
+      "defensa_derribos_pct": {
+        "peleador": 83.3333,
+        "promedio_division": 62.8515
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0293,
+        "promedio_division": 0.0414
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "cody-haddon",
+    "nombre": "Cody Haddon",
+    "division": "Bantamweight",
+    "record": {
+      "ganadas": 2,
+      "perdidas": 0,
+      "empates": 0
+    },
+    "pais": "AU",
+    "apodo": null,
+    "edad": 28,
+    "estatura_cm": 170.2,
+    "alcance_cm": 175.3,
+    "guardia": "Orthodox",
+    "elo": [
+      {
+        "fecha": "2024-10-12",
+        "valor": 1515.19,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2026-05-30",
+        "valor": 1533.42,
+        "division": "Bantamweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-05-30",
+        "rival": "Aoriqileng",
+        "rival_id": "aoriqileng",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 2
+      },
+      {
+        "fecha": "2024-10-12",
+        "rival": "Dan Argueta",
+        "rival_id": "dan-argueta",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 8.8805,
+        "promedio_division": 3.6912
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 2.7047,
+        "promedio_division": 3.6912
+      },
+      "precision_golpeo_pct": {
+        "peleador": 56.2857,
+        "promedio_division": 43.789
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 60.2649,
+        "promedio_division": 56.211
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.1803,
+        "promedio_division": 0.1036
+      },
+      "precision_derribos_pct": {
+        "peleador": 40.0,
+        "promedio_division": 35.1194
+      },
+      "defensa_derribos_pct": {
+        "peleador": 83.3333,
+        "promedio_division": 64.8806
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.0325
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "damian-pinas",
+    "nombre": "Damian Pinas",
+    "division": "Light Heavyweight",
     "record": {
       "ganadas": 3,
-      "perdidas": 2,
+      "perdidas": 0,
+      "empates": 0
+    },
+    "pais": "AW",
+    "apodo": null,
+    "edad": 24,
+    "estatura_cm": 185.4,
+    "alcance_cm": 200.7,
+    "guardia": "Orthodox",
+    "elo": [
+      {
+        "fecha": "2026-02-28",
+        "valor": 1517.6,
+        "division": "Middleweight"
+      },
+      {
+        "fecha": "2026-07-11",
+        "valor": 1535.13,
+        "division": "Middleweight"
+      },
+      {
+        "fecha": "2026-10-03",
+        "valor": 1549.7,
+        "division": "Middleweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-10-03",
+        "rival": "Andrey Pulyaev",
+        "rival_id": "andrey-pulyaev",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      },
+      {
+        "fecha": "2026-07-11",
+        "rival": "Cesar Almeida",
+        "rival_id": "cesar-almeida",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      },
+      {
+        "fecha": "2026-02-28",
+        "rival": "Wes Schultz",
+        "rival_id": "wes-schultz",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 5.3045,
+        "promedio_division": 3.4371
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 5.1866,
+        "promedio_division": 3.4371
+      },
+      "precision_golpeo_pct": {
+        "peleador": 71.4286,
+        "promedio_division": 47.12
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 40.5405,
+        "promedio_division": 52.88
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.0939
+      },
+      "precision_derribos_pct": {
+        "peleador": 0.0,
+        "promedio_division": 37.4213
+      },
+      "defensa_derribos_pct": {
+        "peleador": 85.7143,
+        "promedio_division": 62.5787
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.0281
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "diego-lopes",
+    "nombre": "Diego Lopes",
+    "division": "Lightweight",
+    "record": {
+      "ganadas": 7,
+      "perdidas": 3,
       "empates": 0
     },
     "pais": "BR",
     "apodo": null,
-    "edad": 32,
-    "estatura_cm": 167.6,
-    "alcance_cm": 167.6,
-    "guardia": "Southpaw",
-    "elo": [
-      {
-        "fecha": "2023-02-25",
-        "valor": 1483.97,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2023-06-17",
-        "valor": 1467.93,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2024-06-15",
-        "valor": 1485.41,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2024-11-23",
-        "valor": 1504.55,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2025-08-09",
-        "valor": 1520.38,
-        "division": "Women's Flyweight"
-      }
-    ],
-    "ultimas_peleas": [
-      {
-        "fecha": "2025-08-09",
-        "rival": "Julija Stoliarenko",
-        "rival_id": "julija-stoliarenko",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2024-11-23",
-        "rival": "Wang Cong",
-        "rival_id": "wang-cong",
-        "resultado": "G",
-        "metodo": "Submission",
-        "asalto": 2
-      },
-      {
-        "fecha": "2024-06-15",
-        "rival": "Carli Judice",
-        "rival_id": "carli-judice",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2023-06-17",
-        "rival": "Tereza Bleda",
-        "rival_id": "tereza-bleda",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2023-02-25",
-        "rival": "Jasmine Jasudavicius",
-        "rival_id": "jasmine-jasudavicius",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 3
-      }
-    ],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": 3.5602,
-        "promedio_division": 4.0188
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": 5.1877,
-        "promedio_division": 4.0188
-      },
-      "precision_golpeo_pct": {
-        "peleador": 48.0392,
-        "promedio_division": 43.2466
-      },
-      "defensa_golpeo_pct": {
-        "peleador": 52.2727,
-        "promedio_division": 56.7534
-      },
-      "derribos_por_minuto": {
-        "peleador": 0.0291,
-        "promedio_division": 0.0867
-      },
-      "precision_derribos_pct": {
-        "peleador": 18.1818,
-        "promedio_division": 39.3899
-      },
-      "defensa_derribos_pct": {
-        "peleador": 68.9655,
-        "promedio_division": 60.6101
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": 0.0145,
-        "promedio_division": 0.0273
-      }
-    },
-    "debutante": false
-  },
-  {
-    "id": "ignacio-bahamondes",
-    "nombre": "Ignacio Bahamondes",
-    "division": "Lightweight",
-    "record": {
-      "ganadas": 6,
-      "perdidas": 3,
-      "empates": 0
-    },
-    "pais": "CL",
-    "apodo": null,
-    "edad": 28,
-    "estatura_cm": 190.5,
-    "alcance_cm": 190.5,
+    "edad": 31,
+    "estatura_cm": 180.3,
+    "alcance_cm": 182.9,
     "guardia": "Orthodox",
     "elo": [
       {
-        "fecha": "2021-04-10",
-        "valor": 1485.56,
-        "division": "Lightweight"
+        "fecha": "2023-05-06",
+        "valor": 1487.64,
+        "division": "Featherweight"
       },
       {
-        "fecha": "2021-08-21",
-        "valor": 1506.4,
-        "division": "Lightweight"
+        "fecha": "2023-08-05",
+        "valor": 1507.45,
+        "division": "Featherweight"
       },
       {
-        "fecha": "2022-02-26",
-        "valor": 1523.73,
-        "division": "Lightweight"
+        "fecha": "2023-11-11",
+        "valor": 1527.66,
+        "division": "Featherweight"
       },
       {
-        "fecha": "2023-04-08",
+        "fecha": "2024-04-13",
+        "valor": 1547.12,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2024-06-29",
         "valor": 1516.0,
         "division": "Catch Weight"
       },
       {
-        "fecha": "2023-08-05",
-        "valor": 1508.07,
-        "division": "Lightweight"
-      },
-      {
-        "fecha": "2024-04-06",
-        "valor": 1524.17,
-        "division": "Lightweight"
-      },
-      {
         "fecha": "2024-09-14",
-        "valor": 1543.17,
-        "division": "Lightweight"
-      },
-      {
-        "fecha": "2025-03-08",
-        "valor": 1560.62,
-        "division": "Lightweight"
-      },
-      {
-        "fecha": "2025-06-21",
-        "valor": 1543.68,
-        "division": "Lightweight"
-      }
-    ],
-    "ultimas_peleas": [
-      {
-        "fecha": "2025-06-21",
-        "rival": "Rafael Fiziev",
-        "rival_id": "rafael-fiziev",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2025-03-08",
-        "rival": "Jalin Turner",
-        "rival_id": "jalin-turner",
-        "resultado": "G",
-        "metodo": "Submission",
-        "asalto": 1
-      },
-      {
-        "fecha": "2024-09-14",
-        "rival": "Manuel Torres",
-        "rival_id": "manuel-torres",
-        "resultado": "G",
-        "metodo": "KO/TKO",
-        "asalto": 1
-      },
-      {
-        "fecha": "2024-04-06",
-        "rival": "Christos Giagos",
-        "rival_id": "christos-giagos",
-        "resultado": "G",
-        "metodo": "KO/TKO",
-        "asalto": 1
-      },
-      {
-        "fecha": "2023-08-05",
-        "rival": "Ludovit Klein",
-        "rival_id": "ludovit-klein",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 3
-      }
-    ],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": 6.3306,
-        "promedio_division": 3.4168
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": 4.7633,
-        "promedio_division": 3.4168
-      },
-      "precision_golpeo_pct": {
-        "peleador": 44.4923,
-        "promedio_division": 43.2541
-      },
-      "defensa_golpeo_pct": {
-        "peleador": 54.662,
-        "promedio_division": 56.7459
-      },
-      "derribos_por_minuto": {
-        "peleador": 0.0,
-        "promedio_division": 0.1082
-      },
-      "precision_derribos_pct": {
-        "peleador": 0.0,
-        "promedio_division": 37.2227
-      },
-      "defensa_derribos_pct": {
-        "peleador": 69.2308,
-        "promedio_division": 62.7773
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": 0.0367,
-        "promedio_division": 0.0417
-      }
-    },
-    "debutante": false
-  },
-  {
-    "id": "israel-adesanya",
-    "nombre": "Israel Adesanya",
-    "division": "Middleweight",
-    "record": {
-      "ganadas": 13,
-      "perdidas": 5,
-      "empates": 0
-    },
-    "pais": "NG",
-    "apodo": null,
-    "edad": 36,
-    "estatura_cm": 193.0,
-    "alcance_cm": 203.2,
-    "guardia": "Switch",
-    "elo": [
-      {
-        "fecha": "2018-02-10",
-        "valor": 1516.71,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2018-04-14",
-        "valor": 1532.78,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2018-07-06",
-        "valor": 1552.28,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2018-11-03",
-        "valor": 1571.26,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2019-02-09",
-        "valor": 1590.76,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2019-04-13",
-        "valor": 1606.21,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2019-10-05",
-        "valor": 1625.73,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2020-03-07",
-        "valor": 1640.56,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2020-09-26",
-        "valor": 1655.25,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2021-03-06",
-        "valor": 1488.36,
-        "division": "Light Heavyweight"
-      },
-      {
-        "fecha": "2021-06-12",
-        "valor": 1668.23,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2022-02-12",
-        "valor": 1683.85,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2022-07-02",
-        "valor": 1695.45,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2022-11-12",
-        "valor": 1671.17,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2023-04-08",
-        "valor": 1684.29,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2023-09-09",
-        "valor": 1663.5,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2024-08-17",
-        "valor": 1643.97,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2025-02-01",
-        "valor": 1624.51,
-        "division": "Middleweight"
-      }
-    ],
-    "ultimas_peleas": [
-      {
-        "fecha": "2025-02-01",
-        "rival": "Nassourdine Imavov",
-        "rival_id": "nassourdine-imavov",
-        "resultado": "P",
-        "metodo": "KO/TKO",
-        "asalto": 2
-      },
-      {
-        "fecha": "2024-08-17",
-        "rival": "Dricus Du Plessis",
-        "rival_id": "dricus-du-plessis",
-        "resultado": "P",
-        "metodo": "Submission",
-        "asalto": 4
-      },
-      {
-        "fecha": "2023-09-09",
-        "rival": "Sean Strickland",
-        "rival_id": "sean-strickland",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 5
-      },
-      {
-        "fecha": "2023-04-08",
-        "rival": "Alex Pereira",
-        "rival_id": "alex-pereira",
-        "resultado": "G",
-        "metodo": "KO/TKO",
-        "asalto": 2
-      },
-      {
-        "fecha": "2022-11-12",
-        "rival": "Alex Pereira",
-        "rival_id": "alex-pereira",
-        "resultado": "P",
-        "metodo": "KO/TKO",
-        "asalto": 5
-      }
-    ],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": 4.0926,
-        "promedio_division": 3.2505
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": 3.1081,
-        "promedio_division": 3.2505
-      },
-      "precision_golpeo_pct": {
-        "peleador": 48.1437,
-        "promedio_division": 46.0047
-      },
-      "defensa_golpeo_pct": {
-        "peleador": 57.0413,
-        "promedio_division": 53.9953
-      },
-      "derribos_por_minuto": {
-        "peleador": 0.0034,
-        "promedio_division": 0.0998
-      },
-      "precision_derribos_pct": {
-        "peleador": 11.1111,
-        "promedio_division": 37.2517
-      },
-      "defensa_derribos_pct": {
-        "peleador": 78.4946,
-        "promedio_division": 62.7483
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": 0.0103,
-        "promedio_division": 0.0391
-      }
-    },
-    "debutante": false
-  },
-  {
-    "id": "joe-pyfer",
-    "nombre": "Joe Pyfer",
-    "division": "Middleweight",
-    "record": {
-      "ganadas": 6,
-      "perdidas": 1,
-      "empates": 0
-    },
-    "pais": "US",
-    "apodo": null,
-    "edad": 29,
-    "estatura_cm": 188.0,
-    "alcance_cm": 190.5,
-    "guardia": "Orthodox",
-    "elo": [
-      {
-        "fecha": "2022-09-17",
-        "valor": 1515.03,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2023-04-08",
-        "valor": 1534.4,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2023-10-07",
-        "valor": 1550.48,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2024-02-10",
-        "valor": 1535.09,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2024-06-29",
-        "valor": 1550.13,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2025-06-07",
-        "valor": 1566.12,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2025-10-04",
-        "valor": 1582.41,
-        "division": "Middleweight"
-      }
-    ],
-    "ultimas_peleas": [
-      {
-        "fecha": "2025-10-04",
-        "rival": "Abus Magomedov",
-        "rival_id": "abus-magomedov",
-        "resultado": "G",
-        "metodo": "Submission",
-        "asalto": 2
-      },
-      {
-        "fecha": "2025-06-07",
-        "rival": "Kelvin Gastelum",
-        "rival_id": "kelvin-gastelum",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2024-06-29",
-        "rival": "Marc-Andre Barriault",
-        "rival_id": "marcandre-barriault",
-        "resultado": "G",
-        "metodo": "KO/TKO",
-        "asalto": 1
-      },
-      {
-        "fecha": "2024-02-10",
-        "rival": "Jack Hermansson",
-        "rival_id": "jack-hermansson",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 5
-      },
-      {
-        "fecha": "2023-10-07",
-        "rival": "Abdul Razak Alhassan",
-        "rival_id": "abdul-razak-alhassan",
-        "resultado": "G",
-        "metodo": "Submission",
-        "asalto": 2
-      }
-    ],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": 3.4757,
-        "promedio_division": 3.2505
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": 3.1554,
-        "promedio_division": 3.2505
-      },
-      "precision_golpeo_pct": {
-        "peleador": 42.1359,
-        "promedio_division": 46.0047
-      },
-      "defensa_golpeo_pct": {
-        "peleador": 54.186,
-        "promedio_division": 53.9953
-      },
-      "derribos_por_minuto": {
-        "peleador": 0.0641,
-        "promedio_division": 0.0998
-      },
-      "precision_derribos_pct": {
-        "peleador": 25.0,
-        "promedio_division": 37.2517
-      },
-      "defensa_derribos_pct": {
-        "peleador": 50.0,
-        "promedio_division": 62.7483
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": 0.0641,
-        "promedio_division": 0.0391
-      }
-    },
-    "debutante": false
-  },
-  {
-    "id": "julian-erosa",
-    "nombre": "Julian Erosa",
-    "division": "Featherweight",
-    "record": {
-      "ganadas": 9,
-      "perdidas": 8,
-      "empates": 0
-    },
-    "pais": "US",
-    "apodo": null,
-    "edad": 36,
-    "estatura_cm": 185.4,
-    "alcance_cm": 188.0,
-    "guardia": "Southpaw",
-    "elo": [
-      {
-        "fecha": "2015-12-11",
-        "valor": 1516.0,
-        "division": "Lightweight"
-      },
-      {
-        "fecha": "2016-03-05",
-        "valor": 1482.4,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2018-11-10",
-        "valor": 1497.59,
-        "division": "Lightweight"
-      },
-      {
-        "fecha": "2019-03-09",
-        "valor": 1467.21,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2019-05-18",
-        "valor": 1452.03,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2020-06-27",
-        "valor": 1517.6,
-        "division": "Catch Weight"
-      },
-      {
-        "fecha": "2021-02-20",
-        "valor": 1472.17,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2021-06-19",
-        "valor": 1456.07,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2021-09-04",
-        "valor": 1534.31,
-        "division": "Catch Weight"
-      },
-      {
-        "fecha": "2022-02-05",
-        "valor": 1474.17,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2022-09-10",
-        "valor": 1494.04,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2022-12-17",
-        "valor": 1478.74,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2023-04-29",
-        "valor": 1462.21,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2024-03-23",
-        "valor": 1481.8,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2024-07-13",
-        "valor": 1500.47,
+        "valor": 1565.32,
         "division": "Featherweight"
       },
       {
         "fecha": "2025-04-12",
-        "valor": 1522.27,
+        "valor": 1553.96,
         "division": "Featherweight"
       },
       {
-        "fecha": "2025-05-17",
-        "valor": 1508.21,
+        "fecha": "2025-09-13",
+        "valor": 1572.46,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2026-01-31",
+        "valor": 1561.28,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2026-06-14",
+        "valor": 1580.78,
         "division": "Featherweight"
       }
     ],
     "ultimas_peleas": [
       {
+        "fecha": "2026-06-14",
+        "rival": "Steve Garcia",
+        "rival_id": "steve-garcia",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 2
+      },
+      {
+        "fecha": "2026-01-31",
+        "rival": "Alexander Volkanovski",
+        "rival_id": "alexander-volkanovski",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 5
+      },
+      {
+        "fecha": "2025-09-13",
+        "rival": "Jean Silva",
+        "rival_id": "jean-silva",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 2
+      },
+      {
+        "fecha": "2025-04-12",
+        "rival": "Alexander Volkanovski",
+        "rival_id": "alexander-volkanovski",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 5
+      },
+      {
+        "fecha": "2024-09-14",
+        "rival": "Brian Ortega",
+        "rival_id": "brian-ortega",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 3.9448,
+        "promedio_division": 3.4523
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 4.6791,
+        "promedio_division": 3.4523
+      },
+      "precision_golpeo_pct": {
+        "peleador": 47.0468,
+        "promedio_division": 43.4896
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 47.2062,
+        "promedio_division": 56.5104
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.0598,
+        "promedio_division": 0.1082
+      },
+      "precision_derribos_pct": {
+        "peleador": 46.6667,
+        "promedio_division": 37.1485
+      },
+      "defensa_derribos_pct": {
+        "peleador": 74.1935,
+        "promedio_division": 62.8515
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0683,
+        "promedio_division": 0.0414
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "ethyn-ewing",
+    "nombre": "Ethyn Ewing",
+    "division": "Bantamweight",
+    "record": {
+      "ganadas": 2,
+      "perdidas": 0,
+      "empates": 0
+    },
+    "pais": "US",
+    "apodo": null,
+    "edad": 30,
+    "estatura_cm": 167.6,
+    "alcance_cm": 175.3,
+    "guardia": "Orthodox",
+    "elo": [
+      {
+        "fecha": "2025-11-15",
+        "valor": 1516.0,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2026-04-04",
+        "valor": 1517.6,
+        "division": "Bantamweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-04-04",
+        "rival": "Rafael Estevam",
+        "rival_id": "rafael-estevam",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 3
+      },
+      {
+        "fecha": "2025-11-15",
+        "rival": "Malcolm Wellmaker",
+        "rival_id": "malcolm-wellmaker",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 9.7159,
+        "promedio_division": 3.6912
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 3.75,
+        "promedio_division": 3.6912
+      },
+      "precision_golpeo_pct": {
+        "peleador": 57.868,
+        "promedio_division": 43.789
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 76.2162,
+        "promedio_division": 56.211
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.1036
+      },
+      "precision_derribos_pct": {
+        "peleador": null,
+        "promedio_division": 35.1194
+      },
+      "defensa_derribos_pct": {
+        "peleador": 100.0,
+        "promedio_division": 64.8806
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.0325
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "jacqueline-cavalcanti",
+    "nombre": "Jacqueline Cavalcanti",
+    "division": "Women's Bantamweight",
+    "record": {
+      "ganadas": 5,
+      "perdidas": 1,
+      "empates": 0
+    },
+    "pais": "PT",
+    "apodo": null,
+    "edad": 29,
+    "estatura_cm": 172.7,
+    "alcance_cm": 177.8,
+    "guardia": "Orthodox",
+    "elo": [
+      {
+        "fecha": "2023-09-02",
+        "valor": 1516.0,
+        "division": "Catch Weight"
+      },
+      {
+        "fecha": "2024-08-24",
+        "valor": 1516.11,
+        "division": "Women's Bantamweight"
+      },
+      {
+        "fecha": "2024-09-28",
+        "valor": 1532.95,
+        "division": "Women's Bantamweight"
+      },
+      {
+        "fecha": "2025-02-15",
+        "valor": 1547.94,
+        "division": "Women's Bantamweight"
+      },
+      {
+        "fecha": "2025-11-08",
+        "valor": 1562.55,
+        "division": "Women's Bantamweight"
+      },
+      {
+        "fecha": "2026-05-16",
+        "valor": 1545.39,
+        "division": "Women's Bantamweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-05-16",
+        "rival": "Ketlen Vieira",
+        "rival_id": "ketlen-vieira",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2025-11-08",
+        "rival": "Mayra Bueno Silva",
+        "rival_id": "mayra-bueno-silva",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2025-02-15",
+        "rival": "Julia Avila",
+        "rival_id": "julia-avila",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2024-09-28",
+        "rival": "Nora Cornolle",
+        "rival_id": "nora-cornolle",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2024-08-24",
+        "rival": "Josiane Nunes",
+        "rival_id": "josiane-nunes",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 4.68,
+        "promedio_division": 3.6879
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 3.0533,
+        "promedio_division": 3.6879
+      },
+      "precision_golpeo_pct": {
+        "peleador": 43.985,
+        "promedio_division": 45.5654
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 61.4478,
+        "promedio_division": 54.4346
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.0838
+      },
+      "precision_derribos_pct": {
+        "peleador": 0.0,
+        "promedio_division": 38.7665
+      },
+      "defensa_derribos_pct": {
+        "peleador": 84.2105,
+        "promedio_division": 61.2335
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.0271
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "jared-gordon",
+    "nombre": "Jared Gordon",
+    "division": "Catch Weight",
+    "record": {
+      "ganadas": 9,
+      "perdidas": 9,
+      "empates": 0
+    },
+    "pais": "US",
+    "apodo": null,
+    "edad": 38,
+    "estatura_cm": 175.3,
+    "alcance_cm": 172.7,
+    "guardia": "Orthodox",
+    "elo": [
+      {
+        "fecha": "2017-06-25",
+        "valor": 1517.6,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2017-10-28",
+        "valor": 1516.0,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2018-02-18",
+        "valor": 1498.53,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2018-12-15",
+        "valor": 1482.6,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2019-06-29",
+        "valor": 1497.91,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2019-11-16",
+        "valor": 1485.21,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2020-07-15",
+        "valor": 1532.13,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2021-02-20",
+        "valor": 1547.35,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2021-10-02",
+        "valor": 1504.2,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2022-04-30",
+        "valor": 1487.52,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2022-08-20",
+        "valor": 1506.49,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2022-12-10",
+        "valor": 1492.55,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2023-11-11",
+        "valor": 1512.89,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2024-06-22",
+        "valor": 1499.19,
+        "division": "Lightweight"
+      },
+      {
         "fecha": "2025-05-17",
+        "valor": 1519.08,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2025-09-13",
+        "valor": 1501.9,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2026-05-09",
+        "valor": 1486.47,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2026-11-14",
+        "valor": 1469.54,
+        "division": "Lightweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-11-14",
         "rival": "Melquizael Costa",
         "rival_id": "melquizael-costa",
         "resultado": "P",
@@ -1558,1565 +2190,478 @@
         "asalto": 3
       },
       {
-        "fecha": "2025-04-12",
-        "rival": "Darren Elkins",
-        "rival_id": "darren-elkins",
-        "resultado": "G",
-        "metodo": "KO/TKO",
-        "asalto": 1
-      },
-      {
-        "fecha": "2024-07-13",
-        "rival": "Christian Rodriguez",
-        "rival_id": "christian-rodriguez",
-        "resultado": "G",
+        "fecha": "2026-05-09",
+        "rival": "Jim Miller",
+        "rival_id": "jim-miller",
+        "resultado": "P",
         "metodo": "Submission",
         "asalto": 1
       },
       {
-        "fecha": "2024-03-23",
-        "rival": "Ricardo Ramos",
-        "rival_id": "ricardo-ramos",
-        "resultado": "G",
-        "metodo": "Submission",
-        "asalto": 1
-      },
-      {
-        "fecha": "2023-04-29",
-        "rival": "Fernando Padilla",
-        "rival_id": "fernando-padilla",
+        "fecha": "2025-09-13",
+        "rival": "Rafa Garcia",
+        "rival_id": "rafa-garcia",
         "resultado": "P",
         "metodo": "KO/TKO",
+        "asalto": 3
+      },
+      {
+        "fecha": "2025-05-17",
+        "rival": "Thiago Moises",
+        "rival_id": "thiago-moises",
+        "resultado": "G",
+        "metodo": "KO/TKO",
         "asalto": 1
+      },
+      {
+        "fecha": "2024-06-22",
+        "rival": "Nasrat Haqparast",
+        "rival_id": "nasrat-haqparast",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 3
       }
     ],
     "estadisticas": {
       "golpes_significativos_por_minuto": {
-        "peleador": 5.9063,
-        "promedio_division": 3.7305
+        "peleador": 5.2588,
+        "promedio_division": 4.1656
       },
       "golpes_recibidos_por_minuto": {
-        "peleador": 6.1771,
-        "promedio_division": 3.7305
+        "peleador": 4.0744,
+        "promedio_division": 4.1656
       },
       "precision_golpeo_pct": {
-        "peleador": 47.1714,
-        "promedio_division": 44.2137
+        "peleador": 53.4466,
+        "promedio_division": 46.2695
       },
       "defensa_golpeo_pct": {
-        "peleador": 48.9673,
-        "promedio_division": 55.7863
+        "peleador": 55.621,
+        "promedio_division": 53.7305
       },
       "derribos_por_minuto": {
-        "peleador": 0.1042,
-        "promedio_division": 0.1041
+        "peleador": 0.1376,
+        "promedio_division": 0.1087
       },
       "precision_derribos_pct": {
-        "peleador": 41.6667,
-        "promedio_division": 37.3154
+        "peleador": 34.5679,
+        "promedio_division": 44.0605
       },
       "defensa_derribos_pct": {
-        "peleador": 55.5556,
-        "promedio_division": 62.6846
+        "peleador": 60.4651,
+        "promedio_division": 55.9395
       },
       "intentos_sumision_por_minuto": {
-        "peleador": 0.0313,
-        "promedio_division": 0.0356
+        "peleador": 0.0,
+        "promedio_division": 0.0304
       }
     },
     "debutante": false
   },
   {
-    "id": "kyle-nelson",
-    "nombre": "Kyle Nelson",
-    "division": "Lightweight",
+    "id": "john-yannis",
+    "nombre": "John Yannis",
+    "division": "Featherweight",
     "record": {
-      "ganadas": 5,
-      "perdidas": 5,
-      "empates": 1
+      "ganadas": 1,
+      "perdidas": 2,
+      "empates": 0
     },
-    "pais": "CA",
+    "pais": null,
     "apodo": null,
-    "edad": 34,
-    "estatura_cm": 180.3,
-    "alcance_cm": 180.3,
-    "guardia": "Switch",
+    "edad": 32,
+    "estatura_cm": 170.2,
+    "alcance_cm": 177.8,
+    "guardia": "Southpaw",
     "elo": [
       {
-        "fecha": "2018-12-08",
-        "valor": 1484.21,
-        "division": "Lightweight"
-      },
-      {
-        "fecha": "2019-05-04",
+        "fecha": "2025-08-02",
         "valor": 1481.55,
         "division": "Featherweight"
       },
       {
-        "fecha": "2019-09-21",
-        "valor": 1500.08,
-        "division": "Featherweight"
+        "fecha": "2026-04-18",
+        "valor": 1517.6,
+        "division": "Bantamweight"
       },
       {
-        "fecha": "2020-09-12",
-        "valor": 1483.37,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2022-07-23",
-        "valor": 1467.69,
-        "division": "Lightweight"
-      },
-      {
-        "fecha": "2023-06-10",
-        "valor": 1500.86,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2023-09-16",
-        "valor": 1517.58,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2024-03-30",
-        "valor": 1536.13,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2024-09-07",
-        "valor": 1519.31,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2025-10-18",
-        "valor": 1485.66,
-        "division": "Lightweight"
+        "fecha": "2026-06-06",
+        "valor": 1502.53,
+        "division": "Bantamweight"
       }
     ],
     "ultimas_peleas": [
       {
-        "fecha": "2025-10-18",
-        "rival": "Matt Frevola",
-        "rival_id": "matt-frevola",
-        "resultado": "G",
+        "fecha": "2026-06-06",
+        "rival": "Marcus McGhee",
+        "rival_id": "marcus-mcghee",
+        "resultado": "P",
         "metodo": "Decision",
         "asalto": 3
       },
       {
-        "fecha": "2024-09-07",
-        "rival": "Steve Garcia",
-        "rival_id": "steve-garcia",
-        "resultado": "P",
-        "metodo": "KO/TKO",
-        "asalto": 1
-      },
-      {
-        "fecha": "2024-03-30",
-        "rival": "Bill Algeo",
-        "rival_id": "bill-algeo",
+        "fecha": "2026-04-18",
+        "rival": "Jamie Siraj",
+        "rival_id": "jamie-siraj",
         "resultado": "G",
         "metodo": "KO/TKO",
         "asalto": 1
       },
       {
-        "fecha": "2023-09-16",
-        "rival": "Fernando Padilla",
-        "rival_id": "fernando-padilla",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2023-06-10",
-        "rival": "Blake Bilder",
-        "rival_id": "blake-bilder",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      }
-    ],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": 3.4082,
-        "promedio_division": 3.4168
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": 3.6555,
-        "promedio_division": 3.4168
-      },
-      "precision_golpeo_pct": {
-        "peleador": 50.2024,
-        "promedio_division": 43.2541
-      },
-      "defensa_golpeo_pct": {
-        "peleador": 55.9603,
-        "promedio_division": 56.7459
-      },
-      "derribos_por_minuto": {
-        "peleador": 0.055,
-        "promedio_division": 0.1082
-      },
-      "precision_derribos_pct": {
-        "peleador": 22.2222,
-        "promedio_division": 37.2227
-      },
-      "defensa_derribos_pct": {
-        "peleador": 50.0,
-        "promedio_division": 62.7773
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": 0.0,
-        "promedio_division": 0.0417
-      }
-    },
-    "debutante": false
-  },
-  {
-    "id": "lance-gibson-jr",
-    "nombre": "Lance Gibson Jr.",
-    "division": "Lightweight",
-    "record": {
-      "ganadas": 0,
-      "perdidas": 1,
-      "empates": 0
-    },
-    "pais": "CA",
-    "apodo": null,
-    "edad": 31,
-    "estatura_cm": 175.3,
-    "alcance_cm": 182.9,
-    "guardia": "Switch",
-    "elo": [
-      {
-        "fecha": "2025-12-13",
-        "valor": 1483.19,
-        "division": "Catch Weight"
-      }
-    ],
-    "ultimas_peleas": [
-      {
-        "fecha": "2025-12-13",
-        "rival": "King Green",
-        "rival_id": "king-green",
+        "fecha": "2025-08-02",
+        "rival": "Austin Bashi",
+        "rival_id": "austin-bashi",
         "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 3
+        "metodo": "Submission",
+        "asalto": 1
       }
     ],
     "estadisticas": {
       "golpes_significativos_por_minuto": {
-        "peleador": 2.0,
-        "promedio_division": 3.4168
+        "peleador": 0.0,
+        "promedio_division": 3.7604
       },
       "golpes_recibidos_por_minuto": {
-        "peleador": 4.3333,
-        "promedio_division": 3.4168
+        "peleador": 0.5479,
+        "promedio_division": 3.7604
       },
       "precision_golpeo_pct": {
-        "peleador": 41.6667,
-        "promedio_division": 43.2541
+        "peleador": 0.0,
+        "promedio_division": 44.3594
       },
       "defensa_golpeo_pct": {
-        "peleador": 53.9007,
-        "promedio_division": 56.7459
+        "peleador": 71.4286,
+        "promedio_division": 55.6406
       },
       "derribos_por_minuto": {
-        "peleador": 0.1333,
-        "promedio_division": 0.1082
+        "peleador": 0.0,
+        "promedio_division": 0.1042
       },
       "precision_derribos_pct": {
-        "peleador": 66.6667,
-        "promedio_division": 37.2227
+        "peleador": null,
+        "promedio_division": 37.1413
       },
       "defensa_derribos_pct": {
-        "peleador": 50.0,
-        "promedio_division": 62.7773
+        "peleador": 0.0,
+        "promedio_division": 62.8587
       },
       "intentos_sumision_por_minuto": {
         "peleador": 0.0,
-        "promedio_division": 0.0417
+        "promedio_division": 0.0352
       }
     },
     "debutante": false
   },
   {
-    "id": "lerryan-douglas",
-    "nombre": "Lerryan Douglas",
-    "division": "Featherweight",
-    "record": {
-      "ganadas": 0,
-      "perdidas": 0,
-      "empates": 0
-    },
-    "pais": "BR",
-    "apodo": null,
-    "edad": 30,
-    "estatura_cm": 175.3,
-    "alcance_cm": 182.9,
-    "guardia": "Orthodox",
-    "elo": [],
-    "ultimas_peleas": [],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": null,
-        "promedio_division": 3.7305
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": null,
-        "promedio_division": 3.7305
-      },
-      "precision_golpeo_pct": {
-        "peleador": null,
-        "promedio_division": 44.2137
-      },
-      "defensa_golpeo_pct": {
-        "peleador": null,
-        "promedio_division": 55.7863
-      },
-      "derribos_por_minuto": {
-        "peleador": null,
-        "promedio_division": 0.1041
-      },
-      "precision_derribos_pct": {
-        "peleador": null,
-        "promedio_division": 37.3154
-      },
-      "defensa_derribos_pct": {
-        "peleador": null,
-        "promedio_division": 62.6846
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": null,
-        "promedio_division": 0.0356
-      }
-    },
-    "debutante": true
-  },
-  {
-    "id": "mansur-abdulmalik",
-    "nombre": "Mansur Abdul-Malik",
-    "division": "Middleweight",
+    "id": "junior-tafa",
+    "nombre": "Junior Tafa",
+    "division": "Catch Weight",
     "record": {
       "ganadas": 3,
-      "perdidas": 0,
+      "perdidas": 6,
+      "empates": 0
+    },
+    "pais": "AU",
+    "apodo": null,
+    "edad": 30,
+    "estatura_cm": 190.5,
+    "alcance_cm": 190.5,
+    "guardia": "Orthodox",
+    "elo": [
+      {
+        "fecha": "2023-04-22",
+        "valor": 1484.81,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2023-08-26",
+        "valor": 1503.6,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2024-02-17",
+        "valor": 1488.31,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2024-08-17",
+        "valor": 1470.38,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2024-10-12",
+        "valor": 1489.48,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2025-07-12",
+        "valor": 1480.74,
+        "division": "Light Heavyweight"
+      },
+      {
+        "fecha": "2026-01-31",
+        "valor": 1465.05,
+        "division": "Light Heavyweight"
+      },
+      {
+        "fecha": "2026-05-02",
+        "valor": 1483.53,
+        "division": "Light Heavyweight"
+      },
+      {
+        "fecha": "2026-06-06",
+        "valor": 1468.47,
+        "division": "Light Heavyweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-06-06",
+        "rival": "Iwo Baraniewski",
+        "rival_id": "iwo-baraniewski",
+        "resultado": "P",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      },
+      {
+        "fecha": "2026-05-02",
+        "rival": "Kevin Christian",
+        "rival_id": "kevin-christian",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      },
+      {
+        "fecha": "2026-01-31",
+        "rival": "Billy Elekana",
+        "rival_id": "billy-elekana",
+        "resultado": "P",
+        "metodo": "Submission",
+        "asalto": 2
+      },
+      {
+        "fecha": "2025-07-12",
+        "rival": "Tuco Tokkos",
+        "rival_id": "tuco-tokkos",
+        "resultado": "P",
+        "metodo": "Submission",
+        "asalto": 2
+      },
+      {
+        "fecha": "2024-10-12",
+        "rival": "Sean Sharaf",
+        "rival_id": "sean-sharaf",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 2
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 3.5305,
+        "promedio_division": 4.1656
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 2.7008,
+        "promedio_division": 4.1656
+      },
+      "precision_golpeo_pct": {
+        "peleador": 52.0833,
+        "promedio_division": 46.2695
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 52.4845,
+        "promedio_division": 53.7305
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.1087
+      },
+      "precision_derribos_pct": {
+        "peleador": null,
+        "promedio_division": 44.0605
+      },
+      "defensa_derribos_pct": {
+        "peleador": 72.7273,
+        "promedio_division": 55.9395
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.0304
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "king-green",
+    "nombre": "King Green",
+    "division": "Catch Weight",
+    "record": {
+      "ganadas": 17,
+      "perdidas": 13,
       "empates": 1
     },
     "pais": "US",
     "apodo": null,
-    "edad": 28,
-    "estatura_cm": 188.0,
-    "alcance_cm": 203.2,
-    "guardia": "Orthodox",
-    "elo": [
-      {
-        "fecha": "2024-11-09",
-        "valor": 1516.75,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2025-02-22",
-        "valor": 1533.5,
-        "division": "Middleweight"
-      },
-      {
-        "fecha": "2025-12-06",
-        "valor": 1547.72,
-        "division": "Middleweight"
-      }
-    ],
-    "ultimas_peleas": [
-      {
-        "fecha": "2025-12-06",
-        "rival": "Antonio Trocoli",
-        "rival_id": "antonio-trocoli",
-        "resultado": "G",
-        "metodo": "Submission",
-        "asalto": 1
-      },
-      {
-        "fecha": "2025-06-14",
-        "rival": "Cody Brundage",
-        "rival_id": "cody-brundage",
-        "resultado": "E",
-        "metodo": "Other",
-        "asalto": 3
-      },
-      {
-        "fecha": "2025-02-22",
-        "rival": "Nick Klein",
-        "rival_id": "nick-klein",
-        "resultado": "G",
-        "metodo": "KO/TKO",
-        "asalto": 2
-      },
-      {
-        "fecha": "2024-11-09",
-        "rival": "Dusko Todorovic",
-        "rival_id": "dusko-todorovic",
-        "resultado": "G",
-        "metodo": "KO/TKO",
-        "asalto": 1
-      }
-    ],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": 3.7145,
-        "promedio_division": 3.2505
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": 2.7968,
-        "promedio_division": 3.2505
-      },
-      "precision_golpeo_pct": {
-        "peleador": 46.7033,
-        "promedio_division": 46.0047
-      },
-      "defensa_golpeo_pct": {
-        "peleador": 48.3871,
-        "promedio_division": 53.9953
-      },
-      "derribos_por_minuto": {
-        "peleador": 0.0874,
-        "promedio_division": 0.0998
-      },
-      "precision_derribos_pct": {
-        "peleador": 50.0,
-        "promedio_division": 37.2517
-      },
-      "defensa_derribos_pct": {
-        "peleador": 90.0,
-        "promedio_division": 62.7483
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": 0.0437,
-        "promedio_division": 0.0391
-      }
-    },
-    "debutante": false
-  },
-  {
-    "id": "marcin-tybura",
-    "nombre": "Marcin Tybura",
-    "division": "Heavyweight",
-    "record": {
-      "ganadas": 14,
-      "perdidas": 9,
-      "empates": 0
-    },
-    "pais": "PL",
-    "apodo": null,
     "edad": 40,
-    "estatura_cm": 190.5,
-    "alcance_cm": 198.1,
+    "estatura_cm": 177.8,
+    "alcance_cm": 180.3,
     "guardia": "Orthodox",
     "elo": [
       {
-        "fecha": "2016-04-10",
-        "valor": 1484.13,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2016-08-06",
-        "valor": 1501.72,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2017-03-04",
-        "valor": 1520.16,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2017-06-17",
-        "valor": 1538.47,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2017-11-18",
-        "valor": 1525.68,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2018-02-18",
-        "valor": 1511.23,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2018-07-22",
-        "valor": 1528.81,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2019-04-20",
-        "valor": 1511.54,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2019-09-14",
-        "valor": 1495.05,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2020-02-29",
-        "valor": 1511.33,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2020-07-11",
-        "valor": 1526.81,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2020-10-10",
-        "valor": 1543.9,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2020-12-19",
-        "valor": 1561.2,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2021-06-05",
-        "valor": 1575.43,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2021-10-30",
-        "valor": 1559.46,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2022-08-20",
-        "valor": 1576.31,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2023-02-04",
-        "valor": 1589.58,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2023-07-22",
-        "valor": 1571.15,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2024-03-16",
-        "valor": 1587.22,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2024-08-10",
-        "valor": 1568.06,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2024-11-16",
-        "valor": 1583.94,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2025-03-22",
-        "valor": 1598.95,
-        "division": "Heavyweight"
-      },
-      {
-        "fecha": "2025-09-06",
-        "valor": 1576.47,
-        "division": "Heavyweight"
-      }
-    ],
-    "ultimas_peleas": [
-      {
-        "fecha": "2025-09-06",
-        "rival": "Ante Delija",
-        "rival_id": "ante-delija",
-        "resultado": "P",
-        "metodo": "KO/TKO",
-        "asalto": 1
-      },
-      {
-        "fecha": "2025-03-22",
-        "rival": "Mick Parkin",
-        "rival_id": "mick-parkin",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2024-11-16",
-        "rival": "Jhonata Diniz",
-        "rival_id": "jhonata-diniz",
-        "resultado": "G",
-        "metodo": "KO/TKO",
-        "asalto": 2
-      },
-      {
-        "fecha": "2024-08-10",
-        "rival": "Serghei Spivac",
-        "rival_id": "serghei-spivac",
-        "resultado": "P",
-        "metodo": "Submission",
-        "asalto": 1
-      },
-      {
-        "fecha": "2024-03-16",
-        "rival": "Tai Tuivasa",
-        "rival_id": "tai-tuivasa",
-        "resultado": "G",
-        "metodo": "Submission",
-        "asalto": 1
-      }
-    ],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": 3.5881,
-        "promedio_division": 3.3245
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": 3.3316,
-        "promedio_division": 3.3245
-      },
-      "precision_golpeo_pct": {
-        "peleador": 48.5358,
-        "promedio_division": 48.5975
-      },
-      "defensa_golpeo_pct": {
-        "peleador": 55.3945,
-        "promedio_division": 51.4025
-      },
-      "derribos_por_minuto": {
-        "peleador": 0.0922,
-        "promedio_division": 0.0836
-      },
-      "precision_derribos_pct": {
-        "peleador": 33.8235,
-        "promedio_division": 39.4336
-      },
-      "defensa_derribos_pct": {
-        "peleador": 75.0,
-        "promedio_division": 60.5664
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": 0.008,
-        "promedio_division": 0.028
-      }
-    },
-    "debutante": false
-  },
-  {
-    "id": "maycee-barber",
-    "nombre": "Maycee Barber",
-    "division": "Women's Flyweight",
-    "record": {
-      "ganadas": 10,
-      "perdidas": 2,
-      "empates": 0
-    },
-    "pais": "US",
-    "apodo": null,
-    "edad": 27,
-    "estatura_cm": 165.1,
-    "alcance_cm": 165.1,
-    "guardia": "Switch",
-    "elo": [
-      {
-        "fecha": "2018-11-10",
-        "valor": 1517.6,
-        "division": "Women's Strawweight"
-      },
-      {
-        "fecha": "2019-03-23",
-        "valor": 1517.6,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2019-10-18",
-        "valor": 1536.69,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2020-01-18",
-        "valor": 1518.44,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2021-02-13",
-        "valor": 1502.39,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2021-07-24",
-        "valor": 1519.91,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2022-04-23",
-        "valor": 1537.1,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2022-07-02",
-        "valor": 1551.16,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2023-03-25",
-        "valor": 1565.55,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2023-06-24",
-        "valor": 1580.91,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2024-03-09",
-        "valor": 1596.39,
-        "division": "Women's Flyweight"
-      },
-      {
-        "fecha": "2025-12-06",
-        "valor": 1610.84,
-        "division": "Women's Flyweight"
-      }
-    ],
-    "ultimas_peleas": [
-      {
-        "fecha": "2025-12-06",
-        "rival": "Karine Silva",
-        "rival_id": "karine-silva",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2024-03-09",
-        "rival": "Katlyn Cerminara",
-        "rival_id": "katlyn-cerminara",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2023-06-24",
-        "rival": "Amanda Ribas",
-        "rival_id": "amanda-ribas",
-        "resultado": "G",
-        "metodo": "KO/TKO",
-        "asalto": 2
-      },
-      {
-        "fecha": "2023-03-25",
-        "rival": "Andrea Lee",
-        "rival_id": "andrea-lee",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2022-07-02",
-        "rival": "Jessica Eye",
-        "rival_id": "jessica-eye",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      }
-    ],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": 4.0205,
-        "promedio_division": 4.0188
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": 2.511,
-        "promedio_division": 4.0188
-      },
-      "precision_golpeo_pct": {
-        "peleador": 50.2683,
-        "promedio_division": 43.2466
-      },
-      "defensa_golpeo_pct": {
-        "peleador": 58.4123,
-        "promedio_division": 56.7534
-      },
-      "derribos_por_minuto": {
-        "peleador": 0.1002,
-        "promedio_division": 0.0867
-      },
-      "precision_derribos_pct": {
-        "peleador": 51.8519,
-        "promedio_division": 39.3899
-      },
-      "defensa_derribos_pct": {
-        "peleador": 48.1481,
-        "promedio_division": 60.6101
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": 0.0072,
-        "promedio_division": 0.0273
-      }
-    },
-    "debutante": false
-  },
-  {
-    "id": "michael-chiesa",
-    "nombre": "Michael Chiesa",
-    "division": "Welterweight",
-    "record": {
-      "ganadas": 14,
-      "perdidas": 7,
-      "empates": 0
-    },
-    "pais": "US",
-    "apodo": null,
-    "edad": 38,
-    "estatura_cm": 185.4,
-    "alcance_cm": 190.5,
-    "guardia": "Southpaw",
-    "elo": [
-      {
-        "fecha": "2012-06-01",
-        "valor": 1517.6,
-        "division": "Lightweight"
-      },
-      {
-        "fecha": "2013-02-23",
-        "valor": 1534.31,
-        "division": "Lightweight"
-      },
-      {
-        "fecha": "2013-07-27",
-        "valor": 1515.86,
+        "fecha": "2013-02-02",
+        "valor": 1521.05,
         "division": "Lightweight"
       },
       {
         "fecha": "2013-11-06",
-        "valor": 1532.65,
+        "valor": 1538.54,
         "division": "Lightweight"
       },
       {
-        "fecha": "2014-05-24",
-        "valor": 1548.03,
+        "fecha": "2013-12-14",
+        "valor": 1552.19,
         "division": "Lightweight"
       },
       {
-        "fecha": "2014-09-05",
-        "valor": 1530.71,
+        "fecha": "2014-07-26",
+        "valor": 1566.97,
         "division": "Lightweight"
       },
       {
-        "fecha": "2015-04-04",
-        "valor": 1545.48,
+        "fecha": "2014-11-22",
+        "valor": 1551.95,
         "division": "Lightweight"
       },
       {
-        "fecha": "2015-12-10",
-        "valor": 1566.35,
+        "fecha": "2016-06-04",
+        "valor": 1534.33,
         "division": "Lightweight"
       },
       {
-        "fecha": "2016-04-16",
-        "valor": 1585.02,
+        "fecha": "2017-04-15",
+        "valor": 1519.06,
         "division": "Lightweight"
-      },
-      {
-        "fecha": "2017-06-25",
-        "valor": 1568.1,
-        "division": "Lightweight"
-      },
-      {
-        "fecha": "2018-07-07",
-        "valor": 1548.91,
-        "division": "Lightweight"
-      },
-      {
-        "fecha": "2018-12-29",
-        "valor": 1518.18,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2019-07-06",
-        "valor": 1537.15,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2020-01-25",
-        "valor": 1553.09,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2021-01-20",
-        "valor": 1573.13,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2021-08-07",
-        "valor": 1559.41,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2021-11-20",
-        "valor": 1543.79,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2023-07-29",
-        "valor": 1526.12,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2024-08-03",
-        "valor": 1542.35,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2024-12-07",
-        "valor": 1559.47,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2025-06-14",
-        "valor": 1571.89,
-        "division": "Welterweight"
-      }
-    ],
-    "ultimas_peleas": [
-      {
-        "fecha": "2025-06-14",
-        "rival": "Court McGee",
-        "rival_id": "court-mcgee",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2024-12-07",
-        "rival": "Max Griffin",
-        "rival_id": "max-griffin",
-        "resultado": "G",
-        "metodo": "Submission",
-        "asalto": 3
-      },
-      {
-        "fecha": "2024-08-03",
-        "rival": "Tony Ferguson",
-        "rival_id": "tony-ferguson",
-        "resultado": "G",
-        "metodo": "Submission",
-        "asalto": 1
-      },
-      {
-        "fecha": "2023-07-29",
-        "rival": "Kevin Holland",
-        "rival_id": "kevin-holland",
-        "resultado": "P",
-        "metodo": "Submission",
-        "asalto": 1
-      },
-      {
-        "fecha": "2021-11-20",
-        "rival": "Sean Brady",
-        "rival_id": "sean-brady",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 3
-      }
-    ],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": 1.9172,
-        "promedio_division": 3.3194
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": 1.1627,
-        "promedio_division": 3.3194
-      },
-      "precision_golpeo_pct": {
-        "peleador": 43.5484,
-        "promedio_division": 44.6162
-      },
-      "defensa_golpeo_pct": {
-        "peleador": 66.2371,
-        "promedio_division": 55.3838
-      },
-      "derribos_por_minuto": {
-        "peleador": 0.213,
-        "promedio_division": 0.1034
-      },
-      "precision_derribos_pct": {
-        "peleador": 55.814,
-        "promedio_division": 38.2518
-      },
-      "defensa_derribos_pct": {
-        "peleador": 66.6667,
-        "promedio_division": 61.7482
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": 0.0444,
-        "promedio_division": 0.0369
-      }
-    },
-    "debutante": false
-  },
-  {
-    "id": "navajo-stirling",
-    "nombre": "Navajo Stirling",
-    "division": "Light Heavyweight",
-    "record": {
-      "ganadas": 3,
-      "perdidas": 0,
-      "empates": 0
-    },
-    "pais": "NZ",
-    "apodo": null,
-    "edad": 28,
-    "estatura_cm": 193.0,
-    "alcance_cm": 200.7,
-    "guardia": "Orthodox",
-    "elo": [
-      {
-        "fecha": "2024-12-14",
-        "valor": 1515.19,
-        "division": "Light Heavyweight"
-      },
-      {
-        "fecha": "2025-05-10",
-        "valor": 1529.69,
-        "division": "Light Heavyweight"
-      },
-      {
-        "fecha": "2025-09-27",
-        "valor": 1545.11,
-        "division": "Light Heavyweight"
-      }
-    ],
-    "ultimas_peleas": [
-      {
-        "fecha": "2025-09-27",
-        "rival": "Rodolfo Bellato",
-        "rival_id": "rodolfo-bellato",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2025-05-10",
-        "rival": "Ivan Erslan",
-        "rival_id": "ivan-erslan",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2024-12-14",
-        "rival": "Tuco Tokkos",
-        "rival_id": "tuco-tokkos",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      }
-    ],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": 5.9778,
-        "promedio_division": 3.4264
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": 2.4667,
-        "promedio_division": 3.4264
-      },
-      "precision_golpeo_pct": {
-        "peleador": 50.0,
-        "promedio_division": 46.9367
-      },
-      "defensa_golpeo_pct": {
-        "peleador": 60.2151,
-        "promedio_division": 53.0633
-      },
-      "derribos_por_minuto": {
-        "peleador": 0.0889,
-        "promedio_division": 0.0941
-      },
-      "precision_derribos_pct": {
-        "peleador": 44.4444,
-        "promedio_division": 37.3265
-      },
-      "defensa_derribos_pct": {
-        "peleador": 72.2222,
-        "promedio_division": 62.6735
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": 0.0,
-        "promedio_division": 0.028
-      }
-    },
-    "debutante": false
-  },
-  {
-    "id": "niko-price",
-    "nombre": "Niko Price",
-    "division": "Welterweight",
-    "record": {
-      "ganadas": 8,
-      "perdidas": 10,
-      "empates": 0
-    },
-    "pais": "US",
-    "apodo": null,
-    "edad": 36,
-    "estatura_cm": 182.9,
-    "alcance_cm": 193.0,
-    "guardia": "Orthodox",
-    "elo": [
-      {
-        "fecha": "2016-12-30",
-        "valor": 1516.64,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2017-08-05",
-        "valor": 1535.75,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2017-10-28",
-        "valor": 1518.15,
-        "division": "Welterweight"
       },
       {
         "fecha": "2018-01-27",
-        "valor": 1535.4,
-        "division": "Welterweight"
+        "valor": 1534.26,
+        "division": "Lightweight"
       },
       {
-        "fecha": "2018-07-14",
-        "valor": 1552.86,
-        "division": "Welterweight"
+        "fecha": "2018-12-15",
+        "valor": 1518.2,
+        "division": "Lightweight"
       },
       {
-        "fecha": "2018-09-08",
-        "valor": 1534.24,
-        "division": "Welterweight"
+        "fecha": "2019-11-16",
+        "valor": 1505.34,
+        "division": "Lightweight"
       },
       {
-        "fecha": "2019-03-09",
-        "valor": 1552.37,
-        "division": "Welterweight"
+        "fecha": "2020-06-20",
+        "valor": 1523.47,
+        "division": "Lightweight"
       },
       {
-        "fecha": "2019-07-27",
-        "valor": 1534.56,
-        "division": "Welterweight"
+        "fecha": "2020-08-01",
+        "valor": 1538.29,
+        "division": "Lightweight"
       },
       {
-        "fecha": "2019-10-12",
-        "valor": 1550.41,
-        "division": "Welterweight"
+        "fecha": "2020-09-12",
+        "valor": 1554.54,
+        "division": "Lightweight"
       },
       {
-        "fecha": "2020-05-09",
-        "valor": 1535.65,
-        "division": "Welterweight"
+        "fecha": "2020-10-31",
+        "valor": 1536.39,
+        "division": "Lightweight"
       },
       {
-        "fecha": "2021-07-10",
-        "valor": 1519.07,
-        "division": "Welterweight"
+        "fecha": "2021-08-07",
+        "valor": 1520.3,
+        "division": "Lightweight"
       },
       {
-        "fecha": "2021-10-02",
-        "valor": 1534.92,
-        "division": "Welterweight"
+        "fecha": "2021-11-06",
+        "valor": 1540.47,
+        "division": "Lightweight"
       },
       {
-        "fecha": "2022-12-03",
-        "valor": 1516.53,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2023-07-08",
-        "valor": 1500.46,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2024-06-01",
-        "valor": 1520.87,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2024-10-12",
-        "valor": 1505.28,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2025-06-28",
-        "valor": 1488.27,
-        "division": "Welterweight"
-      },
-      {
-        "fecha": "2026-02-07",
-        "valor": 1470.57,
-        "division": "Welterweight"
-      }
-    ],
-    "ultimas_peleas": [
-      {
-        "fecha": "2026-02-07",
-        "rival": "Nikolay Veretennikov",
-        "rival_id": "nikolay-veretennikov",
-        "resultado": "P",
-        "metodo": "KO/TKO",
-        "asalto": 1
-      },
-      {
-        "fecha": "2025-06-28",
-        "rival": "Jacobe Smith",
-        "rival_id": "jacobe-smith",
-        "resultado": "P",
-        "metodo": "Submission",
-        "asalto": 2
-      },
-      {
-        "fecha": "2024-10-12",
-        "rival": "Themba Gorimbo",
-        "rival_id": "themba-gorimbo",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2024-06-01",
-        "rival": "Alex Morono",
-        "rival_id": "alex-morono",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2023-07-08",
-        "rival": "Robbie Lawler",
-        "rival_id": "robbie-lawler",
-        "resultado": "P",
-        "metodo": "KO/TKO",
-        "asalto": 1
-      }
-    ],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": 5.1349,
-        "promedio_division": 3.3194
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": 5.6076,
-        "promedio_division": 3.3194
-      },
-      "precision_golpeo_pct": {
-        "peleador": 43.2985,
-        "promedio_division": 44.6162
-      },
-      "defensa_golpeo_pct": {
-        "peleador": 48.3115,
-        "promedio_division": 55.3838
-      },
-      "derribos_por_minuto": {
-        "peleador": 0.065,
-        "promedio_division": 0.1034
-      },
-      "precision_derribos_pct": {
-        "peleador": 28.2051,
-        "promedio_division": 38.2518
-      },
-      "defensa_derribos_pct": {
-        "peleador": 50.0,
-        "promedio_division": 61.7482
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": 0.0414,
-        "promedio_division": 0.0369
-      }
-    },
-    "debutante": false
-  },
-  {
-    "id": "ricky-simon",
-    "nombre": "Ricky Simon",
-    "division": "Bantamweight",
-    "record": {
-      "ganadas": 10,
-      "perdidas": 6,
-      "empates": 0
-    },
-    "pais": "US",
-    "apodo": null,
-    "edad": 33,
-    "estatura_cm": 167.6,
-    "alcance_cm": 175.3,
-    "guardia": "Orthodox",
-    "elo": [
-      {
-        "fecha": "2018-04-21",
-        "valor": 1516.78,
-        "division": "Bantamweight"
-      },
-      {
-        "fecha": "2018-08-04",
-        "valor": 1532.01,
-        "division": "Bantamweight"
-      },
-      {
-        "fecha": "2019-02-09",
-        "valor": 1550.49,
-        "division": "Bantamweight"
-      },
-      {
-        "fecha": "2019-07-13",
-        "valor": 1534.44,
-        "division": "Bantamweight"
-      },
-      {
-        "fecha": "2019-12-07",
-        "valor": 1519.43,
-        "division": "Bantamweight"
-      },
-      {
-        "fecha": "2020-05-13",
-        "valor": 1534.57,
-        "division": "Bantamweight"
-      },
-      {
-        "fecha": "2021-01-20",
-        "valor": 1550.43,
-        "division": "Bantamweight"
-      },
-      {
-        "fecha": "2021-02-13",
-        "valor": 1516.88,
-        "division": "Featherweight"
-      },
-      {
-        "fecha": "2021-12-18",
-        "valor": 1569.45,
-        "division": "Bantamweight"
-      },
-      {
-        "fecha": "2022-07-16",
-        "valor": 1587.4,
-        "division": "Bantamweight"
-      },
-      {
-        "fecha": "2023-04-29",
-        "valor": 1568.59,
-        "division": "Bantamweight"
-      },
-      {
-        "fecha": "2024-01-13",
-        "valor": 1553.07,
-        "division": "Bantamweight"
-      },
-      {
-        "fecha": "2024-06-29",
-        "valor": 1535.44,
-        "division": "Bantamweight"
-      },
-      {
-        "fecha": "2025-02-22",
-        "valor": 1552.8,
-        "division": "Bantamweight"
-      },
-      {
-        "fecha": "2025-06-14",
-        "valor": 1566.39,
-        "division": "Bantamweight"
-      },
-      {
-        "fecha": "2025-11-08",
-        "valor": 1550.06,
-        "division": "Bantamweight"
-      }
-    ],
-    "ultimas_peleas": [
-      {
-        "fecha": "2025-11-08",
-        "rival": "Raoni Barcelos",
-        "rival_id": "raoni-barcelos",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2025-06-14",
-        "rival": "Cameron Smotherman",
-        "rival_id": "cameron-smotherman",
-        "resultado": "G",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2025-02-22",
-        "rival": "Javid Basharat",
-        "rival_id": "javid-basharat",
-        "resultado": "G",
-        "metodo": "KO/TKO",
-        "asalto": 1
-      },
-      {
-        "fecha": "2024-06-29",
-        "rival": "Vinicius Oliveira",
-        "rival_id": "vinicius-oliveira",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 3
-      },
-      {
-        "fecha": "2024-01-13",
-        "rival": "Mario Bautista",
-        "rival_id": "mario-bautista",
-        "resultado": "P",
-        "metodo": "Decision",
-        "asalto": 3
-      }
-    ],
-    "estadisticas": {
-      "golpes_significativos_por_minuto": {
-        "peleador": 3.028,
-        "promedio_division": 3.6726
-      },
-      "golpes_recibidos_por_minuto": {
-        "peleador": 4.1703,
-        "promedio_division": 3.6726
-      },
-      "precision_golpeo_pct": {
-        "peleador": 42.6404,
-        "promedio_division": 43.6691
-      },
-      "defensa_golpeo_pct": {
-        "peleador": 60.0619,
-        "promedio_division": 56.3309
-      },
-      "derribos_por_minuto": {
-        "peleador": 0.2532,
-        "promedio_division": 0.1023
-      },
-      "precision_derribos_pct": {
-        "peleador": 35.3383,
-        "promedio_division": 35.3496
-      },
-      "defensa_derribos_pct": {
-        "peleador": 78.4314,
-        "promedio_division": 64.6504
-      },
-      "intentos_sumision_por_minuto": {
-        "peleador": 0.0162,
-        "promedio_division": 0.0318
-      }
-    },
-    "debutante": false
-  },
-  {
-    "id": "terrance-mckinney",
-    "nombre": "Terrance McKinney",
-    "division": "Lightweight",
-    "record": {
-      "ganadas": 7,
-      "perdidas": 5,
-      "empates": 0
-    },
-    "pais": "US",
-    "apodo": null,
-    "edad": 31,
-    "estatura_cm": 177.8,
-    "alcance_cm": 185.4,
-    "guardia": "Switch",
-    "elo": [
-      {
-        "fecha": "2021-06-12",
-        "valor": 1517.74,
+        "fecha": "2022-02-12",
+        "valor": 1556.01,
         "division": "Lightweight"
       },
       {
         "fecha": "2022-02-26",
-        "valor": 1535.33,
+        "valor": 1482.4,
+        "division": "Catch Weight"
+      },
+      {
+        "fecha": "2022-12-17",
+        "valor": 1539.18,
         "division": "Lightweight"
       },
       {
-        "fecha": "2022-03-12",
-        "valor": 1517.9,
+        "fecha": "2023-07-29",
+        "valor": 1560.77,
         "division": "Lightweight"
       },
       {
-        "fecha": "2022-08-06",
-        "valor": 1533.75,
+        "fecha": "2023-10-07",
+        "valor": 1579.04,
         "division": "Lightweight"
       },
       {
-        "fecha": "2023-01-21",
-        "valor": 1514.44,
+        "fecha": "2023-12-02",
+        "valor": 1559.34,
         "division": "Lightweight"
       },
       {
-        "fecha": "2023-07-15",
-        "valor": 1497.0,
+        "fecha": "2024-04-13",
+        "valor": 1575.49,
         "division": "Lightweight"
       },
       {
-        "fecha": "2023-08-12",
-        "valor": 1513.13,
+        "fecha": "2024-07-27",
+        "valor": 1558.26,
         "division": "Lightweight"
       },
       {
-        "fecha": "2023-10-14",
-        "valor": 1530.07,
+        "fecha": "2025-03-08",
+        "valor": 1538.62,
         "division": "Lightweight"
       },
       {
-        "fecha": "2024-05-11",
-        "valor": 1510.99,
+        "fecha": "2025-12-13",
+        "valor": 1499.21,
+        "division": "Catch Weight"
+      },
+      {
+        "fecha": "2026-02-28",
+        "valor": 1554.26,
         "division": "Lightweight"
       },
       {
-        "fecha": "2025-02-01",
-        "valor": 1527.48,
+        "fecha": "2026-05-09",
+        "valor": 1567.12,
         "division": "Lightweight"
       },
       {
-        "fecha": "2025-06-28",
-        "valor": 1543.05,
+        "fecha": "2026-07-11",
+        "valor": 1583.45,
         "division": "Lightweight"
       },
       {
-        "fecha": "2025-12-06",
-        "valor": 1526.47,
+        "fecha": "2026-10-03",
+        "valor": 1563.68,
         "division": "Lightweight"
       }
     ],
     "ultimas_peleas": [
       {
-        "fecha": "2025-12-06",
-        "rival": "Chris Duncan",
-        "rival_id": "chris-duncan",
-        "resultado": "P",
-        "metodo": "Submission",
-        "asalto": 1
-      },
-      {
-        "fecha": "2025-06-28",
-        "rival": "Viacheslav Borshchev",
-        "rival_id": "viacheslav-borshchev",
-        "resultado": "G",
-        "metodo": "Submission",
-        "asalto": 1
-      },
-      {
-        "fecha": "2025-02-01",
-        "rival": "Damir Hadzovic",
-        "rival_id": "damir-hadzovic",
-        "resultado": "G",
-        "metodo": "KO/TKO",
-        "asalto": 1
-      },
-      {
-        "fecha": "2024-05-11",
+        "fecha": "2026-10-03",
         "rival": "Esteban Ribovics",
         "rival_id": "esteban-ribovics",
         "resultado": "P",
@@ -3124,9 +2669,298 @@
         "asalto": 1
       },
       {
-        "fecha": "2023-10-14",
-        "rival": "Brendon Marotte",
-        "rival_id": "brendon-marotte",
+        "fecha": "2026-07-11",
+        "rival": "Terrance McKinney",
+        "rival_id": "terrance-mckinney",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      },
+      {
+        "fecha": "2026-05-09",
+        "rival": "Jeremy Stephens",
+        "rival_id": "jeremy-stephens",
+        "resultado": "G",
+        "metodo": "Submission",
+        "asalto": 1
+      },
+      {
+        "fecha": "2026-02-28",
+        "rival": "Daniel Zellhuber",
+        "rival_id": "daniel-zellhuber",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 2
+      },
+      {
+        "fecha": "2025-12-13",
+        "rival": "Lance Gibson Jr.",
+        "rival_id": "lance-gibson-jr",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 4.0254,
+        "promedio_division": 4.1656
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 2.3935,
+        "promedio_division": 4.1656
+      },
+      "precision_golpeo_pct": {
+        "peleador": 48.0519,
+        "promedio_division": 46.2695
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 57.6923,
+        "promedio_division": 53.7305
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.0544,
+        "promedio_division": 0.1087
+      },
+      "precision_derribos_pct": {
+        "peleador": 50.0,
+        "promedio_division": 44.0605
+      },
+      "defensa_derribos_pct": {
+        "peleador": 40.0,
+        "promedio_division": 55.9395
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.0304
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "kyler-phillips",
+    "nombre": "Kyler Phillips",
+    "division": "Bantamweight",
+    "record": {
+      "ganadas": 6,
+      "perdidas": 4,
+      "empates": 0
+    },
+    "pais": null,
+    "apodo": null,
+    "edad": 31,
+    "estatura_cm": 172.7,
+    "alcance_cm": 182.9,
+    "guardia": "Orthodox",
+    "elo": [
+      {
+        "fecha": "2020-02-29",
+        "valor": 1515.23,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2020-10-03",
+        "valor": 1532.06,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2021-03-06",
+        "valor": 1549.03,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2021-07-24",
+        "valor": 1530.79,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2022-02-12",
+        "valor": 1546.83,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2023-08-05",
+        "valor": 1561.75,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2024-03-09",
+        "valor": 1576.73,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2024-10-19",
+        "valor": 1560.19,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2025-07-19",
+        "valor": 1543.85,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2026-04-18",
+        "valor": 1527.6,
+        "division": "Bantamweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-04-18",
+        "rival": "Charles Jourdain",
+        "rival_id": "charles-jourdain",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2025-07-19",
+        "rival": "Vinicius Oliveira",
+        "rival_id": "vinicius-oliveira",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2024-10-19",
+        "rival": "Rob Font",
+        "rival_id": "rob-font",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2024-03-09",
+        "rival": "Pedro Munhoz",
+        "rival_id": "pedro-munhoz",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2023-08-05",
+        "rival": "Raoni Barcelos",
+        "rival_id": "raoni-barcelos",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 4.6752,
+        "promedio_division": 3.6912
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 3.8391,
+        "promedio_division": 3.6912
+      },
+      "precision_golpeo_pct": {
+        "peleador": 42.8953,
+        "promedio_division": 43.789
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 58.9744,
+        "promedio_division": 56.211
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.189,
+        "promedio_division": 0.1036
+      },
+      "precision_derribos_pct": {
+        "peleador": 47.2727,
+        "promedio_division": 35.1194
+      },
+      "defensa_derribos_pct": {
+        "peleador": 75.0,
+        "promedio_division": 64.8806
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0218,
+        "promedio_division": 0.0325
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "malcolm-wellmaker",
+    "nombre": "Malcolm Wellmaker",
+    "division": "Featherweight",
+    "record": {
+      "ganadas": 2,
+      "perdidas": 3,
+      "empates": 0
+    },
+    "pais": "US",
+    "apodo": null,
+    "edad": 32,
+    "estatura_cm": 177.8,
+    "alcance_cm": 180.3,
+    "guardia": "Switch",
+    "elo": [
+      {
+        "fecha": "2025-04-26",
+        "valor": 1518.32,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2025-06-14",
+        "valor": 1533.3,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2025-11-15",
+        "valor": 1484.0,
+        "division": "Featherweight"
+      },
+      {
+        "fecha": "2026-05-16",
+        "valor": 1514.02,
+        "division": "Bantamweight"
+      },
+      {
+        "fecha": "2026-10-10",
+        "valor": 1495.71,
+        "division": "Bantamweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-10-10",
+        "rival": "Otari Tanzilovi",
+        "rival_id": "otari-tanzilovi",
+        "resultado": "P",
+        "metodo": "KO/TKO",
+        "asalto": 2
+      },
+      {
+        "fecha": "2026-05-16",
+        "rival": "Juan Diaz",
+        "rival_id": "juan-diaz",
+        "resultado": "P",
+        "metodo": "Submission",
+        "asalto": 2
+      },
+      {
+        "fecha": "2025-11-15",
+        "rival": "Ethyn Ewing",
+        "rival_id": "ethyn-ewing",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2025-06-14",
+        "rival": "Kris Moutinho",
+        "rival_id": "kris-moutinho",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      },
+      {
+        "fecha": "2025-04-26",
+        "rival": "Cameron Saaiman",
+        "rival_id": "cameron-saaiman",
         "resultado": "G",
         "metodo": "KO/TKO",
         "asalto": 1
@@ -3134,100 +2968,181 @@
     ],
     "estadisticas": {
       "golpes_significativos_por_minuto": {
-        "peleador": 7.4312,
-        "promedio_division": 3.4168
+        "peleador": 5.1333,
+        "promedio_division": 3.7604
       },
       "golpes_recibidos_por_minuto": {
-        "peleador": 4.1284,
-        "promedio_division": 3.4168
+        "peleador": 5.6667,
+        "promedio_division": 3.7604
       },
       "precision_golpeo_pct": {
-        "peleador": 56.25,
-        "promedio_division": 43.2541
+        "peleador": 52.7397,
+        "promedio_division": 44.3594
       },
       "defensa_golpeo_pct": {
-        "peleador": 41.7476,
-        "promedio_division": 56.7459
+        "peleador": 47.8528,
+        "promedio_division": 55.6406
       },
       "derribos_por_minuto": {
-        "peleador": 0.2064,
-        "promedio_division": 0.1082
+        "peleador": 0.0,
+        "promedio_division": 0.1042
       },
       "precision_derribos_pct": {
-        "peleador": 42.8571,
-        "promedio_division": 37.2227
+        "peleador": 0.0,
+        "promedio_division": 37.1413
       },
       "defensa_derribos_pct": {
-        "peleador": 72.7273,
-        "promedio_division": 62.7773
+        "peleador": 40.0,
+        "promedio_division": 62.8587
       },
       "intentos_sumision_por_minuto": {
-        "peleador": 0.172,
-        "promedio_division": 0.0417
+        "peleador": 0.0,
+        "promedio_division": 0.0352
       }
     },
     "debutante": false
   },
   {
-    "id": "tofiq-musayev",
-    "nombre": "Tofiq Musayev",
-    "division": "Lightweight",
+    "id": "michelle-montague",
+    "nombre": "Michelle Montague",
+    "division": "Women's Bantamweight",
+    "record": {
+      "ganadas": 2,
+      "perdidas": 0,
+      "empates": 0
+    },
+    "pais": "NZ",
+    "apodo": null,
+    "edad": 33,
+    "estatura_cm": 175.3,
+    "alcance_cm": 172.7,
+    "guardia": "Southpaw",
+    "elo": [
+      {
+        "fecha": "2025-09-27",
+        "valor": 1516.0,
+        "division": "Women's Bantamweight"
+      },
+      {
+        "fecha": "2026-04-25",
+        "valor": 1531.4,
+        "division": "Women's Bantamweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-04-25",
+        "rival": "Mayra Bueno Silva",
+        "rival_id": "mayra-bueno-silva",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2025-09-27",
+        "rival": "Luana Carolina",
+        "rival_id": "luana-carolina",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 2.7667,
+        "promedio_division": 3.6879
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 2.4667,
+        "promedio_division": 3.6879
+      },
+      "precision_golpeo_pct": {
+        "peleador": 48.538,
+        "promedio_division": 45.5654
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 41.7323,
+        "promedio_division": 54.4346
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.2333,
+        "promedio_division": 0.0838
+      },
+      "precision_derribos_pct": {
+        "peleador": 53.8462,
+        "promedio_division": 38.7665
+      },
+      "defensa_derribos_pct": {
+        "peleador": null,
+        "promedio_division": 61.2335
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.0271
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "nilson-rojas",
+    "nombre": "Nilson Rojas",
+    "division": "Flyweight",
     "record": {
       "ganadas": 0,
       "perdidas": 1,
       "empates": 0
     },
-    "pais": "AZ",
+    "pais": "PE",
     "apodo": null,
-    "edad": 36,
-    "estatura_cm": 175.3,
-    "alcance_cm": 175.3,
+    "edad": 27,
+    "estatura_cm": 167.6,
+    "alcance_cm": 160.0,
     "guardia": "Orthodox",
     "elo": [
       {
-        "fecha": "2025-06-21",
-        "valor": 1481.59,
-        "division": "Catch Weight"
+        "fecha": "2026-08-29",
+        "valor": 1482.4,
+        "division": "Flyweight"
       }
     ],
     "ultimas_peleas": [
       {
-        "fecha": "2025-06-21",
-        "rival": "Myktybek Orolbai",
-        "rival_id": "myktybek-orolbai",
+        "fecha": "2026-08-29",
+        "rival": "Bilal Hasan",
+        "rival_id": "bilal-hasan",
         "resultado": "P",
-        "metodo": "Submission",
-        "asalto": 1
+        "metodo": "KO/TKO",
+        "asalto": 2
       }
     ],
     "estadisticas": {
       "golpes_significativos_por_minuto": {
-        "peleador": 0.4364,
-        "promedio_division": 3.4168
+        "peleador": 4.4196,
+        "promedio_division": 3.388
       },
       "golpes_recibidos_por_minuto": {
-        "peleador": 0.4364,
-        "promedio_division": 3.4168
+        "peleador": 7.0982,
+        "promedio_division": 3.388
       },
       "precision_golpeo_pct": {
-        "peleador": 33.3333,
-        "promedio_division": 43.2541
+        "peleador": 50.0,
+        "promedio_division": 43.6608
       },
       "defensa_golpeo_pct": {
-        "peleador": 71.4286,
-        "promedio_division": 56.7459
+        "peleador": 58.9147,
+        "promedio_division": 56.3392
       },
       "derribos_por_minuto": {
         "peleador": 0.0,
-        "promedio_division": 0.1082
+        "promedio_division": 0.1205
       },
       "precision_derribos_pct": {
         "peleador": null,
-        "promedio_division": 37.2227
+        "promedio_division": 37.4582
       },
       "defensa_derribos_pct": {
-        "peleador": 40.0,
-        "promedio_division": 62.7773
+        "peleador": 0.0,
+        "promedio_division": 62.5418
       },
       "intentos_sumision_por_minuto": {
         "peleador": 0.0,
@@ -3237,122 +3152,343 @@
     "debutante": false
   },
   {
-    "id": "tyrell-fortune",
-    "nombre": "Tyrell Fortune",
-    "division": "Heavyweight",
+    "id": "quentin-pasley",
+    "nombre": "Quentin Pasley",
+    "division": "Catch Weight",
     "record": {
       "ganadas": 0,
       "perdidas": 0,
       "empates": 0
     },
-    "pais": "US",
+    "pais": null,
     "apodo": null,
-    "edad": 35,
-    "estatura_cm": 190.5,
-    "alcance_cm": 190.5,
+    "edad": null,
+    "estatura_cm": null,
+    "alcance_cm": null,
     "guardia": "Orthodox",
     "elo": [],
     "ultimas_peleas": [],
     "estadisticas": {
       "golpes_significativos_por_minuto": {
         "peleador": null,
-        "promedio_division": 3.3245
+        "promedio_division": 4.1656
       },
       "golpes_recibidos_por_minuto": {
         "peleador": null,
-        "promedio_division": 3.3245
+        "promedio_division": 4.1656
       },
       "precision_golpeo_pct": {
         "peleador": null,
-        "promedio_division": 48.5975
+        "promedio_division": 46.2695
       },
       "defensa_golpeo_pct": {
         "peleador": null,
-        "promedio_division": 51.4025
+        "promedio_division": 53.7305
       },
       "derribos_por_minuto": {
         "peleador": null,
-        "promedio_division": 0.0836
+        "promedio_division": 0.1087
       },
       "precision_derribos_pct": {
         "peleador": null,
-        "promedio_division": 39.4336
+        "promedio_division": 44.0605
       },
       "defensa_derribos_pct": {
         "peleador": null,
-        "promedio_division": 60.5664
+        "promedio_division": 55.9395
       },
       "intentos_sumision_por_minuto": {
         "peleador": null,
-        "promedio_division": 0.028
+        "promedio_division": 0.0304
       }
     },
     "debutante": true
   },
   {
-    "id": "yousri-belgaroui",
-    "nombre": "Yousri Belgaroui",
-    "division": "Middleweight",
+    "id": "roque-conceicao",
+    "nombre": "Roque Conceicao",
+    "division": "Flyweight",
     "record": {
-      "ganadas": 1,
+      "ganadas": 0,
       "perdidas": 0,
       "empates": 0
     },
-    "pais": "NL",
+    "pais": null,
     "apodo": null,
-    "edad": 33,
-    "estatura_cm": 198.1,
-    "alcance_cm": 200.7,
+    "edad": 27,
+    "estatura_cm": 162.6,
+    "alcance_cm": 170.2,
     "guardia": "Orthodox",
+    "elo": [],
+    "ultimas_peleas": [],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": null,
+        "promedio_division": 3.388
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": null,
+        "promedio_division": 3.388
+      },
+      "precision_golpeo_pct": {
+        "peleador": null,
+        "promedio_division": 43.6608
+      },
+      "defensa_golpeo_pct": {
+        "peleador": null,
+        "promedio_division": 56.3392
+      },
+      "derribos_por_minuto": {
+        "peleador": null,
+        "promedio_division": 0.1205
+      },
+      "precision_derribos_pct": {
+        "peleador": null,
+        "promedio_division": 37.4582
+      },
+      "defensa_derribos_pct": {
+        "peleador": null,
+        "promedio_division": 62.5418
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": null,
+        "promedio_division": 0.0417
+      }
+    },
+    "debutante": true
+  },
+  {
+    "id": "sergei-pavlovich",
+    "nombre": "Sergei Pavlovich",
+    "division": "Heavyweight",
+    "record": {
+      "ganadas": 9,
+      "perdidas": 3,
+      "empates": 0
+    },
+    "pais": "RU",
+    "apodo": null,
+    "edad": 34,
+    "estatura_cm": 190.5,
+    "alcance_cm": 213.4,
+    "guardia": "Southpaw",
     "elo": [
       {
-        "fecha": "2025-10-18",
-        "valor": 1519.42,
-        "division": "Middleweight"
+        "fecha": "2018-11-24",
+        "valor": 1485.24,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2019-04-20",
+        "valor": 1502.77,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2019-10-26",
+        "valor": 1522.61,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2022-03-19",
+        "valor": 1540.04,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2022-07-30",
+        "valor": 1561.86,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2022-12-03",
+        "valor": 1580.08,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2023-04-22",
+        "valor": 1601.15,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2023-11-11",
+        "valor": 1583.07,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2024-06-22",
+        "valor": 1568.84,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2025-02-01",
+        "valor": 1585.13,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2025-08-23",
+        "valor": 1601.27,
+        "division": "Heavyweight"
+      },
+      {
+        "fecha": "2026-05-30",
+        "valor": 1614.86,
+        "division": "Heavyweight"
       }
     ],
     "ultimas_peleas": [
       {
-        "fecha": "2025-10-18",
-        "rival": "Azamat Bekoev",
-        "rival_id": "azamat-bekoev",
+        "fecha": "2026-05-30",
+        "rival": "Tallison Teixeira",
+        "rival_id": "tallison-teixeira",
         "resultado": "G",
         "metodo": "KO/TKO",
+        "asalto": 1
+      },
+      {
+        "fecha": "2025-08-23",
+        "rival": "Waldo Cortes Acosta",
+        "rival_id": "waldo-cortes-acosta",
+        "resultado": "G",
+        "metodo": "Decision",
         "asalto": 3
+      },
+      {
+        "fecha": "2025-02-01",
+        "rival": "Jairzinho Rozenstruik",
+        "rival_id": "jairzinho-rozenstruik",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2024-06-22",
+        "rival": "Alexander Volkov",
+        "rival_id": "alexander-volkov",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2023-11-11",
+        "rival": "Tom Aspinall",
+        "rival_id": "tom-aspinall",
+        "resultado": "P",
+        "metodo": "KO/TKO",
+        "asalto": 1
       }
     ],
     "estadisticas": {
       "golpes_significativos_por_minuto": {
-        "peleador": 9.3435,
-        "promedio_division": 3.2505
+        "peleador": 4.4929,
+        "promedio_division": 3.366
       },
       "golpes_recibidos_por_minuto": {
-        "peleador": 2.1985,
-        "promedio_division": 3.2505
+        "peleador": 3.5786,
+        "promedio_division": 3.366
       },
       "precision_golpeo_pct": {
-        "peleador": 73.913,
-        "promedio_division": 46.0047
+        "peleador": 44.6708,
+        "promedio_division": 48.8867
       },
       "defensa_golpeo_pct": {
-        "peleador": 68.8312,
-        "promedio_division": 53.9953
+        "peleador": 56.1776,
+        "promedio_division": 51.1133
       },
       "derribos_por_minuto": {
-        "peleador": 0.0916,
-        "promedio_division": 0.0998
+        "peleador": 0.0315,
+        "promedio_division": 0.0827
       },
       "precision_derribos_pct": {
-        "peleador": 100.0,
-        "promedio_division": 37.2517
+        "peleador": 25.0,
+        "promedio_division": 38.9693
       },
       "defensa_derribos_pct": {
-        "peleador": 50.0,
-        "promedio_division": 62.7483
+        "peleador": 75.0,
+        "promedio_division": 61.0307
       },
       "intentos_sumision_por_minuto": {
         "peleador": 0.0,
-        "promedio_division": 0.0391
+        "promedio_division": 0.0275
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "shanelle-dyer",
+    "nombre": "Shanelle Dyer",
+    "division": "Women's Strawweight",
+    "record": {
+      "ganadas": 2,
+      "perdidas": 0,
+      "empates": 0
+    },
+    "pais": "GB",
+    "apodo": null,
+    "edad": 25,
+    "estatura_cm": 167.6,
+    "alcance_cm": 165.1,
+    "guardia": "Orthodox",
+    "elo": [
+      {
+        "fecha": "2026-03-21",
+        "valor": 1516.71,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2026-08-22",
+        "valor": 1533.16,
+        "division": "Women's Strawweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-08-22",
+        "rival": "Elise Reed",
+        "rival_id": "elise-reed",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 3
+      },
+      {
+        "fecha": "2026-03-21",
+        "rival": "Ravena Oliveira",
+        "rival_id": "ravena-oliveira",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 2
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 10.2873,
+        "promedio_division": 4.031
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 4.1705,
+        "promedio_division": 4.031
+      },
+      "precision_golpeo_pct": {
+        "peleador": 62.7119,
+        "promedio_division": 44.6166
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 59.2391,
+        "promedio_division": 55.3834
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.1112,
+        "promedio_division": 0.0905
+      },
+      "precision_derribos_pct": {
+        "peleador": 100.0,
+        "promedio_division": 36.4579
+      },
+      "defensa_derribos_pct": {
+        "peleador": 100.0,
+        "promedio_division": 63.5421
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.0286
       }
     },
     "debutante": false
@@ -7692,6 +7828,156 @@
     "debutante": false
   },
   {
+    "id": "ignacio-bahamondes",
+    "nombre": "Ignacio Bahamondes",
+    "division": "Welterweight",
+    "record": {
+      "ganadas": 7,
+      "perdidas": 4,
+      "empates": 0
+    },
+    "pais": "CL",
+    "apodo": null,
+    "edad": 29,
+    "estatura_cm": 190.5,
+    "alcance_cm": 190.5,
+    "guardia": "Orthodox",
+    "elo": [
+      {
+        "fecha": "2021-04-10",
+        "valor": 1485.56,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2021-08-21",
+        "valor": 1506.4,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2022-02-26",
+        "valor": 1523.73,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2023-04-08",
+        "valor": 1516.0,
+        "division": "Catch Weight"
+      },
+      {
+        "fecha": "2023-08-05",
+        "valor": 1508.07,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2024-04-06",
+        "valor": 1524.17,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2024-09-14",
+        "valor": 1543.17,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2025-03-08",
+        "valor": 1560.62,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2025-06-21",
+        "valor": 1543.68,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2026-03-28",
+        "valor": 1525.68,
+        "division": "Lightweight"
+      },
+      {
+        "fecha": "2026-09-12",
+        "valor": 1518.8,
+        "division": "Welterweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-09-12",
+        "rival": "Muslim Salikhov",
+        "rival_id": "muslim-salikhov",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2026-03-28",
+        "rival": "Tofiq Musayev",
+        "rival_id": "tofiq-musayev",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2025-06-21",
+        "rival": "Rafael Fiziev",
+        "rival_id": "rafael-fiziev",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2025-03-08",
+        "rival": "Jalin Turner",
+        "rival_id": "jalin-turner",
+        "resultado": "G",
+        "metodo": "Submission",
+        "asalto": 1
+      },
+      {
+        "fecha": "2024-09-14",
+        "rival": "Manuel Torres",
+        "rival_id": "manuel-torres",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 5.2,
+        "promedio_division": 3.3251
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 2.8,
+        "promedio_division": 3.3251
+      },
+      "precision_golpeo_pct": {
+        "peleador": 48.75,
+        "promedio_division": 44.6935
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 56.701,
+        "promedio_division": 55.3065
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.1036
+      },
+      "precision_derribos_pct": {
+        "peleador": null,
+        "promedio_division": 38.3158
+      },
+      "defensa_derribos_pct": {
+        "peleador": 62.5,
+        "promedio_division": 61.6842
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.0363
+      }
+    },
+    "debutante": false
+  },
+  {
     "id": "jamall-emmers",
     "nombre": "Jamall Emmers",
     "division": "Featherweight",
@@ -8372,6 +8658,141 @@
       "intentos_sumision_por_minuto": {
         "peleador": 0.0895,
         "promedio_division": 0.0352
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "joe-pyfer",
+    "nombre": "Joe Pyfer",
+    "division": "Middleweight",
+    "record": {
+      "ganadas": 7,
+      "perdidas": 1,
+      "empates": 0
+    },
+    "pais": "US",
+    "apodo": null,
+    "edad": 30,
+    "estatura_cm": 188.0,
+    "alcance_cm": 190.5,
+    "guardia": "Orthodox",
+    "elo": [
+      {
+        "fecha": "2022-09-17",
+        "valor": 1515.03,
+        "division": "Middleweight"
+      },
+      {
+        "fecha": "2023-04-08",
+        "valor": 1534.4,
+        "division": "Middleweight"
+      },
+      {
+        "fecha": "2023-10-07",
+        "valor": 1550.48,
+        "division": "Middleweight"
+      },
+      {
+        "fecha": "2024-02-10",
+        "valor": 1535.09,
+        "division": "Middleweight"
+      },
+      {
+        "fecha": "2024-06-29",
+        "valor": 1550.13,
+        "division": "Middleweight"
+      },
+      {
+        "fecha": "2025-06-07",
+        "valor": 1566.12,
+        "division": "Middleweight"
+      },
+      {
+        "fecha": "2025-10-04",
+        "valor": 1582.41,
+        "division": "Middleweight"
+      },
+      {
+        "fecha": "2026-03-28",
+        "valor": 1602.13,
+        "division": "Middleweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-03-28",
+        "rival": "Israel Adesanya",
+        "rival_id": "israel-adesanya",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 2
+      },
+      {
+        "fecha": "2025-10-04",
+        "rival": "Abus Magomedov",
+        "rival_id": "abus-magomedov",
+        "resultado": "G",
+        "metodo": "Submission",
+        "asalto": 2
+      },
+      {
+        "fecha": "2025-06-07",
+        "rival": "Kelvin Gastelum",
+        "rival_id": "kelvin-gastelum",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2024-06-29",
+        "rival": "Marc-Andre Barriault",
+        "rival_id": "marcandre-barriault",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      },
+      {
+        "fecha": "2024-02-10",
+        "rival": "Jack Hermansson",
+        "rival_id": "jack-hermansson",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 5
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 3.527,
+        "promedio_division": 3.2724
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 3.3318,
+        "promedio_division": 3.2724
+      },
+      "precision_golpeo_pct": {
+        "peleador": 43.2479,
+        "promedio_division": 46.1428
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 52.6733,
+        "promedio_division": 53.8572
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.0836,
+        "promedio_division": 0.0997
+      },
+      "precision_derribos_pct": {
+        "peleador": 25.0,
+        "promedio_division": 37.3083
+      },
+      "defensa_derribos_pct": {
+        "peleador": 66.6667,
+        "promedio_division": 62.6917
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0558,
+        "promedio_division": 0.039
       }
     },
     "debutante": false
@@ -9815,6 +10236,87 @@
     "debutante": false
   },
   {
+    "id": "lance-gibson-jr",
+    "nombre": "Lance Gibson Jr.",
+    "division": "Lightweight",
+    "record": {
+      "ganadas": 1,
+      "perdidas": 1,
+      "empates": 0
+    },
+    "pais": "CA",
+    "apodo": null,
+    "edad": 31,
+    "estatura_cm": 175.3,
+    "alcance_cm": 182.9,
+    "guardia": "Switch",
+    "elo": [
+      {
+        "fecha": "2025-12-13",
+        "valor": 1483.19,
+        "division": "Catch Weight"
+      },
+      {
+        "fecha": "2026-03-28",
+        "valor": 1520.77,
+        "division": "Lightweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-03-28",
+        "rival": "Chase Hooper",
+        "rival_id": "chase-hooper",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      },
+      {
+        "fecha": "2025-12-13",
+        "rival": "King Green",
+        "rival_id": "king-green",
+        "resultado": "P",
+        "metodo": "Decision",
+        "asalto": 3
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 4.4318,
+        "promedio_division": 3.4523
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 3.75,
+        "promedio_division": 3.4523
+      },
+      "precision_golpeo_pct": {
+        "peleador": 59.0909,
+        "promedio_division": 43.4938
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 65.625,
+        "promedio_division": 56.5062
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.1082
+      },
+      "precision_derribos_pct": {
+        "peleador": null,
+        "promedio_division": 37.1432
+      },
+      "defensa_derribos_pct": {
+        "peleador": 100.0,
+        "promedio_division": 62.8568
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.0,
+        "promedio_division": 0.0414
+      }
+    },
+    "debutante": false
+  },
+  {
     "id": "louie-sutherland",
     "nombre": "Louie Sutherland",
     "division": "Heavyweight",
@@ -10939,6 +11441,166 @@
       "intentos_sumision_por_minuto": {
         "peleador": 0.0,
         "promedio_division": 0.0352
+      }
+    },
+    "debutante": false
+  },
+  {
+    "id": "maycee-barber",
+    "nombre": "Maycee Barber",
+    "division": "Women's Flyweight",
+    "record": {
+      "ganadas": 10,
+      "perdidas": 3,
+      "empates": 0
+    },
+    "pais": "US",
+    "apodo": null,
+    "edad": 28,
+    "estatura_cm": 165.1,
+    "alcance_cm": 165.1,
+    "guardia": "Switch",
+    "elo": [
+      {
+        "fecha": "2018-11-10",
+        "valor": 1517.6,
+        "division": "Women's Strawweight"
+      },
+      {
+        "fecha": "2019-03-23",
+        "valor": 1517.6,
+        "division": "Women's Flyweight"
+      },
+      {
+        "fecha": "2019-10-18",
+        "valor": 1536.69,
+        "division": "Women's Flyweight"
+      },
+      {
+        "fecha": "2020-01-18",
+        "valor": 1518.44,
+        "division": "Women's Flyweight"
+      },
+      {
+        "fecha": "2021-02-13",
+        "valor": 1502.39,
+        "division": "Women's Flyweight"
+      },
+      {
+        "fecha": "2021-07-24",
+        "valor": 1519.91,
+        "division": "Women's Flyweight"
+      },
+      {
+        "fecha": "2022-04-23",
+        "valor": 1537.1,
+        "division": "Women's Flyweight"
+      },
+      {
+        "fecha": "2022-07-02",
+        "valor": 1551.16,
+        "division": "Women's Flyweight"
+      },
+      {
+        "fecha": "2023-03-25",
+        "valor": 1565.55,
+        "division": "Women's Flyweight"
+      },
+      {
+        "fecha": "2023-06-24",
+        "valor": 1580.91,
+        "division": "Women's Flyweight"
+      },
+      {
+        "fecha": "2024-03-09",
+        "valor": 1596.39,
+        "division": "Women's Flyweight"
+      },
+      {
+        "fecha": "2025-12-06",
+        "valor": 1610.84,
+        "division": "Women's Flyweight"
+      },
+      {
+        "fecha": "2026-03-28",
+        "valor": 1590.51,
+        "division": "Women's Flyweight"
+      }
+    ],
+    "ultimas_peleas": [
+      {
+        "fecha": "2026-03-28",
+        "rival": "Alexa Grasso",
+        "rival_id": "alexa-grasso",
+        "resultado": "P",
+        "metodo": "KO/TKO",
+        "asalto": 1
+      },
+      {
+        "fecha": "2025-12-06",
+        "rival": "Karine Silva",
+        "rival_id": "karine-silva",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2024-03-09",
+        "rival": "Katlyn Cerminara",
+        "rival_id": "katlyn-cerminara",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      },
+      {
+        "fecha": "2023-06-24",
+        "rival": "Amanda Ribas",
+        "rival_id": "amanda-ribas",
+        "resultado": "G",
+        "metodo": "KO/TKO",
+        "asalto": 2
+      },
+      {
+        "fecha": "2023-03-25",
+        "rival": "Andrea Lee",
+        "rival_id": "andrea-lee",
+        "resultado": "G",
+        "metodo": "Decision",
+        "asalto": 3
+      }
+    ],
+    "estadisticas": {
+      "golpes_significativos_por_minuto": {
+        "peleador": 3.9794,
+        "promedio_division": 4.0005
+      },
+      "golpes_recibidos_por_minuto": {
+        "peleador": 2.5477,
+        "promedio_division": 4.0005
+      },
+      "precision_golpeo_pct": {
+        "peleador": 49.6063,
+        "promedio_division": 43.299
+      },
+      "defensa_golpeo_pct": {
+        "peleador": 58.8435,
+        "promedio_division": 56.701
+      },
+      "derribos_por_minuto": {
+        "peleador": 0.0983,
+        "promedio_division": 0.0863
+      },
+      "precision_derribos_pct": {
+        "peleador": 51.8519,
+        "promedio_division": 38.8854
+      },
+      "defensa_derribos_pct": {
+        "peleador": 48.1481,
+        "promedio_division": 61.1146
+      },
+      "intentos_sumision_por_minuto": {
+        "peleador": 0.007,
+        "promedio_division": 0.028
       }
     },
     "debutante": false
